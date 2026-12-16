@@ -29,7 +29,7 @@ Source : `keo-udvi-ebp.md` V15.7.4-FINALE (2026-11-13), signature `KEO-UDVI-EBP-
 
 ### Opérations réalisées
 
-1. Copie byte-identique de la source dans `source/keo-udvi-ebp.md` (empreinte vérifiée, voir `MANIFEST.md`).
+1. Références modulaires dérivées de la source ; le dossier `source/` contient un pointeur anti-doublon. Le maître complet est livré séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
 2. Découpage textuel des sections §S, §S.1, §0–§22 en `references/` (16 fichiers) ; aucun contenu normatif modifié.
 3. Rédaction du `SKILL.md` : frontmatter YAML (`name`, `description`, `metadata`) + instructions opérationnelles par renvois (divulgation progressive).
 4. Rédaction de `README.md`, `INSTALL.md` (sources officielles datées et statuts), manifestes `coverage-matrix.csv`, `correspondence-matrix.csv`, `limitations.csv`.

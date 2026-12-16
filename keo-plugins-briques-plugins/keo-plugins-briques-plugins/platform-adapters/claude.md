@@ -15,7 +15,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 - Gabarit `integrations/mcp/server-manifest-template.json` à faire héberger par un vrai serveur MCP, puis à ajouter comme connecteur distant.
 - `integrations/a2a/agent-card-template.json` si un déploiement multi-agents est un jour réalisé hors de l'archive.
-- Le package Skill (`KEO_SKILL.zip`) respecte le format `SKILL.md` ; le nom `keo-udvi-ebp` est kebab-case et dépourvu de mots réservés.
+- Le package Skill (`keo-skill-competence-skills.zip`) respecte le format `SKILL.md` ; le nom `keo-udvi-ebp` est kebab-case et dépourvu de mots réservés.
 
 ## Procédure manuelle
 

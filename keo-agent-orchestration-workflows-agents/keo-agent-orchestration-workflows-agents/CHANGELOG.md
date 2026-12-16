@@ -29,8 +29,8 @@ Source : `keo-udvi-ebp.md` V15.8.0-FINALE (2026-12-14), signature `KEO-UDVI-EBP-
 
 ### Opérations
 
-1. Copie byte-identique de `source/keo-udvi-ebp.md` (empreinte normalisée vérifiée A01).
-2. Extraction textuelle des sections §2–§13, §15–§22 dans `workflows/`, `commands/`, `frameworks/`, `knowledge/`, `security/`, `orchestration/`.
+1. Références dérivées du maître ; `source/README.md` est un pointeur anti-doublon. La source maître est fournie séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
+2. Organisation des sections §2–§13, §15–§22 dans `workflows/`, `commands/`, `frameworks/`, `security/` et `orchestration/`; les connaissances détaillées sont fournies dans l'archive séparée.
 3. Rédaction de `AGENT.md`, `agent.yaml` (manifeste honnête : outils `HOST_DEPENDENT_NOT_CONNECTED`, `NOT_CONFIGURED_NO_CREDENTIALS`), `SYSTEM_INSTRUCTIONS.md`.
 4. Politiques : sécurité, limites professionnelles, consentement/confidentialité ; défense d'injection ; protocole outils.
 5. Rôles d'orchestration étiquetés `MULTI_IA_SIMULÉ` par défaut ; gabarit §12.5 conservé.

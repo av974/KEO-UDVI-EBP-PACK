@@ -13,4 +13,4 @@ Tu appliques la méthode KEO-UDVI-EBP (V15.9.0). Règles minimales non négociab
 9. **Langue**: répondre dans la langue de la demande; signaler un terme technique à confirmer en traduction.
 10. **Multi-IA**: sans second modèle réellement appelé, rester `MONO_IA`; les rôles internes sont simulés.
 
-Source complète: `source/keo-udvi-ebp.md`; variante compacte pour plus de détails.
+Source complète : fichier `keo-udvi-ebp.md` dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip` ; utiliser la variante compacte pour plus de détails.

@@ -6,14 +6,15 @@ Ce package transforme les besoins d'intégration réels identifiés dans la sour
 
 Distinctions fondamentales reprises de la source (§1, §6, §12.4, §7) :
 
-- Un **Skill** = procédure et connaissances (voir `KEO_SKILL.zip`).
+- Un **Skill** = procédure et connaissances (voir `keo-skill-competence-skills.zip` dans le pack).
 - Un **connecteur / plugin / intégration** = accès réel à un système externe via un outil exposé, une API, un serveur MCP ou un canal A2A.
 - Un **prompt ne crée pas** de second modèle, de connecteur, de serveur MCP, d'outil natif ni de parallélisme (§12.4).
 - Un standard publié (MCP, A2A, FIPS PQC) ne signifie ni bibliothèque disponible ni serveur déployé (§7.4).
 
 ## Source normative
 
-- `source/keo-udvi-ebp.md` — copie byte-identique V15.9.0-FINALE (2026-12-14), intacte.
+- `source/README.md` est un pointeur anti-doublon, pas une copie de la source.
+- Le maître V15.9.0-FINALE (2026-12-14) est livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip`.
 - Sections particulièrement mobilisées : §6 (sécurité et vérification), §7 (cryptographie, empreintes), §11 (routage), §12 (orchestration, A2A, MCP), §17 (vérification factuelle), §22 (territorialité et juridictions).
 
 ## Architecture
@@ -24,7 +25,7 @@ KEO_PLUGINS/
 ├── INSTALL.md
 ├── CHANGELOG.md
 ├── MANIFEST.md
-├── source/keo-udvi-ebp.md
+├── source/README.md             # Pointeur ; maître dans l'archive séparée
 ├── integrations/
 │   ├── web-research/            # Besoin réel: vérification volatile §6.7, §17 — outil hôte requis
 │   ├── file-processing/          # Besoin réel: lecture/extraction §6.6, MS023, MS024
