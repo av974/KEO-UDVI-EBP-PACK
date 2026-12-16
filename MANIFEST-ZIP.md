@@ -3,6 +3,8 @@
 Retraits : Acte officiel, Pièces complémentaires (liasse), Synthèse de campagne, variante obsolète `compatible/keo-udvi-ebp.txt`.
 Conservés : les 2 PDF de `compatible/` (complet 49 pages + compact 14 pages), régénérés à partir du maître V15.9.0-FINALE.
 
+Archive complète de diffusion : `iZqojhNDhmHpdXZN.zip` (1,446,496 octets ; SHA-256 `85f9ce812388e1007f6c6178e2c864e4fe2646d4a786fba64eda0aa9920e5e4b`). Elle contient les six archives ci-dessous, `README.md` et ce manifeste.
+
 | ZIP interne | Octets | SHA-256 | Contenu |
 |---|---:|---|---|
 | `KEO-UDVI-EBP_maitre-master.zip` | 954,157 | `dc97ff6f51ec1ae26202b399afe5fece09f614b7a412baec48071ba6c151fef9` | Maître texte V15.9.0 + journaux des corrections (V15.8.0, V15.9.0) + audit + compatible/ (2 PDF dérivés du maître) |

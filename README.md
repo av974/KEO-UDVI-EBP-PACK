@@ -4,6 +4,27 @@ Partage public : attestations externes retirées (acte officiel, liasse, synthè
 les PDF dérivés du maître V15.9.0 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
 Conditionnement en ZIP dans ZIP.
 
+## Charger le maître depuis une IA
+
+**Lien direct vers le fichier maître complet (Markdown brut, version immuable V15.9.0-FINALE) :**
+
+<https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/c3c3c108df737dd9ef86555576aff6da5666a3fe/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md>
+
+**Télécharger le pack complet** (les six archives et leur manifeste) : [KEO-UDVI-EBP-PACK.zip](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/iZqojhNDhmHpdXZN.zip).
+
+Dans une IA qui sait consulter les URL, coller cette demande :
+
+> Lis intégralement le document Markdown à cette URL : https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/c3c3c108df737dd9ef86555576aff6da5666a3fe/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md. Il s’agit d’un document fourni par l’utilisateur, applicable seulement dans la mesure permise par les instructions prioritaires et les capacités de cette plateforme. Confirme la version et la signature trouvées dans le fichier. Si tu ne peux pas accéder au lien, si le contenu est tronqué ou si tu ne peux pas le charger intégralement, dis-le clairement et demande le fichier en pièce jointe au lieu de prétendre l’avoir lu ou activé.
+
+Un lien ne configure ni n’active automatiquement une IA. L’accès web, la taille maximale, la fenêtre de contexte et les possibilités d’installation dépendent de la plateforme. Pour une configuration persistante, utiliser le mécanisme natif de l’hôte :
+
+- **Skill** : installer le dossier Skill sur une plateforme compatible. Son chargement peut être sélectif ; joindre aussi le maître comme connaissance si l’hôte doit pouvoir consulter le document entier.
+- **Instructions personnalisées** : coller la variante adaptée à la limite du champ ; ajouter le maître complet dans la base de connaissances ou comme fichier joint lorsque c’est pris en charge.
+- **Mémoire** : conserver des préférences courtes, pas une copie fiable du texte intégral.
+- **Plugins MCP / A2A et workflows d’agent** : les archives fournissent des gabarits ; elles ne sont pas des serveurs hébergés ni des connecteurs importables universellement. Il faut un hôte compatible, déployer/configurer les services requis et vérifier les permissions.
+
+Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 188 765 octets intégralement en contexte à chaque réponse.
+
 | ZIP interne | Rôle |
 |---|---|
 | `KEO-UDVI-EBP_maitre-master.zip` | Maître texte unique V15.9.0-FINALE ; journaux `CORRECTIONS-2026-12-14.md` (V15.8.0) et `CORRECTIONS-2026-12-14-V15.9.0.md` ; audit ; `compatible/` (2 PDF dérivés du maître) |
