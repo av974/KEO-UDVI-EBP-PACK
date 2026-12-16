@@ -83,7 +83,7 @@ Régimes `STANDARD`, `URGENCE`, `ANALYSE`, `DEBUG` et blocs 8.0–8.29 : `refere
 1. Métadonnées YAML (ce fichier, en-tête) : nom et description seuls sont chargés pour la sélection.
 2. Corps de ce `SKILL.md` : règles opérationnelles et renvois.
 3. `references/*.md` : chargés à la demande selon la section mobilisée.
-4. `source/keo-udvi-ebp.md` : source normative intacte, consultée pour vérification textuelle complète.
+4. `source/README.md` est un pointeur ; la source normative complète est livrée séparément dans `KEO-UDVI-EBP_maitre-master.zip`.
 5. `tests/` : scénarios et résultats de contrôle ; les tests non exécutés restent marqués `NON TESTÉ`, jamais promus `PASS`.
 
 ## 11. Tests et non-régression

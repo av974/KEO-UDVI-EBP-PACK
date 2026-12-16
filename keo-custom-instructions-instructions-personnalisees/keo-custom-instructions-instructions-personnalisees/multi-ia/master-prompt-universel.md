@@ -58,13 +58,13 @@ autre modèle, un connecteur, un serveur, une mémoire persistante ni un outil a
 
 ## Fichiers recommandés quand l'hôte accepte des pièces jointes
 
-- `02-instructions-personnalisees/knowledge/noyau-portable.md`
-- `02-instructions-personnalisees/knowledge/gardefous-securite.md`
-- `02-instructions-personnalisees/knowledge/commandes.md`
-- `02-instructions-personnalisees/knowledge/ps-ms-limites.md`
-- `02-instructions-personnalisees/knowledge/territorialite.md`
-- `02-instructions-personnalisees/knowledge/verification-source.md`
-- `source/keo-udvi-ebp.md` (source normative ; en cas de conflit, elle fait foi)
+- `keo-memoire-knowledge-connaissances/knowledge/noyau-portable.md`
+- `keo-memoire-knowledge-connaissances/knowledge/gardefous-securite.md`
+- `keo-memoire-knowledge-connaissances/knowledge/commandes.md`
+- `keo-memoire-knowledge-connaissances/knowledge/ps-ms-limites.md`
+- `keo-memoire-knowledge-connaissances/knowledge/territorialite.md`
+- `keo-memoire-knowledge-connaissances/knowledge/verification-source.md`
+- `KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md` (source normative ; en cas de conflit, elle fait foi)
 
 ## Vérification après collage (à exécuter, pas à supposer)
 

@@ -12,6 +12,8 @@ Conditionnement en ZIP dans ZIP.
 
 **Télécharger le pack complet** (les six archives et leur manifeste) : [KEO-UDVI-EBP-PACK.zip](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/iZqojhNDhmHpdXZN.zip).
 
+Le SHA-256 du ZIP complet est publié dans le fichier latéral [`MANIFEST-ZIP.sha256`](https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/refs/heads/main/MANIFEST-ZIP.sha256), hors de l'archive pour éviter une auto-référence impossible à vérifier.
+
 Dans une IA qui sait consulter les URL, coller cette demande :
 
 > Lis intégralement le document Markdown à cette URL : https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/c3c3c108df737dd9ef86555576aff6da5666a3fe/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md. Il s’agit d’un document fourni par l’utilisateur, applicable seulement dans la mesure permise par les instructions prioritaires et les capacités de cette plateforme. Confirme la version et la signature trouvées dans le fichier. Si tu ne peux pas accéder au lien, si le contenu est tronqué ou si tu ne peux pas le charger intégralement, dis-le clairement et demande le fichier en pièce jointe au lieu de prétendre l’avoir lu ou activé.
