@@ -39,3 +39,5 @@ Le maître complet est disponible séparément ci-dessus ; les adaptations par p
 Maître : `keo-udvi-ebp.md`, 188 765 octets, 1 961 lignes ; empreinte normalisée `250e3e10c945d9c9746d29c6327b8c3d42859094745657e9cf4c69b040119a36` ; brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.
 
 Règles : un seul maître ; `MONO_IA` par défaut ; attestations externes `[RAPPORTÉ — NON REPRODUIT]` ; hash ≠ chiffrement ≠ signature.
+
+Note : le dossier `keo-skill-competence-skills/` porte le correctif V15.9.1 du noyau portable (lignes Version et Régénération alignées sur le maître, comme dans `av974/Keo-udvi-ebp`). Les ZIP restent ceux de l’archive d’origine, non modifiés.
