@@ -41,3 +41,7 @@ Maître : `keo-udvi-ebp.md`, 188 765 octets, 1 961 lignes ; empreinte normalisé
 Règles : un seul maître ; `MONO_IA` par défaut ; attestations externes `[RAPPORTÉ — NON REPRODUIT]` ; hash ≠ chiffrement ≠ signature.
 
 Note : le dossier `keo-skill-competence-skills/` porte le correctif V15.9.1 du noyau portable (lignes Version et Régénération alignées sur le maître, comme dans `av974/Keo-udvi-ebp`). Les ZIP restent ceux de l’archive d’origine, non modifiés.
+
+## ZIP corrigé (16 déc. 2026)
+
+`corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip` — 1 447 110 octets, SHA-256 `1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333`. Même pack que `iZqojhNDhmHpdXZN.zip`, avec un seul ZIP interne modifié : `keo-skill-competence-skills.zip` (noyau portable aligné sur le maître V15.9.0, précision sur `source/keo-udvi-ebp.md`, manifestes recalculés). Maître et 4 autres ZIP inchangés. Tests structurels du Skill (maître à côté) : 14/14 PASS. Ce n’est pas l’archive d’origine signée ; celle-ci reste inchangée dans `av974/KEO-UDVI-EBP-ARCHIVE`.
