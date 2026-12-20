@@ -1,0 +1,40 @@
+name: KEO intégrité
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Archiver la révision et contrôler le maître
+        run: |
+          set -eu
+          mkdir preuve
+          git archive --format=zip -o preuve/KEO.zip HEAD
+          git log -1 --format='%H %T %cI' > preuve/revision.txt
+          git show HEAD:KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md > preuve/maitre.md
+          cd preuve
+          sha256sum KEO.zip revision.txt maitre.md > SHA256SUMS
+          sha256sum -c SHA256SUMS
+          echo '859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162  maitre.md' | sha256sum -c -
+      - name: Demander un horodatage public du manifeste
+        run: |
+          set -eu
+          pipx run --spec opentimestamps-client==0.8.0 ots stamp preuve/SHA256SUMS
+          test -s preuve/SHA256SUMS.ots
+      - name: Conserver les fichiers même si un contrôle échoue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: KEO-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: preuve/
+          if-no-files-found: error
+          retention-days: 90
