@@ -8,11 +8,23 @@ const page = path.join(__dirname, '..', 'dist', 'index.html');
 const expected = pathToFileURL(page).href;
 const smoke = process.env.KEO_SMOKE;
 let win;
+if (smoke) app.disableHardwareAcceleration();
+function trace(note) {
+  if (smoke && path.isAbsolute(smoke) && path.extname(smoke) === '.png') {
+    fs.appendFileSync(smoke + '.txt', String(note) + '\n');
+  }
+}
+function samePage(url) {
+  try {
+    const actual = require('node:url').fileURLToPath(url);
+    return path.relative(page, actual) === '';
+  } catch { return false; }
+}
 
 function checkSender(event) {
   const frame = event.senderFrame;
   if (!frame || !win || win.isDestroyed() || frame !== win.webContents.mainFrame ||
-      event.sender !== win.webContents || frame.url.split('#')[0] !== expected) {
+      event.sender !== win.webContents || !samePage(frame.url)) {
     throw new Error('Accès refusé');
   }
 }
@@ -61,7 +73,7 @@ async function verifyDisplay(contents) {
   if (!path.isAbsolute(smoke) || path.extname(smoke).toLowerCase() !== '.png') throw Error();
   for (let attempt = 0; attempt < 100; attempt++) {
     await pause(200);
-    if (contents.getURL().split('#')[0] !== expected) throw Error();
+    if (!samePage(contents.getURL())) throw Error('Page inattendue');
     const ready = await contents.executeJavaScript(`(() => {
       const visible = element => element.checkVisibility({opacityProperty: true, visibilityProperty: true})
         && element.getBoundingClientRect().width > 0 && element.getBoundingClientRect().height > 0;
@@ -71,7 +83,7 @@ async function verifyDisplay(contents) {
     })()`);
     if (!ready) continue;
     const capture = await contents.capturePage();
-    if (capture.isEmpty()) throw Error();
+    if (capture.isEmpty()) continue;
     fs.writeFileSync(smoke, capture.toPNG(), { flag: 'wx' });
     return;
   }
@@ -79,6 +91,7 @@ async function verifyDisplay(contents) {
 }
 
 app.whenReady().then(async () => {
+  trace('Démarrage');
   registerVault();
   win = new BrowserWindow({
     title: 'KEO Guardrail', width: 1080, height: 820, autoHideMenuBar: true,
@@ -98,12 +111,15 @@ app.whenReady().then(async () => {
     contents.on(name, event => event.preventDefault());
   }
   contents.on('render-process-gone', () => app.exit(1));
-  await win.loadFile(page);
+  contents.on('did-fail-load', (_ev, code, cause) => trace([code, cause]));
+  await win.loadURL(expected);
+  trace('Document ouvert');
   if (smoke) {
     await verifyDisplay(contents);
     app.exit(0);
   }
-}).catch(() => {
+}).catch(error => {
+  trace(error.stack);
   console.error('Impossible de démarrer ou de vérifier KEO Guardrail.');
   app.exit(1);
 });
