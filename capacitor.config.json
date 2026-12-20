@@ -1,0 +1,7 @@
+{
+  "appId": "org.keo.guardrail",
+  "appName": "KEO Guardrail",
+  "webDir": "dist",
+  "server": { "androidScheme": "https", "cleartext": false },
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false }
+}

@@ -1,0 +1,106 @@
+name: KEO Guardrail
+on:
+  push:
+    branches: [main, codex/keo-guardrail]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  test:
+    name: Test et livraison sur ${{ matrix.platform }}
+    timeout-minutes: 50
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - platform: windows
+            peer: android
+            runner: windows-latest
+            binary: release/KEO-Guardrail-Windows.exe
+          - platform: android
+            peer: windows
+            runner: ubuntu-latest
+            binary: release/KEO-Guardrail-Android.apk
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          VITE_BACKEND_URL: ${{ vars.VITE_BACKEND_URL }}
+
+      - if: matrix.platform == 'windows'
+        run: npm run windows
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - if: matrix.platform == 'windows'
+        shell: pwsh
+        run: ./scripts/smoke-windows.ps1
+
+      - if: matrix.platform == 'android'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - if: matrix.platform == 'android'
+        name: Préparer Capacitor et KVM
+        run: |
+          node scripts/android.mjs
+          chmod +x android/gradlew
+          (cd android && ./gradlew :app:assembleDebug)
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          test -w /dev/kvm
+      - if: matrix.platform == 'android'
+        name: Tester le débogage puis la version signée de test
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_5
+          disable-animations: true
+          emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -camera-back none
+          script: bash scripts/smoke-android.sh
+
+      - name: Contrôler le binaire testé
+        run: node scripts/scan.mjs "${{ matrix.binary }}"
+      - name: Empreinte du binaire testé
+        shell: bash
+        run: sha256sum "${{ matrix.binary }}" > evidence/sha256.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preuves-${{ matrix.platform }}-${{ github.run_attempt }}
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ok-${{ matrix.platform }}-${{ github.run_attempt }}
+          path: evidence/sha256.txt
+          if-no-files-found: error
+          retention-days: 1
+      - name: Attendre les deux succès avant toute livraison
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/smoke-barrier.mjs ${{ matrix.peer }}
+      - name: Livrer le binaire testé
+        uses: actions/upload-artifact@v4
+        with:
+          name: KEO-Guardrail-${{ matrix.platform }}-${{ github.run_attempt }}
+          path: ${{ matrix.binary }}
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

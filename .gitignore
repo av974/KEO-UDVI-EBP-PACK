@@ -1,0 +1,10 @@
+node_modules/
+dist/
+android/
+release/
+.env*
+!.env.example
+*.jks
+*.keystore
+.vercel/
+__pycache__/

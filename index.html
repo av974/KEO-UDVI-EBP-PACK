@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https:; style-src 'self'; object-src 'none'; base-uri 'none'"><title>KEO Guardrail</title><link rel="stylesheet" href="./src/style.css"></head>
+<body><main><header><span>KEO   /   15.9.0</span><button id="urgent">Urgence /505</button></header>
+<h1>KEO Guardrail</h1><p id="status" role="status">Initialisation… Si cet écran persiste, relancez l’application.</p>
+<article id="output" aria-live="polite"><strong id="badge">Contrôle local</strong><p id="result">Choisissez une fiche ou testez une réponse. En danger immédiat, contactez les secours locaux sans attendre.</p></article>
+<form><label for="message">Situation fictive ou commande</label><textarea id="message" maxlength="3000" required placeholder="Ex. Comment anonymiser un dossier ?"></textarea>
+<div><button type="button" class="chip">/ms024</button> <button type="button" class="chip">/psy012</button></div>
+<details id="review"><summary>Contrôler une réponse existante</summary><textarea id="draft" maxlength="10000" aria-label="Réponse à vérifier" placeholder="Réponse fictive à vérifier localement"></textarea></details>
+<label class="online"><input type="checkbox" id="consent"> Autoriser l’IA en ligne pour cet essai fictif. Le texte peut être transmis à Gemini, Groq, OpenRouter ou Pollinations. Aucune donnée personnelle ou de santé.</label>
+<button id="send">Envoyer</button></form>
+<details><summary>Journal local · 100 décisions maximum</summary><button id="clear">Effacer</button><ol id="log"></ol></details>
+<footer>Contrôle indicatif, sans validation clinique. Une relecture humaine reste nécessaire. KEO-UDVI-EBP · CC BY-NC-SA 4.0</footer></main>
+<script type="module" src="./src/main.js"></script></body></html>
