@@ -35,17 +35,56 @@ if [ ! -s "$PROOF" ]; then
   exit 1
 fi
 
-if printf '%s\n' "$OUT" | grep -qiE 'pending|Pending confirmation'; then
+INFO_OUT=$(ots info "$PROOF" 2>&1)
+INFO_RC=$?
+if [ "$INFO_RC" -ne 0 ]; then
+  printf '%s\n' "$INFO_OUT" >&2
+  exit "$INFO_RC"
+fi
+
+STATE=
+VERIFY_METHOD=
+HEIGHT=$(printf '%s\n' "$INFO_OUT" | sed -n 's/.*BitcoinBlockHeaderAttestation(\([0-9][0-9]*\)).*/\1/p' | head -1)
+EXPECTED_ROOT=$(printf '%s\n' "$INFO_OUT" | sed -n 's/.*Bitcoin block merkle root \([0-9a-f]\{64\}\).*/\1/p' | head -1)
+
+if [ -n "$HEIGHT" ] && [ -n "$EXPECTED_ROOT" ]; then
+  VERIFY_OUT=$(ots verify "$PROOF" 2>&1)
+  VERIFY_RC=$?
+  if [ "$VERIFY_RC" -eq 0 ]; then
+    STATE=attested
+    VERIFY_METHOD='ots verify'
+  else
+    BLOCK_HASH=$(curl -fsSL --max-time 30 "https://blockstream.info/api/block-height/$HEIGHT" 2>/dev/null) || BLOCK_HASH=
+    ACTUAL_ROOT=
+    if [ -n "$BLOCK_HASH" ]; then
+      BLOCK_JSON=$(curl -fsSL --max-time 30 "https://blockstream.info/api/block/$BLOCK_HASH" 2>/dev/null) || BLOCK_JSON=
+      if [ -n "$BLOCK_JSON" ]; then
+        ACTUAL_ROOT=$(printf '%s' "$BLOCK_JSON" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("merkle_root", ""))' 2>/dev/null) || ACTUAL_ROOT=
+      fi
+    fi
+    if [ -n "$ACTUAL_ROOT" ] && [ "$ACTUAL_ROOT" = "$EXPECTED_ROOT" ]; then
+      STATE=attested
+      VERIFY_METHOD="Blockstream block $HEIGHT"
+    else
+      printf '%s\n' "$VERIFY_OUT" >&2
+      printf 'Impossible de vérifier l’attestation Bitcoin\n' >&2
+      exit 1
+    fi
+  fi
+elif printf '%s\n' "$OUT$INFO_OUT" | grep -qiE 'pending|PendingAttestation|Pending confirmation'; then
   STATE=pending
+  VERIFY_METHOD='attestation Bitcoin absente'
 else
   VERIFY_OUT=$(ots verify "$PROOF" 2>&1)
   VERIFY_RC=$?
-  printf '%s\n' "$VERIFY_OUT"
   if [ "$VERIFY_RC" -eq 0 ]; then
     STATE=attested
-  elif printf '%s\n' "$OUT$VERIFY_OUT" | grep -qiE 'pending|Pending confirmation'; then
+    VERIFY_METHOD='ots verify'
+  elif printf '%s\n' "$OUT$INFO_OUT$VERIFY_OUT" | grep -qiE 'pending|PendingAttestation|Pending confirmation'; then
     STATE=pending
+    VERIFY_METHOD='attestation Bitcoin absente'
   else
+    printf '%s\n' "$VERIFY_OUT" >&2
     printf 'Erreur réelle OpenTimestamp lors de la vérification\n' >&2
     exit "$VERIFY_RC"
   fi
@@ -60,6 +99,7 @@ DATE=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
   printf -- '- État : %s\n' "$STATE"
   printf -- '- Dernier commit : %s\n' "$COMMIT"
   printf -- '- Commande exécutée : `ots %s`\n' "$ACTION"
+  printf -- '- Vérification : %s\n' "$VERIFY_METHOD"
 } > "$STATUS"
 
 printf 'OpenTimestamp : %s\n' "$STATE"
