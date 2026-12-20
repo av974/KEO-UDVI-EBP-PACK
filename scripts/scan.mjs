@@ -9,7 +9,7 @@ const names = ['KEO_TOKEN_SECRET', 'KEO_API_KEYS', 'KEO_A2A_TOKEN', 'GEMINI_API_
 const markers = names.concat(names.map(n => process.env[n]).filter(v => v && v.length >= 12))
 const needles = markers.flatMap(m => [Buffer.from(m), Buffer.from(m,'utf16le')])
 const overlap = Math.max(1024, ...needles.map(n => n.length))
-const known = /AIza[\w-]{35}|gsk_[\w-]{32,}|sk-or-v1-[a-fA-F0-9]{64}|sk-(?:proj-|ant-)?[A-Za-z0-9_]{32,}|gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/
+const known = /AIza[\w-]{35}|gsk_[\w-]{32,}|sk-or-v1-[a-fA-F0-9]{64}|sk-(?:proj-|ant-)?[A-Za-z0-9_]{32,}|gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{50,}|(?<![A-Za-z0-9])AKIA[A-Z0-9]{16}(?![A-Za-z0-9])|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/
 let flagged = false
 let count = 0
 async function inspect(file) {
