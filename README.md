@@ -1,5 +1,14 @@
 # KEO-UDVI-EBP V15.9.0-FINALE — version publique (2026-12-14)
 
+## Connexion MCP et téléchargements
+
+- [Plugin KEO pour Agent Plugins 1.0](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Plugin-MCP.zip) — importer ce ZIP intact dans un client compatible.
+- [Kit multiplateforme](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Kit-MCP.zip) — décompresser puis choisir une variante pour OpenAI, Claude Code, Gemini CLI, Cursor ou VS Code.
+- [Serveur local MCPB](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Local.mcpb) — extension hors ligne avec Python 3.10 ou plus.
+- [Empreintes SHA-256 des trois fichiers](mcp/SHA256SUMS.txt)
+
+Serveur distant en lecture seule : `https://keo-knowledge-bridge.lovable.app/mcp`. Utiliser une seule connexion par client et approuver son activation si nécessaire. Pour vérifier le démarrage, appeler `keo_status` et consulter la trace. Les paramètres des outils distants sont transmis à Lovable. Ne transmettre aucune donnée personnelle ou de santé. Le dépôt d’un ZIP dans une conversation ne déclenche pas l’installation.
+
 Partage public : attestations externes retirées (acte officiel, liasse, synthèse de campagne) ;
 les PDF dérivés du maître V15.9.0 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
 Conditionnement en ZIP dans ZIP.
