@@ -73,7 +73,7 @@ async function run(m,draft,online){
  if(sensitive(m)||draft)return display(m,draft,'Contrôle local')
  if(!online||!base||!navigator.onLine)return display(m,local(m),'Local')
  controller=new AbortController()
- const signal=AbortSignal.any([controller.signal,AbortSignal.timeout(55000)])
+ const currentController=controller; setTimeout(()=>currentController.abort(),55000); const signal=currentController.signal
  $('send').disabled=true
  $('status').textContent='Demande en cours…'
  try{

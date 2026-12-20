@@ -2,6 +2,7 @@
 set -euo pipefail
 mkdir -p evidence release
 pkg=org.keo.guardrail
+adb shell wm size 1080x2400
 adb shell wm density 280
 sleep 2
 test_app() {
