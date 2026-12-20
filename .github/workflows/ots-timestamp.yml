@@ -43,7 +43,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: horodater les empreintes KEO"
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: keo-ots-${{ github.sha }}
           path: ots-proofs/

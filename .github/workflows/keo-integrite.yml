@@ -32,7 +32,7 @@ jobs:
           test -s preuve/SHA256SUMS.ots
       - name: Conserver les fichiers même si un contrôle échoue
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: KEO-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: preuve/

@@ -19,7 +19,7 @@ jobs:
       - name: Contrôler les services en GET
         run: python3 scripts/monitor_services.py --output maintenance-services.json --fail-on-error
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: keo-services-${{ github.sha }}
           path: maintenance-services.json
