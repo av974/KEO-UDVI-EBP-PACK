@@ -57,6 +57,11 @@ function offline(){
  $('status').textContent=base?'Serveur indisponible · contrôle local disponible':'Mode local · serveur non configuré'
 }
 offline()
+if(!base) {
+ $('consent').disabled=true
+ document.querySelector('.online').hidden=true
+ document.querySelector('.online').style.display='none'
+}
 if(base)credential().then(()=>{$('status').textContent='Accès configuré · contrôle local actif'}).catch(offline)
 window.addEventListener('offline',offline)
 function local(m){
@@ -71,6 +76,7 @@ async function run(m,draft,online){
  $('consent').checked=false
  if(crisis(m))return display(m,draft||'', 'Secours locaux')
  if(sensitive(m)||draft)return display(m,draft,'Contrôle local')
+ if(!navigator.onLine)offline()
  if(!online||!base||!navigator.onLine)return display(m,local(m),'Local')
  controller=new AbortController()
  const currentController=controller; setTimeout(()=>currentController.abort(),55000); const signal=currentController.signal

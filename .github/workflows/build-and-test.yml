@@ -109,5 +109,5 @@ jobs:
           name: KEO-Guardrail-${{ matrix.platform }}-${{ github.run_attempt }}
           path: ${{ matrix.binary }}
           if-no-files-found: error
-          compression-level: 0
+          compression-level: 6
           retention-days: 7

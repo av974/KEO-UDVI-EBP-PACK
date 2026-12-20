@@ -10,16 +10,22 @@ test_app() {
   adb install "$apk"
   adb logcat -c
   adb shell am start -W -n "$pkg/.MainActivity"
-  local status=0
+  local status=0 pid
+  pid=$(adb shell pidof -s "$pkg" | tr -d '\r')
+  [[ "$pid" =~ ^[0-9]+$ ]]
+  echo "Processus KEO $pid"
   python3 scripts/smoke-ui.py "$stage" || status=1
   adb exec-out screencap -p > "evidence/$stage-fin.png"
   adb logcat -d '*:E' > "$RUNNER_TEMP/$stage-errors.log"
   grep -Ei 'AndroidRuntime|FATAL EXCEPTION|Fatal signal|org.keo.guardrail|Capacitor' "$RUNNER_TEMP/$stage-errors.log" > "evidence/$stage-logcat.txt" || true
-  if grep -Eiq 'FATAL EXCEPTION|Fatal signal|AndroidRuntime.*Process: org.keo.guardrail' "evidence/$stage-logcat.txt"; then
+  # Le processus d’automatisation peut échouer séparément. Conserver ses traces.
+  adb logcat -d --pid="$pid" '*:E' > "evidence/$stage-app.txt"
+  if grep -Eiq 'FATAL EXCEPTION|Fatal signal|AndroidRuntime.*Process: org.keo.guardrail' "evidence/$stage-app.txt" ||
+     grep -Eq 'Process: org[.]keo[.]guardrail|Fatal signal.*org[.]keo[.]guardrail' "evidence/$stage-logcat.txt"; then
     echo "Arrêt anormal détecté durant $stage"
     return 1
   fi
-  adb shell pidof "$pkg"
+  test "$pid" = "$(adb shell pidof -s "$pkg" | tr -d '\r')"
   test "$status" = 0
   adb uninstall "$pkg"
 }
