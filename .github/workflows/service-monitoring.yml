@@ -1,0 +1,26 @@
+name: KEO surveillance des services
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Contrôler les services en GET
+        run: python3 scripts/monitor_services.py --output maintenance-services.json --fail-on-error
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keo-services-${{ github.sha }}
+          path: maintenance-services.json
+          if-no-files-found: error
