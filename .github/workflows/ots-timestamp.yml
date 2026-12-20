@@ -18,28 +18,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Préparer les empreintes
-        run: |
-          set -eu
-          mkdir -p ots-proofs
-          sha256sum KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md MANIFEST-ZIP.sha256 > ots-proofs/SHA256SUMS
       - name: Installer le client OpenTimestamp
         run: pipx install --force opentimestamps-client==0.8.0
       - name: Créer ou mettre à jour la preuve
-        run: |
-          set -eu
-          if [ ! -s ots-proofs/SHA256SUMS.ots ]; then
-            ots stamp ots-proofs/SHA256SUMS
-          else
-            ots upgrade ots-proofs/SHA256SUMS.ots
-          fi
-          ots verify ots-proofs/SHA256SUMS.ots
+        run: bash scripts/ots_proof.sh
       - name: Committer la preuve dans le workspace CI
         run: |
           set -eu
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ots-proofs/SHA256SUMS ots-proofs/SHA256SUMS.ots
+          git add ots-proofs/SHA256SUMS ots-proofs/SHA256SUMS.ots ots-proofs/STATUS.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: horodater les empreintes KEO"
           fi

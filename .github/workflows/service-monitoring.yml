@@ -1,8 +1,10 @@
 name: KEO surveillance des services
 on:
-  schedule:
-    - cron: '23 7 * * *'
   workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
