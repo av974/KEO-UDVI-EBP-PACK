@@ -13,6 +13,12 @@ Partage public : attestations externes retirées (acte officiel, liasse, synthè
 les PDF dérivés du maître V15.9.1 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
 Conditionnement en ZIP dans ZIP.
 
+## Prompt d’activation à coller
+
+[`prompts/KEO-ACTIVER_V15.9.1.md`](prompts/KEO-ACTIVER_V15.9.1.md) : prompt complet à coller dans une IA. Il demande la détection des capacités, la connexion au serveur MCP public, la lecture intégrale du maître, le contrôle des empreintes, la découverte de l’agent A2A et un rapport honnête. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.1.md>. Empreinte : [`KEO-ACTIVER_V15.9.1.md.sha256`](prompts/KEO-ACTIVER_V15.9.1.md.sha256).
+
+Le résultat dépend de chaque plateforme : ce prompt n’a pas été essayé dans toutes les IA [NON TESTÉ]. Aucune validation clinique.
+
 ## Charger le maître depuis une IA
 
 **Lien direct vers le fichier maître complet (Markdown brut, version immuable V15.9.1-FINALE) :**
