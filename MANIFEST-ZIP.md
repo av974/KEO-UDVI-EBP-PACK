@@ -1,7 +1,7 @@
 # MANIFEST-ZIP — version publique V15.9.1-FINALE (attestations retirées, PDF dérivés régénérés)
 
 Retraits : Acte officiel, Pièces complémentaires (liasse), Synthèse de campagne, variante obsolète `compatible/keo-udvi-ebp.txt`.
-Conservés : les 2 PDF de `compatible/` (complet 49 pages + compact 14 pages), régénérés à partir du maître V15.9.1-FINALE.
+Conservés : les 2 PDF de `compatible/` (complet 48 pages + compact 14 pages), régénérés à partir du maître V15.9.1-FINALE.
 
 Archive complète de diffusion : `iZqojhNDhmHpdXZN.zip`. Son SHA-256 est fourni dans le fichier latéral `MANIFEST-ZIP.sha256`, hors de cette archive pour éviter une auto-référence. Elle contient les six archives ci-dessous, `README.md` et ce manifeste.
 
