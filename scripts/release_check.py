@@ -66,7 +66,7 @@ def main():
         text = master_path.read_text(encoding="utf-8")
         checks.extend(
             [
-                check(master["bytes"] == 188765, "maître_taille", master["bytes"]),
+                check(master["bytes"] == 189793, "maître_taille", master["bytes"]),
                 check(master["lines"] == 1961, "maître_lignes", master["lines"]),
                 check(master["sha256_raw"] == EXPECTED_RAW, "maître_sha256_brut", master["sha256_raw"]),
                 check(
@@ -74,9 +74,9 @@ def main():
                     "maître_sha256_normalisé",
                     master["sha256_normalized"],
                 ),
-                check("**Version:** V15.9.0-FINALE" in text, "version"),
+                check("**Version:** V15.9.1-FINALE" in text, "version"),
                 check(
-                    "**Signature:** KEO-UDVI-EBP-V15.9.0-FINALE-2026-12-14" in text,
+                    "**Signature:** KEO-UDVI-EBP-V15.9.1-FINALE-2026-12-22" in text,
                     "signature",
                 ),
                 check(
@@ -126,7 +126,7 @@ def main():
                     for name in master_names:
                         data = nested.read(name)
                         nested_hash = sha256(data)
-                        nested_ok = nested_hash == EXPECTED_RAW and len(data) == 188765
+                        nested_ok = nested_hash == EXPECTED_RAW and len(data) == 189793
                     checks.append(check(nested_ok, "maître_dans_archive", nested_hash))
     except (OSError, KeyError, zipfile.BadZipFile, UnicodeDecodeError) as exc:
         checks.append(check(False, "erreur", str(exc)))
