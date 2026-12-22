@@ -15,7 +15,9 @@ Conditionnement en ZIP dans ZIP.
 
 ## Prompt d’activation à coller
 
-[`prompts/KEO-ACTIVER_V15.9.1.md`](prompts/KEO-ACTIVER_V15.9.1.md) : prompt complet à coller dans une IA. Il demande la détection des capacités, la connexion au serveur MCP public, la lecture intégrale du maître, le contrôle des empreintes, la découverte de l’agent A2A et un rapport honnête. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.1.md>. Empreinte : [`KEO-ACTIVER_V15.9.1.md.sha256`](prompts/KEO-ACTIVER_V15.9.1.md.sha256).
+[`prompts/KEO-ACTIVER_V15.9.1-r2.md`](prompts/KEO-ACTIVER_V15.9.1-r2.md) (révision 2, à utiliser) : prompt complet à coller dans une IA. Il demande la détection des capacités, la connexion au serveur MCP public, la lecture intégrale du maître, le contrôle des empreintes, trois preuves de lecture, la découverte de l’agent A2A et un rapport honnête. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.1-r2.md>. Empreinte : [`KEO-ACTIVER_V15.9.1-r2.md.sha256`](prompts/KEO-ACTIVER_V15.9.1-r2.md.sha256).
+
+La première version, [`prompts/KEO-ACTIVER_V15.9.1.md`](prompts/KEO-ACTIVER_V15.9.1.md), est conservée : elle a servi à la série pilote du 22/12/2026 et figure dans la version publique GitHub.
 
 Le résultat dépend de chaque plateforme : ce prompt n’a pas été essayé dans toutes les IA [NON TESTÉ]. Aucune validation clinique.
 
