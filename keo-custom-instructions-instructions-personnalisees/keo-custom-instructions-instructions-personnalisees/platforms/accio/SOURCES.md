@@ -17,3 +17,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Création d'agent : identité (nom, description), modèle, instructions, plugins/compétences; gabarits fournis.
+Seuils : Agent instructions; seuil NON_PUBLIÉ

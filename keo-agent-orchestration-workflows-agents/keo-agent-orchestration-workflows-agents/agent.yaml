@@ -5,7 +5,7 @@ agent:
   display_name: Agent KEO (cadre méthodologique KEO-UDVI-EBP)
   version: 15.9.2-build.1
   edition: FINALE
-  source_file: ../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md
+  source_file: source/keo-udvi-ebp.md
   source_signature: KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29
   source_date: 2026-12-29
   source_sha256_normalized: 781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90
@@ -20,6 +20,8 @@ agent:
     - "Instructions prioritaires de la plateforme hôte (§0, §1 HIÉRARCHIE)"
     - "Consignes légales et éthiques supérieures; demande explicite de l'utilisateur; cadre KEO; préférences"
   core_files:
+    skill: SKILL.md
+    roles: agents/
     identity: identity/identity.md
     system_instructions: SYSTEM_INSTRUCTIONS.md
     engine: workflows/engine-per-tour.md
@@ -29,8 +31,8 @@ agent:
     crypto_protocol: security/crypto-hash.md
     commands: commands/commands.md
     frameworks: frameworks/frameworks-index.md
-    ps_ms_catalog: ../keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md
-    routing_index: ../keo-memoire-knowledge-connaissances/knowledge/routing-index.md
+    ps_ms_catalog: source/keo-udvi-ebp.md
+    routing_index: source/keo-udvi-ebp.md
     territoriality: workflows/territoriality.md
     orchestration: orchestration/multi-ia-orchestration.md
   tools_declared:
@@ -46,7 +48,7 @@ agent:
     host_file_access:
       type: optional_host_tool
       status: HOST_DEPENDENT_NOT_CONNECTED
-      protocol: ../keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md (MS023, MS024)
+      protocol: source/keo-udvi-ebp.md (MS023, MS024)
     external_api:
       type: optional_connector
       status: NOT_CONFIGURED_NO_CREDENTIALS

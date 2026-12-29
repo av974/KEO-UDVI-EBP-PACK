@@ -1,13 +1,3 @@
-# KEO-UDVI-EBP — Venice AI
-
-> Statut : **VÉRIFIÉ_FORMAT**.
->
-Emplacement : Chat settings → System Prompt (God Mode); plusieurs system prompts sauvegardés (compte Pro); caractères conservés localement dans le navigateur.
->
-Seuils : Pro requis pour les prompts sauvegardés; seuil NON_PUBLIÉ
-
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.2-FINALE, 2026-12-29)
-
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 
 ## 1. Rôle et priorités

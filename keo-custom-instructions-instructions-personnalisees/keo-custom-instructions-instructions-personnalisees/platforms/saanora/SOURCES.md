@@ -15,3 +15,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL** — Saanora expose dans sa politique vie privée des réglages Settings : custom instructions, surnom, mémoires exportables ; pas de page d'aide dédiée au champ d'instructions.

@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Chat settings → System Prompt (God Mode); plusieurs system prompts sauvegardés (compte Pro); caractères conservés localement dans le navigateur.
+Seuils : Pro requis pour les prompts sauvegardés; seuil NON_PUBLIÉ

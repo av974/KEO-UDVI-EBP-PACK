@@ -13,7 +13,7 @@ Consultation des sources officielles : **2026-12-09**.
 
 ## Ce que fournit KEO_PLUGINS / KEO_CUSTOM_INSTRUCTIONS pour Qwen
 
-- `platforms/qwen/system-message.md` : message `system` prêt pour l'API ou le flag CLI, avec hiérarchie KEO, noyau réduit, garde-fous et statuts.
+- `platforms/qwen/system-message.md` (paquet `keo-custom-instructions-instructions-personnalisees.zip`) : message `system` prêt pour l'API ou le flag CLI, avec hiérarchie KEO, noyau réduit, garde-fous et statuts.
 - Aucune clé API, aucun endpoint ; l'appel est réalisé par le code de l'utilisateur avec sa propre clé (variable d'environnement, jamais en clair).
 
 ## Procédure manuelle

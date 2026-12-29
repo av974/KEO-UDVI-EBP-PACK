@@ -1,44 +1,30 @@
-# Guide d'installation — KEO_PLUGINS
+# Installer et connecter KEO-UDVI-EBP
 
-> Ce package est une **distribution technique de référence** : il décrit, schématise et prépare les intégrations. Il n'est pas un connecteur installable en un clic, et aucun mécanisme d'import « Plugin ZIP » universel n'est documenté (vérifications `manifests/sources-documentation-officielles.csv`, 2026-12-09).
+Adresse du serveur MCP KEO : `https://keo-knowledge-bridge.lovable.app/mcp` (HTTP, lecture seule, sans authentification).
 
-## Principe général
+## Par outil
 
-1. Consulter `compatibility-matrix.csv` pour repérer le mécanisme réel de la plateforme cible.
-2. Ouvrir la fiche `platform-adapters/<plateforme>.md` correspondante.
-3. Installer d'abord la compétence (`keo-skill-competence-skills.zip`) ou l'agent (`keo-agent-orchestration-workflows-agents.zip`) selon la plateforme.
-4. Brancher chaque intégration **dans l'interface officielle de la plateforme**, avec les identifiants saisis hors package.
-5. Tester selon `integrations/<nom>/README.md` et §6.6 ; déclarer le statut §2.1 réel observé.
+| Outil | Procédure |
+|---|---|
+| Claude, chat ou Cowork | **Customize → Plugins → Add → Upload plugin**, puis `keo-plugins-briques-plugins.zip` |
+| Claude Code | `claude plugin marketplace add av974/Keo-udvi-ebp` puis `claude plugin install keo-udvi-ebp@keo-udvi-ebp` |
+| Claude Code, essai sans installation | `claude --plugin-dir keo-plugins-briques-plugins.zip` |
+| Outil compatible Agent Plugins 1.0 | Importer le ZIP ; il lit `plugin.json`, `mcp.json` et `skills/` |
+| Gemini CLI | Décompresser, puis `gemini extensions install CHEMIN/keo-plugins-briques-plugins` |
+| Cursor | Copier `connexions/projet/cursor-mcp.json` dans `.cursor/mcp.json` |
+| VS Code | Copier `connexions/projet/vscode-mcp.json` dans `.vscode/mcp.json` |
+| ChatGPT, Mistral, Perplexity, Grok, Manus, Lovable | Dans les connecteurs, ajouter un serveur MCP personnalisé et coller l'adresse. L'option dépend de l'offre du compte |
 
-## Le plus rapide : brancher KEO en MCP ou en A2A
+Si un fichier de configuration existe déjà, y ajouter seulement l'entrée `keo-knowledge-bridge`.
 
-- **MCP** (outils KEO dans votre IA) : adresse `https://keo-knowledge-bridge.lovable.app/mcp`, sans clé ; détails dans `integrations/mcp/README.md`.
-- **A2A** (agent à agent, pilote) : adresses et clé dans `integrations/a2a/README.md`.
-- Dans les deux cas, vérifier avec `keo_status` ou `/health`. Aucune donnée personnelle ou de santé.
+## Agent A2A
 
-## Routes par plateforme
+1. Demander une clé à l'opérateur de l'agent KEO.
+2. La mettre dans la variable d'environnement `KEO_A2A_CLE` de l'ordinateur.
+3. Relancer l'outil. La passerelle propose `keo_a2a_statut` et `keo_a2a_demander`. Elle demande Python 3.
 
-| Plateforme | Utilisation de ce package | Mécanisme réel |
-|---|---|---|
-| Dola Work | Gabarit MCP + script d'empreinte ; Skill dans `keo-skill-competence-skills.zip` | Skills · Connectors → + Add (bêta Skills ; connecteur séparé) |
-| Claude | Serveur MCP KEO existant : coller `https://keo-knowledge-bridge.lovable.app/mcp` comme connecteur personnalisé | Connectors > Add > Custom > Web (URL MCP) ; Skill dossier `SKILL.md` |
-| OpenAI | Gabarit OpenAPI pour une future Action ; variantes de texte dans `keo-custom-instructions-instructions-personnalisees.zip` | Builder Actions (OAuth/API key) ; champ Instructions (1 500 / 5 000 caractères) |
-| Gemini | Aucun connecteur ici ; utiliser le dossier Skill (sans ZIP) | Customize → Skills ; fichiers ≤ 100 Mo ; archives refusées |
-| Mistral | Variante courte d'instructions ; aucun connecteur réel fourni | Context → Instructions (pas de secrets) |
-| Qwen / DeepSeek / Grok | Message `system` API fourni dans `keo-custom-instructions-instructions-personnalisees.zip` | API ; champ UI non vérifié |
+Une IA qui parle A2A directement peut lire la carte de l'agent : `https://keo-udvi-ebp-a2a.onrender.com/.well-known/agent-card.json`. Sur téléphone et dans un chat web, la passerelle locale ne démarre pas.
 
-## Sécurité de l'installation
+## Vérifier
 
-- `security/secrets-policy.md` : aucun secret dans le dépôt ; variables d'environnement au déploiement.
-- `security/security-controls.md` : contrôles minimaux inspirés d'OWASP (contrôle de conception, non certification).
-- Confirmation humaine obligatoire pour action sensible, irréversible, financière, publique ou tierce.
-
-## Vérification du package
-
-```bash
-python3 tests/run-structure-tests.py
-bash integrations/hash-verification/sha256_check.sh ../KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md \
-  781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90
-```
-
-Extraire les archives Plugins et Maître côte à côte avant ce contrôle ; l'archive Plugins seule ne contient pas la source normative. Les tests structurels doivent être au `PASS GLOBAL` ; les tests réseau restent à exécuter sur l'hôte cible (statut `NON TESTÉ` dans ce build, §6.2).
+Écrire `KEO:CONNECTER` dans une nouvelle conversation. L'IA doit appeler `keo_status` et rapporter V15.9.2-FINALE avec l'empreinte `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`. Une autre version peut être servie en ligne : l'IA doit alors rapporter celle qu'elle reçoit. Sans appel visible, ne pas la croire connectée.

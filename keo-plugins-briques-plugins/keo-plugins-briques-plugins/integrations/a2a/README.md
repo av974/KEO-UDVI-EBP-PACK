@@ -13,9 +13,9 @@
 - Agent déterministe, `MONO_IA`, sans modèle d'IA. Code et installation : <https://github.com/av974/KEO-UDVI-EBP-ARCHIVE>, dossier `deploiement_A2A/`.
 - **Pilote. Pas un service d'urgence. Aucune validation clinique** : le module de crise reste à relire par la référente clinique avant tout usage réel.
 
-## Statut de cette archive : **aucun agent inclus**
+## Ce que contient ce paquet
 
-Aucun agent distinct n'est exécuté dans cette archive, aucun appel inter-agent n'a eu lieu (§12.1, §12.4). Les rôles décrits par §12.3 (planificateur, chercheur, spécialiste, critique, garde-fou, intégrateur) sont des postures rédactionnelles tant qu'un orchestrateur réel ne les exécute pas sur des modèles distincts observables.
+Une passerelle MCP vers l'agent A2A KEO : `connexions/keo_a2a_mcp.py` (outils `keo_a2a_statut` et `keo_a2a_demander`). L'agent lui-même est hébergé en ligne. Aucun agent distinct n'est exécuté dans cette archive, aucun appel inter-agent n'a eu lieu (§12.1, §12.4). Les rôles décrits par §12.3 (planificateur, chercheur, spécialiste, critique, garde-fou, intégrateur) sont des postures rédactionnelles tant qu'un orchestrateur réel ne les exécute pas sur des modèles distincts observables.
 
 ## Référence officielle consultée (2026-12-09)
 

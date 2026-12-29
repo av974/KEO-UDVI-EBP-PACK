@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ**.
+Emplacement : Settings (bouton bas de fenêtre) → Custom Instructions (appliqué à toutes les interactions) ; Custom Assistants avec instructions propres + choix du modèle et web.
+Seuils : Champ Custom Instructions; plafond secondaire signalé 20 000 caractères (fil de feedback, non officiel)

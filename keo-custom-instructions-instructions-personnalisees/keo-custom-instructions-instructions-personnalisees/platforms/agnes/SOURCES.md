@@ -17,3 +17,10 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **API_VÉRIFIÉE_UI_NON_VÉRIFIÉE**.
+> API : déposer le bloc en message `system` à chaque appel.
+> UI : aucune persistance documentée ; repli par conversation.
+## Message system (API)

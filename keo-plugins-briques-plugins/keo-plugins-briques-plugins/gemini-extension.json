@@ -1,0 +1,15 @@
+{
+  "name": "keo-udvi-ebp",
+  "version": "15.9.2",
+  "mcpServers": {
+    "keo-knowledge-bridge": {
+      "httpUrl": "https://keo-knowledge-bridge.lovable.app/mcp"
+    },
+    "keo-a2a": {
+      "command": "python3",
+      "args": [
+        "${extensionPath}/connexions/keo_a2a_mcp.py"
+      ]
+    }
+  }
+}

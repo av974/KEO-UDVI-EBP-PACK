@@ -1,5 +1,30 @@
 # KEO-UDVI-EBP V15.9.2-FINALE — version publique (2026-12-29)
 
+## Commencer : un seul choix
+
+[Télécharger tout le pack](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/iZqojhNDhmHpdXZN.zip), ou seulement le fichier utile. Prendre le premier choix possible dans votre outil.
+
+| Votre outil propose | À déposer |
+|---|---|
+| Un menu Plugins (Claude, Cowork, Claude Code) | [`keo-plugins-briques-plugins.zip`](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/keo-plugins-briques-plugins.zip) : compétence, six rôles, connexion MCP |
+| Un menu Skills ou Compétences | [`keo-skill-competence-skills.zip`](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/keo-skill-competence-skills.zip), sans le décompresser. Gemini et Dola : décompresser, puis déposer le dossier `keo-udvi-ebp` |
+| Un projet, un bot, un assistant | Texte [`2-PROJET-OU-BOT.txt`](keo-custom-instructions-instructions-personnalisees/keo-custom-instructions-instructions-personnalisees/2-PROJET-OU-BOT.txt) et fichier [`keo-udvi-ebp.md`](KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md) |
+| Des instructions de compte seulement | Texte [`1-COMPTE.txt`](keo-custom-instructions-instructions-personnalisees/keo-custom-instructions-instructions-personnalisees/1-COMPTE.txt) |
+| Rien de tout cela | Joindre `keo-udvi-ebp.md` dans la conversation et écrire `KEO:ACTIVER` |
+
+Connaissances : **un seul fichier suffit**, `keo-udvi-ebp.md`. S'il est trop long : [`KEO-CONNAISSANCES.md`](keo-memoire-knowledge-connaissances/keo-memoire-knowledge-connaissances/KEO-CONNAISSANCES.md). Champ limité à 10 000 caractères : [`KEO-ESSENTIEL.md`](keo-memoire-knowledge-connaissances/keo-memoire-knowledge-connaissances/KEO-ESSENTIEL.md).
+
+## Versions et cohérence
+
+[`VERSION.json`](VERSION.json) est la référence unique : version et empreintes du maître, révision des paquets, empreintes des ZIP. Après une modification dans un dossier :
+
+```text
+python3 scripts/construire.py            # reconstruit copies, manifestes, ZIP et archive
+python3 scripts/verifier_paquets.py      # vérifie que chaque paquet se charge
+python3 scripts/synchroniser.py --canonique ../keo-udvi-ebp --archive ../KEO-UDVI-EBP-ARCHIVE
+python3 scripts/synchroniser.py --en-ligne   # compare les dépôts et les services publiés
+```
+
 ## Connexion MCP et téléchargements
 
 - [Plugin KEO pour Agent Plugins 1.0](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/mcp/KEO-Plugin-MCP.zip) — importer ce ZIP intact dans un client compatible.
@@ -10,7 +35,7 @@
 Serveur distant en lecture seule : `https://keo-knowledge-bridge.lovable.app/mcp`. Utiliser une seule connexion par client et approuver son activation si nécessaire. Pour vérifier le démarrage, appeler `keo_status` et consulter la trace. Les paramètres des outils distants sont transmis à Lovable. Ne transmettre aucune donnée personnelle ou de santé. Le dépôt d’un ZIP dans une conversation ne déclenche pas l’installation.
 
 Partage public : attestations externes retirées (acte officiel, liasse, synthèse de campagne) ;
-les PDF dérivés du maître V15.9.2 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
+les PDF dérivés du maître V15.9.2 sont dans `compatible/` du paquet maître ; aucun identifiant personnel ni secret réel.
 Conditionnement en ZIP dans ZIP.
 
 ## Prompt d’activation à coller
@@ -40,18 +65,18 @@ Un lien ne configure ni n’active automatiquement une IA. L’accès web, la ta
 - **Skill** : installer le dossier Skill sur une plateforme compatible. Son chargement peut être sélectif ; joindre aussi le maître comme connaissance si l’hôte doit pouvoir consulter le document entier.
 - **Instructions personnalisées** : coller la variante adaptée à la limite du champ ; ajouter le maître complet dans la base de connaissances ou comme fichier joint lorsque c’est pris en charge.
 - **Mémoire** : conserver des préférences courtes, pas une copie fiable du texte intégral.
-- **Plugins MCP / A2A et workflows d’agent** : les archives donnent l’accès aux serveurs KEO déjà hébergés (MCP public en lecture seule, agent A2A pilote sur clé) et des gabarits. Elles ne contiennent aucun serveur. Il faut un hôte compatible et vérifier les permissions.
+- **Plugins MCP / A2A et workflows d’agent** : les archives donnent l’accès aux serveurs KEO déjà hébergés (MCP public en lecture seule, agent A2A pilote sur clé) et des gabarits. Les serveurs sont hébergés en ligne ; seule la passerelle A2A est locale. Il faut un hôte compatible et vérifier les permissions.
 
 Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 191 917 octets intégralement en contexte à chaque réponse.
 
 | ZIP interne | Rôle |
 |---|---|
 | `KEO-UDVI-EBP_maitre-master.zip` | Maître texte unique V15.9.2-FINALE ; journaux `CORRECTIONS-2026-12-14.md` (V15.8.0), `CORRECTIONS-2026-12-14-V15.9.0.md`, `CORRECTIONS-2026-12-22-V15.9.1.md`, `CORRECTIONS-2026-12-29-fiche-commandes.md` et `CORRECTIONS-2026-12-29-V15.9.2.md` ; audit ; `compatible/` (2 PDF dérivés du maître) |
-| `keo-skill-competence-skills.zip` | Compétence / Skill |
+| `keo-skill-competence-skills.zip` | Compétence complète, dossier `keo-udvi-ebp`, maître inclus |
 | `keo-custom-instructions-instructions-personnalisees.zip` | 36 plateformes, variantes, multi-ia |
-| `keo-plugins-briques-plugins.zip` | Accès aux serveurs MCP KEO et à l’agent A2A pilote ; gabarits OpenAPI non déployés |
-| `keo-agent-orchestration-workflows-agents.zip` | Agent / workflows / orchestration / sécurité |
-| `keo-memoire-knowledge-connaissances.zip` | 12 connaissances unifiées |
+| `keo-plugins-briques-plugins.zip` | Plugin : compétence, six rôles, connexion MCP, passerelle A2A |
+| `keo-agent-orchestration-workflows-agents.zip` | Agent, workflows et orchestration ; se charge aussi comme compétence |
+| `keo-memoire-knowledge-connaissances.zip` | Connaissances en un seul fichier, version courte, 12 fichiers séparés |
 
 Maître : `keo-udvi-ebp.md`, 191 917 octets, 1 997 lignes ; empreinte normalisée `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` ; brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.
 
@@ -59,7 +84,9 @@ Règles : un seul maître ; `MONO_IA` par défaut ; attestations externes `[RAPP
 
 Les dossiers décompressés, les six ZIP et `iZqojhNDhmHpdXZN.zip` ont le même contenu V15.9.2 ; ce dernier est identique à celui de `av974/KEO-UDVI-EBP-ARCHIVE`.
 
-## Plugin Claude Code et serveur MCP public (29 déc. 2026)
+## Historique : premier plugin V15.9.2 (29 déc. 2026)
+
+Conservé pour mémoire, remplacé par `keo-plugins-briques-plugins.zip`, qui ajoute les six rôles et la passerelle A2A. Il est hors de `VERSION.json`.
 
 `plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip` — 184 234 octets, SHA-256 `d25d4990d0f324201f914d31a58abc595299db5f021b27a225eb136e09268c42` (aussi dans le fichier latéral `.sha256`). Contenu : manifestes `.claude-plugin/`, compétence `skills/keo-udvi-ebp/` avec le maître V15.9.2-FINALE dans `source/`, et connexion au serveur MCP public KEO Knowledge Bridge `https://keo-knowledge-bridge.lovable.app/mcp` (lecture seule, sans authentification, 8 outils). Tests structurels de la compétence sur l’archive décompressée : 14/14 PASS. Installation testée dans Claude Code le 29/12/2026 : compétence installée, serveur connecté. Mode d’emploi dans le `README.md` de l’archive.
 

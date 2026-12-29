@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ**.
+Emplacement : Microsoft 365 Copilot : `…` → Settings → Personalization → Custom instructions → Edit instructions → Save. Copilot Studio / GPT : champ Instructions du bot (source secondaire).
+Seuils : Custom instructions (M365); Studio: instructions GPT; seuils NON_PUBLIÉS

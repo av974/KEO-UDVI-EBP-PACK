@@ -17,3 +17,10 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **NON_APPLICABLE** — persistance non documentée.
+> Mécanique : Pas de champ d'instructions global persistant : prompts par tâche (Magic Write / Magic Design). Brand Voice réservé à l'offre Teams Plus+ selon sources secondaires.
+## Repli sans champ persistant
+Ce produit ne documente pas de champ d'instructions persistant (voir statut ci-dessus). Coller le bloc KEO en **tête de chaque nouvelle conversation**, puis poursuivre la demande; le cadre ne survit pas à la fermeture du fil et ne doit jamais être présenté comme sauvegardé côté serveur.

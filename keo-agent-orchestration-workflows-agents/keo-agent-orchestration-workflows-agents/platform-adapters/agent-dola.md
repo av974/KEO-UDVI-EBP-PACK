@@ -11,7 +11,7 @@ Sources officielles consultées le 2026-12-09 (voir `KEO_PLUGINS/manifests/sourc
 ## Déploiement recommandé
 
 1. Installer `keo-skill-competence-skills.zip` (Upload Skill) si la bêta est accessible.
-2. Reporter `SYSTEM_INSTRUCTIONS.md` dans la configuration système disponible de l'environnement ; ranger `workflows/`, `security/` et `policies/` comme ressources de la Skill. Les connaissances détaillées sont fournies séparément dans `keo-memoire-knowledge-connaissances.zip`.
+2. Reporter `SYSTEM_INSTRUCTIONS.md` dans la configuration système disponible de l'environnement ; ranger `workflows/`, `security/` et `policies/` comme ressources de la Skill. Les connaissances détaillées sont dans `source/keo-udvi-ebp.md`.
 3. Ne pas publier `agent.yaml` comme connecteur : c'est un manifeste descriptif.
 
 ## Limites

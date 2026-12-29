@@ -15,3 +15,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL** — Zapia est un assistant WhatsApp/Calendrier ; la documentation officielle montre des exemples de prompts fonctionnels (@zapia …) mais aucun champ persistant d'instructions personnelles documenté.

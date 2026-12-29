@@ -17,3 +17,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT** — Manus documente une personnalisation (custom instructions, lieu, ton) et un format de brief structuré Goal / Constraints / Deliverable / Audit rules ; Skills au format SKILL.md avec exécution bac à sable (janvier 2026). Pas de seuil de caractères publié.

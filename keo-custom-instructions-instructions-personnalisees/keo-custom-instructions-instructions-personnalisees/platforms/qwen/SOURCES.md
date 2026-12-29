@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **API_VÉRIFIÉE_UI_PARTIEL**.
+Emplacement : API: message `system` (fichier existant system-message.md). UI consumer: champ custom-instruction observé par source secondaire.
+Seuils : API: system; UI: source secondaire; seuil NON_PUBLIÉ

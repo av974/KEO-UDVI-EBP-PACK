@@ -1,12 +1,3 @@
-# KEO-UDVI-EBP — clever-ai
-
-> Statut : **NON_VÉRIFIÉ** — Aucune documentation officielle d'un champ d'instructions persistants pour « Clever AI » trouvée ; seuls des guides génériques de tiers. Repli par brief à chaque conversation.
->
-> Repli : coller le bloc KEO en tête de conversation ; aucune persistance serveur revendiquée.
->
-
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.2-FINALE, 2026-12-29)
-
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 
 ## 1. Rôle et priorités

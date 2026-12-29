@@ -1,32 +1,29 @@
-# KEO_AGENT — Agent KEO-UDVI-EBP
+# Agent, workflows et orchestration KEO-UDVI-EBP V15.9.2-FINALE
 
-## Présentation
+`SKILL.md` est le fichier de départ. Le maître complet est inclus dans `source/keo-udvi-ebp.md`.
 
-Agent méthodologique appliquant `keo-udvi-ebp.md` V15.9.2-FINALE (2026-12-29) dans les limites de l'hôte. Voir `AGENT.md` pour le comportement général, `agent.yaml` pour le manifeste et `SYSTEM_INSTRUCTIONS.md` pour l'instructions système assemblée.
+## Utiliser
 
-## Arborescence
-
-| Dossier | Contenu |
+| Votre outil | Quoi faire |
 |---|---|
-| `identity/` | Identité, hiérarchie, noyau §1 reproduit textuellement |
-| `policies/` | Sécurité, limites professionnelles, consentement/confidentialité |
-| `workflows/` | Moteur par tour §4, statuts §2, sortie §10, crise §8, territorialité §22, activation §13, routage |
-| `commands/` | Commandes §3 (copie textuelle) |
-| `frameworks/` | Frameworks §5 (copie textuelle) |
-| Connaissances | Fournies dans l'archive séparée `keo-memoire-knowledge-connaissances.zip` |
-| `security/` | Protocole §6, crypto §7, défense injection, protocole outils |
-| `orchestration/` | Contrat §12, rôles simulés, gabarit §12.5 |
-| `platform-adapters/` | Déploiement par plateforme avec sources officielles datées |
-| `tests/` | Scénarios SA1–SA12 + tests structurels exécutés (`resultats.json`) |
-| `manifests/` | `coverage-matrix.csv` (25 entrées), `compatibility.csv`, `limitations.csv` |
-| `source/` | Pointeur anti-doublon ; le maître complet est livré séparément dans `KEO-UDVI-EBP_maitre-master.zip` |
+| Menu Skills ou Compétences | Déposer `keo-agent-orchestration-workflows-agents.zip`, ou le dossier du même nom si le ZIP est refusé |
+| Projet, bot, agent ou assistant | Coller `SYSTEM_INSTRUCTIONS.md` dans les instructions, puis joindre `source/keo-udvi-ebp.md` |
+| Claude Code ou Cowork | Préférer `keo-plugins-briques-plugins.zip` : il installe la compétence, les six rôles et la connexion MCP |
+| API | Envoyer `SYSTEM_INSTRUCTIONS.md` comme message système |
 
-## Règles de véracité
+Pour lancer l'orchestration : `KEO:ORCHESTRER`, suivi de la demande.
 
-- Défaut `MONO_IA` ; rôles internes `MULTI_IA_SIMULÉ` ; `MULTI_IA_RÉEL` sur preuves observées (§12).
-- Aucun outil externe déclaré sans test §6.6 ; aucun secret inclus ; aucune certification revendiquée (§6.5).
-- Tests comportementaux : `NON TESTÉ` hors hôte ; les résultats exécutés portent brutes, date et hôte (§6.2).
+## Contenu
 
-## Tests structurels
+| Élément | Rôle |
+|---|---|
+| `SKILL.md` | Départ : crise d'abord, puis démarrage et orchestration |
+| `SYSTEM_INSTRUCTIONS.md` | Instructions à coller |
+| `agents/` | Six rôles prêts pour des sous-agents |
+| `workflows/`, `commands/`, `frameworks/` | Procédures |
+| `security/`, `policies/`, `identity/` | Garde-fous et noyau |
+| `orchestration/` | Contrat et gabarit §12 |
+| `source/keo-udvi-ebp.md` | Maître complet, qui fait foi |
+| `agent.yaml`, `manifests/`, `tests/` | Description et contrôles pour la maintenance |
 
-`python3 tests/run-structure-tests.py` exécute les contrôles structurels (10 contrôles). Le résultat archivé correspond à l'exécution datée indiquée dans `tests/rapport-tests.md`, pas à une validation comportementale ou à une installation sur une IA. Le test exige PyYAML et le maître séparé ; définir `KEO_MASTER` vers `keo-udvi-ebp.md` si l'extraction côte à côte ne permet pas sa découverte automatique.
+Les six rôles sont réellement séparés seulement si l'outil sait lancer des sous-agents. Sinon l'IA les joue l'un après l'autre et doit écrire `MULTI_IA_SIMULÉ`.

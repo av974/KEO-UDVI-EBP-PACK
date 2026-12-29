@@ -18,9 +18,9 @@ Installation rapide :
 
 Ne transmettre aucune donnée personnelle ou de santé : les paramètres d'appel passent par l'hébergeur du serveur distant.
 
-## Statut de cette archive : **aucun serveur inclus**
+## Ce que contient ce paquet
 
-Le présent dossier ne contient aucun serveur MCP exécutable, aucun processus ouvert, aucun outil enregistré. Conformément à §12.4 et §1 « Découverte des outils » : **le prompt ne crée aucun serveur MCP**.
+Les fichiers de connexion au serveur distant et une passerelle locale vers l'agent A2A (`connexions/keo_a2a_mcp.py`). Le serveur KEO Knowledge Bridge lui-même est hébergé en ligne. Conformément à §12.4 et §1 « Découverte des outils » : **le prompt ne crée aucun serveur MCP**.
 
 ## Référence officielle consultée (2026-12-09)
 

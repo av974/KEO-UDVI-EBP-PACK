@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Create → Prompt bot → champ Prompt (instructions en texte brut); docs officielles help.poe.com et creator.poe.com.
+Seuils : Prompt bot → Prompt; seuil NON_PUBLIÉ

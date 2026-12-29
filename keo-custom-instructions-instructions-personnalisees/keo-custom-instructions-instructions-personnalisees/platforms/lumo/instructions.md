@@ -1,13 +1,3 @@
-# KEO-UDVI-EBP — Lumo
-
-> Statut : **PARTIEL**.
->
-Emplacement : Produit agent Lumo (guide.lumo.cx): champ System prompt / Edit prompt pour le Customer Agent. Le produit grand public Lumo 2.0 n'a pas de champ documenté. Luma Labs (vidéo) est un produit distinct, exclu.
->
-Seuils : Agent: system prompt editor; grand public: NON_VÉRIFIÉ
-
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.2-FINALE, 2026-12-29)
-
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 
 ## 1. Rôle et priorités

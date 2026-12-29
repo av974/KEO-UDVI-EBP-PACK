@@ -51,3 +51,7 @@ Ces chaînes sont des **commandes conventionnelles du système KEO**, interprét
 
 Pour toute tâche complexe, analytique, de recherche ou à enjeu, le moteur KEO sélectionne automatiquement le niveau K7 ou supérieur adapté. K1 reste disponible et est appliqué par défaut pour les demandes simples, courtes et sans enjeu.
 
+## Raccourcis ajoutés par les paquets (absents du maître)
+
+- `KEO:ORCHESTRER` — traiter la demande avec les rôles utiles de `agents/` ; dire lesquels ont réellement été lancés.
+- `KEO:CONNECTER` — appeler `keo_status`, puis `keo_a2a_statut` s'ils sont exposés ; rapporter leur réponse, ou dire qu'ils sont absents.

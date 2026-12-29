@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL**.
+Emplacement : Produit agent Lumo (guide.lumo.cx): champ System prompt / Edit prompt pour le Customer Agent. Le produit grand public Lumo 2.0 n'a pas de champ documenté. Luma Labs (vidéo) est un produit distinct, exclu.
+Seuils : Agent: system prompt editor; grand public: NON_VÉRIFIÉ

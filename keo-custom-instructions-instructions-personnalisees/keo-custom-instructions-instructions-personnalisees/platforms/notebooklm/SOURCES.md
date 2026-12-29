@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL**.
+Emplacement : Réponses limitées aux sources chargées. Panneau Configure Chat → Custom Instructions (jusqu'à ~10 000 caractères selon sources secondaires); aucune page officielle Google consultée pour ce seuil le 2026-12-11.
+Seuils : Custom Instructions (seuil ~10 000 car. secondaire); contrainte source-grounded
