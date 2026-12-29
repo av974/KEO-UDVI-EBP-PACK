@@ -7,6 +7,7 @@ Un seul plugin installe la compétence KEO complète, les six rôles d'orchestra
 | `skills/keo-udvi-ebp/` | Compétence complète, maître inclus |
 | `skills/keo-orchestration/`, `agents/` | Orchestration et six rôles |
 | `.mcp.json`, `mcp.json`, `gemini-extension.json` | Connexion au serveur MCP public KEO (lecture seule, sans clé) |
+| `hooks/` | Règle de crise donnée à l'IA au début de chaque conversation ; affiche seulement `demarrage.txt`, n'envoie rien |
 | `connexions/keo_a2a_mcp.py` | Passerelle vers l'agent A2A KEO, pour ordinateur avec Python 3 |
 | `connexions/projet/` | Fichiers de connexion pour Cursor, VS Code et autres |
 | `integrations/`, `schemas/`, `openapi/`, `platform-adapters/` | Documentation technique et modèles |

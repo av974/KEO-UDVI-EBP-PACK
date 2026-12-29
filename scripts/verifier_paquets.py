@@ -113,6 +113,10 @@ def verifier(chemin):
             for c, cle in ((".mcp.json", "url"), ("mcp.json", "url"), ("gemini-extension.json", "httpUrl")):
                 o = json.loads(f.get(f"{racine}/{c}", b"{}"))
                 test(o.get("mcpServers", {}).get("keo-knowledge-bridge", {}).get(cle) == MCP, f"{nom} : {c} sans adresse MCP")
+            h = json.loads(f.get(f"{racine}/hooks/hooks.json", b"{}")).get("hooks", {}).get("SessionStart", [{}])
+            test("hooks/demarrage.txt" in json.dumps(h), f"{nom} : règle de crise non chargée au démarrage")
+            t = f.get(f"{racine}/hooks/demarrage.txt", b"").decode()
+            test("idées de suicide" in t and "aucun numéro" in t and "demander le pays" in t, f"{nom} : hooks/demarrage.txt incomplet")
             roles = [n for n in f if re.fullmatch(rf"{re.escape(racine)}/agents/keo-[a-z-]+\.md", n)]
             test(len(roles) == 6 and all(entete(f[n].decode()).get("name") == n.rsplit("/", 1)[-1][:-3] for n in roles),
                  f"{nom} : six rôles attendus")

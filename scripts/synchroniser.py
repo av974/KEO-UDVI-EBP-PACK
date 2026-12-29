@@ -16,7 +16,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from construire import AGENT, DEPOT, IGNORES, PLUGIN, SKILL, fichiers
+from construire import AGENT, DEPOT, IGNORES, PLUGIN, SKILL, esp, fichiers
 
 BRUT = "https://raw.githubusercontent.com/av974/"
 MCP = "https://keo-knowledge-bridge.lovable.app/mcp"
@@ -26,6 +26,7 @@ VERS_CANONIQUE = [  # (source, destination)
     (DEPOT / SKILL / "keo-udvi-ebp", ".agents/skills/keo-udvi-ebp"),
     (P / "skills" / "keo-orchestration", ".agents/skills/keo-orchestration"),
     (DEPOT / AGENT / AGENT / "agents", "agents"),
+    (P / "hooks", "hooks"),
     (P / "connexions" / "keo_a2a_mcp.py", "connexions/keo_a2a_mcp.py"),
     (DEPOT / "VERSION.json", "VERSION.json"),
 ]
@@ -128,11 +129,12 @@ def main():
             empreintes_canonique(o.canonique)
     if o.archive:
         ancien = o.archive / "VERSION.json"
-        avant = json.loads(ancien.read_text(encoding="utf-8"))["archive"]["sha256"] if ancien.is_file() else None
+        avant = json.loads(ancien.read_text(encoding="utf-8"))["archive"] if ancien.is_file() else None
         ecarts += recopier(o.archive, VERS_ARCHIVE, o.verifier)
         guide = o.archive / "livrables_finaux" / "PROMPTS_INSTALLATION_GITHUB.md"
-        if avant and avant != v["archive"]["sha256"] and not o.verifier and guide.is_file():
-            t = guide.read_text(encoding="utf-8").replace(avant, v["archive"]["sha256"])
+        if avant and avant != v["archive"] and not o.verifier and guide.is_file():
+            t = guide.read_text(encoding="utf-8").replace(avant["sha256"], v["archive"]["sha256"])
+            t = t.replace(f"{esp(avant['octets'])} octets", f"{esp(v['archive']['octets'])} octets")
             guide.write_text(t, encoding="utf-8")
     if o.verifier:
         print("\n".join(f"À recopier : {e}" for e in ecarts) or "Les dépôts sont identiques.")
