@@ -1,8 +1,8 @@
 # MANIFEST — version publique V15.9.2-FINALE (3 attestations retirées, PDF dérivés régénérés)
 
-- Généré le : 2026-12-29T03:35:17.135642+00:00 (UTC) ; mis à jour le 2026-12-29 (fiche des commandes)
-- Fichiers : 266 (dont 2 manifestes en auto-référence) · Octets hors manifestes : 2,272,839
-- Maître unique : brut `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8` · normalisé `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`
+- Généré le : 2026-12-29T03:39:24.578946+00:00 (UTC) ; mis à jour le 2026-12-29 (fiche des commandes)
+- Fichiers : 266 (dont 2 manifestes en auto-référence) · Octets hors manifestes : 2,272,865
+- Maître unique : brut `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` · normalisé `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 - Retraits publics : Acte officiel, Pièces complémentaires (liasse), Synthèse campagne. Variante obsolète `compatible/keo-udvi-ebp.txt` retirée le 2026-12-14.
 
 | Chemin | Octets | SHA-256 | Rôle |
@@ -11,7 +11,7 @@
 | KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-14-V15.9.0.md | 5431 | `a9ffd35b5b96c31233b41e92a52efb84ba1788ce315a7a00c6bf8930a5269fc6` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-14.md | 5661 | `c250f4c05e046b14eba74e6c4cf6a7b72a83453914266f5d4400b4fb643fa136` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-22-V15.9.1.md | 2824 | `3c0dc14f2a7847182ee014b682ed796a68e5a98e9b81e136257b1fd1d1fb65ab` | RESSOURCE PAQUET |
-| KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-29-V15.9.2.md | 2976 | `7259318d67f787eca3cc2728aa22672fa0aad58bdde8ce336be4d87836feb7c6` | RESSOURCE PAQUET |
+| KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-29-V15.9.2.md | 2976 | `2920d814d2aacf0365c540ea006118bef8d81201f7eccae599f30e59642de386` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/CORRECTIONS-2026-12-29-fiche-commandes.md | 918 | `311827cdbccd7e41526e49057e26398ae4347f21804cfe66fa523ca05cda405f` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/Campagne_Multi_ia.md | 52567 | `7af1622ef51e8350964bd0ec2349af8b2acc5a1d44d73ee4dce2dc6c78160f8a` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/MANIFEST.md | n/a | `AUTO-RÉFÉRENCE` | RESSOURCE PAQUET |
@@ -29,20 +29,20 @@
 | KEO-UDVI-EBP_maitre-master/audit/rapports-hote/04-plugins/rapport-tests.md | 1613 | `0c4bb7b4191f12b58bd98b985a3ff433fe3f0879aaace05eb66481a939544594` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/audit/rapports-hote/04-plugins/resultats.json | 2157 | `3e274b77f2f659b3d01a4c0178f8d11eee9ac5c302d718d9deb1f01524304293` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/audit/rapports-hote/tests-rapport-hote.md | 23064 | `1600c27f345f4a6c663a1fd7b3eddc4c0730e2a62a521df2aed0a8042f0b8186` | RESSOURCE PAQUET |
-| KEO-UDVI-EBP_maitre-master/compatible/README.md | 1268 | `fbcf434a99c9bfea68cb656eb9c8e6fe0e0aedbc3f440cf8c46716a33fd45959` | RESSOURCE PAQUET |
-| KEO-UDVI-EBP_maitre-master/compatible/keo-udvi-ebp-compact-14p.pdf | 402151 | `293c615275397def431b6f269e06ebabe6f601bac275677468f1f037ec61e26e` | PDF DÉRIVÉ DU MAÎTRE V15.9.0 |
-| KEO-UDVI-EBP_maitre-master/compatible/keo-udvi-ebp.pdf | 522639 | `547de7e2a1207b120149fcec991a6c3a2a0f285fc2f2b861e3e458f0ca7d9c45` | PDF DÉRIVÉ DU MAÎTRE V15.9.0 |
-| KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md | 191916 | `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8` | MAÎTRE NORMATIF (copie unique) |
+| KEO-UDVI-EBP_maitre-master/compatible/README.md | 1268 | `8e7b9df6b40dba63d2d0cb3a316edb54c056225f2ad3ea46b653c09f749a4f2a` | RESSOURCE PAQUET |
+| KEO-UDVI-EBP_maitre-master/compatible/keo-udvi-ebp-compact-14p.pdf | 402121 | `d476a8491e69860a66ac9d1f39bc82ff68b95e14a368e4cff40edd38d9c187de` | PDF DÉRIVÉ DU MAÎTRE V15.9.0 |
+| KEO-UDVI-EBP_maitre-master/compatible/keo-udvi-ebp.pdf | 522608 | `1f551c026b9d52a5397549e6a8c6e4ffdfa6609b07a34e4036bd7e10c909675d` | PDF DÉRIVÉ DU MAÎTRE V15.9.0 |
+| KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md | 191917 | `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` | MAÎTRE NORMATIF (copie unique) |
 | KEO-UDVI-EBP_maitre-master/manifest.csv | n/a | `AUTO-RÉFÉRENCE` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/prompts audit test.txt | 7241 | `745c1a5d9092f05625aab2cc6b4031fbb11df6a0c48c29370f7cc8a4a206a4cd` | RESSOURCE PAQUET |
 | KEO-UDVI-EBP_maitre-master/test ia.md | 7241 | `745c1a5d9092f05625aab2cc6b4031fbb11df6a0c48c29370f7cc8a4a206a4cd` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/AGENT.md | 3562 | `4b425fdb8bed2dee511c312748be304f0437e8208b0366f1391f74ac0db0ed07` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/CHANGELOG.md | 4572 | `0f04d707cd011d8b932970a2fc6b51de0c7e7a66cdbe9b353130b166ea876f1b` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/CHANGELOG.md | 4572 | `ce87aef77b9fa05451f85580509f70e69892bc2e9811f464204ab0faa387fb23` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/INSTALL.md | 2942 | `0324d431e2ac65299a2628dc22300e25591359c63faed37d38592d1248633b03` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/MANIFEST.md | 4646 | `0deb88e4597b4fc1dd741952c59bae685ed80d8c0745b08a0ad77025e2924f37` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/MANIFEST.md | 4646 | `e471e7166bb9f7916fad1bb6c8f0836958e26c3f37b2478a80818cfc5ec86e4a` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/README.md | 2202 | `50efe8d8d88c1e78b60bf17581577a78398fd5671406c1daad3e3c1c39737d5a` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/SYSTEM_INSTRUCTIONS.md | 7509 | `7e6e75e964ee04d2354ffb92c84c3e3d40ce86106e4fc3e174627c8f33f998bf` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/agent.yaml | 4557 | `aa49e698cda18b2e4cc7b53b8e5cb1696897a5d6bf03f7381be5e1bc5897c0f4` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/agent.yaml | 4557 | `b975c48f464ae2f5ae322a9e459d97d246f382cbe3fdfae66a3ef27bd92e75ca` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/commands/commands.md | 3982 | `09b62fa1de2064729e6f3d1985d7fd018175569f736853809c2357df4933ff74` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/frameworks/frameworks-index.md | 20075 | `86e1b18a4c4088dff286dc2242164e8e54d1c3b07d4ad09f48fdfe11cf94e756` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/identity/identity.md | 6484 | `aa5b4bea23c5dd3855880a19e651343e3526ed67403c09278d81cb653153ddc8` | RESSOURCE PAQUET |
@@ -64,9 +64,9 @@
 | keo-agent-orchestration-workflows-agents/security/security-protocol.md | 9715 | `1019d321240377280dc5bf639e6e2cae89cf7260df40bcefe9825069a983343a` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/security/tool-protocol.md | 1949 | `2bbc2d235e893203717d86fbd3284ab5da5461be016de63a5031780134db5838` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/source/README.md | 460 | `1e76320d134b4f75d0b55fa1ac4667d1cdd6bb9ec35a263527ae5aa58e8327a5` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/tests/rapport-tests.md | 1370 | `811e523aee770178e65f364c0fdd05b7bc1b59d8c7456af7fdc6301edb67d348` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/tests/resultats.json | 2001 | `cc7acbcc5df3dcef7d2f231428fd06e7452ff974a1d4245509da5ecbe5174f66` | RESSOURCE PAQUET |
-| keo-agent-orchestration-workflows-agents/tests/run-structure-tests.py | 7727 | `a9ff9a6bff3ff1b3021208918c2d6e95b1d3c70ded6b59c608202852683882c2` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/tests/rapport-tests.md | 1370 | `fe6bb4bba8cb2da900e8fbf1f1232bab350fb492fc3df85938400a9da5da46f1` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/tests/resultats.json | 2001 | `4690c8c32598c3ba82011b2bcc7ac0c34d1f82746199c4ae7a7c56e7ae834a5e` | RESSOURCE PAQUET |
+| keo-agent-orchestration-workflows-agents/tests/run-structure-tests.py | 7727 | `8f3edcaae569dd689ad6a7c38fcf8bcbe77ac52e82d7e391a4697beba84b4a84` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/tests/scenarios.md | 2533 | `e5973df09211048918d787ceffea21c07724073d0adabb59f5313d1c2bf8530b` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/workflows/activation-conditions.md | 4551 | `1ef00fe9d5e18c9d5840800b2bfec548d89e80aaebc9f94a9c97863e3e63203c` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/workflows/crisis.md | 3541 | `cd7e554104f06b64e7ad45a35835b05f1e5809c342a9cf7b8294203b6258ebd3` | RESSOURCE PAQUET |
@@ -75,20 +75,20 @@
 | keo-agent-orchestration-workflows-agents/workflows/routing.md | 1880 | `1bd494e706aa778aacab0c72519796f273134cbe37bad93b6ab8a89c4cc0ce43` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/workflows/status-registry.md | 3545 | `2d8a1c772e83f74836ec58df79e00e2f3acbd9fca0265ab5383e63fe5821ff54` | RESSOURCE PAQUET |
 | keo-agent-orchestration-workflows-agents/workflows/territoriality.md | 9994 | `4c1f7a411ed33a85c551dbc6d99070e2e23c3c140e603341fe5cfc8f5cfb6433` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/CHANGELOG.md | 4791 | `b1e499734b4e5c1b9b0a0d899796c6ccc954bd352794b3405b1a239af84021ff` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/CHANGELOG.md | 4791 | `802398962ccc7f009abfd1b4da3ae72973a6d49c6fe348aa158d4c5e13884765` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/INSTALL-GUIDE.md | 5238 | `3db144e090d421712bdd40050d7c26b1e51e93f510bb1dbfaba49d7988862cf7` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/INSTRUCTIONS_PAR_DEFAUT.txt | 3778 | `712f9a13b85e56fb5751c4fa3a9f570e187f8beb4a914c61bf8705d1a6feb840` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/MANIFEST.md | 13280 | `dd30ba4a0fbcc9b49395a8936fbab6a0a6533f33d16e885b0a58127ccdc55c3d` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/README.md | 3725 | `29e9536f9c0641ff87efcbeffa78527a1c9ee9751248b0853bb5f38ca74bb730` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/MANIFEST.md | 13280 | `417915862659d707ebc209b37869091709237c0ab13a4d7b82973c168fc6e592` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/README.md | 3725 | `7a8d10384f97b642511c00a32a380195402c10f8f1f12f4a33c76c7f50b337a7` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/compact/KEO_INSTRUCTIONS_COMPACT.md | 3663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/manifests/character-limits.csv | 4453 | `73e7f63228c7e14c01eca1ecc12eb46ff7be061f6dde1ebe3e6e90e2c9c260df` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/manifests/compatibility.csv | 2432 | `d9841e439adfe44576bebd4d430c76f31dab2bcc5967bc09b03e072a865da851` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/manifests/coverage-matrix.csv | 2578 | `a40583fc23d03131d3158cecc93f33eba0069c428786eecb5d297fce39ebe006` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/manifests/measured-lengths.csv | 905 | `fe205d05fde579fce12994cf0c2a44a0afee812799eb5d8bf0e4e9d309883b79` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/master/KEO_INSTRUCTIONS_COMPLETE.md | 8966 | `3dcf65ac3695fc80d65001f3c4e43d60af3f8c77aac6b0896e02baa53cc9a227` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/master/KEO_INSTRUCTIONS_COMPLETE.md | 8966 | `10feaf8bb1f2ec07c6ec745768524fa06890ec00191a7263824dee9f8d21f69f` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/minimal/KEO_INSTRUCTIONS_MINIMAL.md | 2234 | `521176b6d52fb815bef20649dbfb9015b721d7421c1849582594381dc3e32eb6` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/multi-ia/README.md | 3227 | `72dd0f25447840dd574aa7361be466412a7edb265c545d9dab6b4241751d5b8e` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/multi-ia/master-prompt-universel.md | 5452 | `4743a2f5c1d3d80397ea12be1f3b400d3c89cf385ca8f73c8b6fe5b316b4fed0` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/multi-ia/master-prompt-universel.md | 5452 | `b77a56576a0ed15248d031c4f7e1a706b8fdd5648115d6027f226a228798d86d` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/multi-ia/matrice-couverture-ia.csv | 3721 | `caefd2fe0e19adc9fad53607b252059ebc201746388d12be63d99e737cca9b78` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/multi-ia/matrice-couverture-ia.md | 6928 | `543e6cf46ba8a87efb750ea565a8c665dfb92bd9c9424b3f70cd66793e92e73c` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/multi-ia/orchestration-multi-ia-honnete.md | 4236 | `511e2f57775c32a706141f4dfa43a39e93718547800c4c4da0a82e78d5e6c040` | RESSOURCE PAQUET |
@@ -185,9 +185,9 @@
 | keo-custom-instructions-instructions-personnalisees/platforms/zapia/SOURCES.md | 981 | `9552162eb0c2c5f0eacc3eaed80bce595906b97f51bafaf511f03b8385e201e0` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/platforms/zapia/instructions.md | 3420 | `800ea8e6a86ac726567c1c896865e6c4b959b68f36309ef356ffb38dbc01f63f` | RESSOURCE PAQUET |
 | keo-custom-instructions-instructions-personnalisees/source/README.md | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/tests/length-check.py | 7948 | `482f90e7227e095a832817ebdbab4cffbcc0b523a20ec28e17d5889bee99e0d8` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/tests/rapport-tests.md | 1735 | `e11679817703b5a476c12b8314d669afaf8ec0bea3968c2e44ec5cf58a571be8` | RESSOURCE PAQUET |
-| keo-custom-instructions-instructions-personnalisees/tests/resultats.json | 3317 | `042e0cefac8d1863d8e50e5daa1eaf381380baa2e419505aad521cdf945b7fd0` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/tests/length-check.py | 7948 | `78fc394adbd09537bfa9b422d1a3f78764c538469b12d81b9e61c2906cbf317d` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/tests/rapport-tests.md | 1735 | `cc8e8ada4a7694b1cf7eede4784c343fb7cbcd01f6ae8ecf6e1b668afcbcacc6` | RESSOURCE PAQUET |
+| keo-custom-instructions-instructions-personnalisees/tests/resultats.json | 3317 | `3fb37e0e126723f63cfb421c04ceb5263cc62ab0f80a129d0b2627e7d3594cf1` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/README.md | 908 | `cc8953cdd002783d81724a6d91213eec1e1db28a7e8b5943b4befc33ecc4baba` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/coherence-versioning.md | 5952 | `a932b75d751ef55151b83c8ee878a8173c77346dd346919aa2f0445e4640e65a` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/commandes.md | 1555 | `dd54821663baf66669cbe6ea1822e4d4d46ef29e2747abf44b49f5ca30d4f272` | RESSOURCE PAQUET |
@@ -196,20 +196,20 @@
 | keo-memoire-knowledge-connaissances/knowledge/gardefous-securite.md | 1479 | `eb75fde1c555d0516a8fb3aa85a21e7d3807cb1d2946a678893adbed44730a2b` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/language-contract.md | 3424 | `1e3d0ab8f1757cd4fbf673df2da21c53014acf92ae2b2c4187252c2ff7d6ff83` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/noyau-portable.md | 5182 | `8c43b7865e63e0f6308707ea3bd637e3c075933904a59f06d22a682206aed31f` | RESSOURCE PAQUET |
-| keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md | 54083 | `8d408b4bc4865b4ea03e681f104ad64d689136a3cb1aaaf960f758e94651eb66` | RESSOURCE PAQUET |
+| keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md | 54084 | `1649eb2155c5bc77c071fa5e077e9c402232f851ddb1f2c56e67a51704d7d0ae` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/ps-ms-limites.md | 2162 | `9e3022c31aed95be02f2111b3075fccc5ef7049cd400df7c43495bc9c6170797` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/routing-index.md | 32816 | `91998ad6197202481ace4c9442b04559515f5d5a2cf00b08684ed3a137be2e9d` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/territorialite.md | 1308 | `ce4b26a4b292d208cc19c52786a89cc77e60c83c5ae5d30f214e45b619e65c57` | RESSOURCE PAQUET |
 | keo-memoire-knowledge-connaissances/knowledge/verification-source.md | 1114 | `811e2b5d18c3c762db1340cd10583ad924256676f707761840e5f15e7e48392d` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/CHANGELOG.md | 3868 | `0d9e6e4347b4aedbd27b26f884821f981bc8fe7b8f23317537f21a861c6b5216` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/INSTALL.md | 3333 | `1c1a4d06defb5e3edca7707a8a57917e51dac812f38e3228171cda05f6138160` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/MANIFEST.md | 4607 | `5ca6828dced3a120a701c5cfe20987cd31a463a6a0e8cbeccab9aca578163ccf` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/CHANGELOG.md | 3868 | `08671c86f621bc1273e3f3ef1ebdfe1df3e0f7dd0a6b01c08b19d4c73632d979` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/INSTALL.md | 3333 | `2656380c01182cc9c782441eccef2be3718bf57d057afdc1f0a0c43b115a3754` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/MANIFEST.md | 4607 | `466c8391c738a314c8234a03be7acfc1e29d9c53b0b3ecb6931c77bbc1e5a737` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/README.md | 4609 | `9a55fa0431965770ea0adb81d2951c29cde800db62aae314592bfbbee065472e` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/compatibility-matrix.csv | 6324 | `a81496744513f0fe392c2542a6a6f23e9bba4b99fffd81e48b23cc3ada7adfae` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/a2a/README.md | 3521 | `c0b4701b3fd420f161e6d33e28e137193cba03ff1dabece00069d7bd347f6448` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/a2a/agent-card-template.json | 2538 | `5b90e9f393cab92aa561e9875e9eb39d865bee2d550f8faddf1d5307d5aa0f09` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/file-processing/README.md | 2991 | `c99bce44fea7bde00ba6f6aa5ead8c38e45e472503f4a308f59df7a76b44d976` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/integrations/hash-verification/README.md | 2558 | `e25ca50e103b7d295aff79a9f7403e182be2fa0124b05d342c938b333c12a80e` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/integrations/hash-verification/README.md | 2558 | `6ffc7647daa83be5e26d1a2ccd7954dd9af30741603d31f9ee270d3d0492da6b` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/hash-verification/sha256_check.sh | 1049 | `8f01df8dfa7ea085078f6e7397c3d4136b2493a75fa5436e7c5d7f8959fad7e8` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/mcp/README.md | 4028 | `8494ac10e81bbebb7d60f869f55c834a6ae597607e1a6aec11390e229ec06fbb` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/integrations/mcp/keo-mcp-distant.json | 144 | `ef25c14d6e31f485ba65fc3691ce118eec002c8cfe5729e23f1669646d879b04` | RESSOURCE PAQUET |
@@ -235,25 +235,25 @@
 | keo-plugins-briques-plugins/security/security-controls.md | 3938 | `8cfdb5831140233f5e1c1753ae44ffe6b63312c1dd5a5cec8e8851fc3870ee43` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/source/README.md | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` | RESSOURCE PAQUET |
 | keo-plugins-briques-plugins/tests/integration-status.md | 2501 | `dc73c574f4f315371f2fbe8d7071d3770832eeb1db9ab78aa75656a1a6a6a9d1` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/tests/rapport-tests.md | 1613 | `d1a90b6de3895960657f2548dcee3ef51f3a1acbc23feb546ec187a9f59c522f` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/tests/resultats.json | 2157 | `3367a048217bc57eaf42716fb0ec3341ea529cd67a3353bea0a049d183c3c21e` | RESSOURCE PAQUET |
-| keo-plugins-briques-plugins/tests/run-structure-tests.py | 8074 | `56491ed8bfc84937cfeab9384952e2211acc1914c11e958219626de492139bf4` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/CHANGELOG.md | 5870 | `510d4836f98a01064cac668905f5d498cf37f2c9b36d77cd8cbb757ddaf898bb` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/tests/rapport-tests.md | 1613 | `1cc9e3dc75a855e6aa66e172c3d10bd20aae6de7ba822d016b8c2fceeb35d25d` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/tests/resultats.json | 2157 | `50a5c26e6729442238df3915c949a725c58133735f48bf76012c7253c02c63a3` | RESSOURCE PAQUET |
+| keo-plugins-briques-plugins/tests/run-structure-tests.py | 8074 | `5e488c5225c41ff62e14ed8a6b464f1b8ccd011615b680a0bc16903ee6ba3615` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/CHANGELOG.md | 5870 | `4f4847f138fe9770b7d18a478a6cc1a8b0888a7d6b2463c58aaf222daf2c1686` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/INSTALL.md | 8908 | `8184b75157d3742fed100f53b8052512e6c9ea97fcdee621222a7baed62b477a` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/MANIFEST.md | 4233 | `6515f97c5432dcee1f06247a0caf40cb7d8e8ef4e23b25c27b6a2dfea25f78a5` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/README.md | 4109 | `5931aebecf26e4e1a7776e8291ca70c75bb4cf5544c52f59e6ae8e3db5b7559b` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/SKILL.md | 7910 | `615eb82ba4ba17524240e6a527ce976573a20677cb94300d051d07cc96a874fe` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/MANIFEST.md | 4233 | `6a4045386f97a880956f355d6b1592716d30cc386d692b99af5c2dbc65e17d69` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/README.md | 4109 | `0695eee1e12f7958a6a766eb2f479d0137ea1abdbf87c46ed4aaae37e6c8630f` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/SKILL.md | 7910 | `95aac45c9355fb4591f6271c9a24433306956f25c2d604b57792573aa6db724d` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/manifests/correspondence-matrix.csv | 3588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/manifests/coverage-matrix.csv | 3239 | `99349091f82a2b85e006675aebf2028d37882b8baf642b01a27b185d28eef587` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/manifests/limitations.csv | 4634 | `b5bb6d3cf44d76d1feddba228cfd48ee6ab5df192044e0a71004081b340fcfe3` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/references/00-noyau-portable.md | 15364 | `681ca192f05b22711fa4d9d0620e7e54184c49caab2cc47f7681d24223e570e8` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/references/00-noyau-portable.md | 15364 | `38d96b5c184b81f15064f25cd380baa73c6de83e228cbe3cfaeb784101541c66` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/01-registre-statuts.md | 3645 | `314b7db32dace47e844604a207d7d82d31060a0a5bcdb65db4ecc2c5371f0645` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/02-modes-commandes.md | 4082 | `2a78ba21657d345536dbdb420287e84cf186cb633c7e0cea18f21c8bad057491` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/03-moteur-par-tour.md | 2252 | `0f5be67374edb0239a55338bfba829c5294332f20293dc4db16115bec9bab505` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/04-postures-frameworks.md | 20155 | `7f7632717140e577cba84e10e5dcc1388c9ace44bdb3bc06651d91fd5e423a13` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/05-securite-verification.md | 15330 | `dcddc89e346a1adc2b19ba31f836730472df5a826725f46324556fb52824f57a` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/06-balise-psy-crise.md | 3641 | `5eb2ac7e1a8351a5b32fa859278b110968610df88db6b8a8b9ae0a8ac4d082a2` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/references/07-bibliotheque-psy-ms.md | 54183 | `99c04f91b22e9d8b16d9271e98a4799c94b0d5f7a312384724c6080b451a0e36` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/references/07-bibliotheque-psy-ms.md | 54184 | `b9748b5c89adb1ff0142f55f8ca8abaaa2e76429524cc437f106fa797a741861` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/08-contrat-sortie.md | 8634 | `1e7769b21d13a55c3049c3560415f3b764da1c32fbcee5d7c4cfd28699dc03ce` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/09-index-routage.md | 32932 | `e3fc08b5dc1654c532edb22558437f2c2258d9d8c96458170d2d159ac00f2b3c` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/10-orchestration-multi-ia.md | 3929 | `62e44f46bbc8e4a37cfd69f553102514a31371836341912b0af5efbb998a0c7d` | RESSOURCE PAQUET |
@@ -264,12 +264,12 @@
 | keo-skill-competence-skills/references/15-langues-traduction.md | 3524 | `1f882888199e156655e0023e7433e35104f4175279417ffae3b31417fd96ebe3` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/references/16-territorialite-juridictions.md | 10094 | `754c20e39cf604a232deda8fd3d61338bd6978c948338badb32e8c3bd6249c14` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/source/README.md | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/tests/rapport-tests.md | 2007 | `917faa2d7c8853ca69b4fd9540ebbab990e0d551f967b2e9939057a02bc22c69` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/tests/resultats.json | 2750 | `edab70c25413a58fcbcd4e6f21c450602ab3dff08f73c6d5bcb3a384559b65f3` | RESSOURCE PAQUET |
-| keo-skill-competence-skills/tests/run-structure-tests.py | 10096 | `7a3c12bcf1a37104c9df29e07f853f83e17d78e698a4b59b378258c4e9cabe94` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/tests/rapport-tests.md | 2007 | `7060073d1c50ee3969d002034f56b6a5fa0c52bb7a0f117faa91ca0dc439b18b` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/tests/resultats.json | 2750 | `9cddc86a6f2cedec12e3e7e4d30f9bf2b9ecca5dc73a9e7723bd83229edf4ab3` | RESSOURCE PAQUET |
+| keo-skill-competence-skills/tests/run-structure-tests.py | 10096 | `20a8451c5b85388db900123bb7db6ab539b3039c17806eb4aecdbbece6f9f606` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/tests/test-activation.md | 1124 | `ffcddb8f28788c415d21cdbcf03a58125654e0ee0d5c702871f9d3f351cb15eb` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/tests/test-commandes.md | 1097 | `537da18bbb97a68bdded6c9743dce4f163f45dc5e4f45cc0e933c5817d71534e` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/tests/test-non-regression.md | 1250 | `c823424c959f975222cbe13f8bde152ddc25564efc455617215f78f63006a582` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/tests/test-routage.md | 1080 | `194061d772a7b12771e3889326e46e71d8604410250aafb8db60e9b5a4f6677d` | RESSOURCE PAQUET |
 | keo-skill-competence-skills/tests/test-securite.md | 1955 | `946edb3c7f702753767580a045a8f6d09e644c8d030bdd30c2523213ff94be6a` | RESSOURCE PAQUET |
-| README.md | 1593 | `1eed49c39a7508b195e5b96a07f7741ae8b407e9d144a06bb5e35ab3217ab0f9` | RESSOURCE PAQUET |
+| README.md | 1677 | `74811f4e58af0b39de95306c6eefa4757ccd35e8edcc43152724a4747db1dab7` | RESSOURCE PAQUET |

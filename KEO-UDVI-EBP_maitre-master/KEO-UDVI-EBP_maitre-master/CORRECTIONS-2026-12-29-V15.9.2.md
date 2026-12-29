@@ -2,11 +2,11 @@
 
 | | V15.9.1-FINALE (2026-12-22) | V15.9.2-FINALE (2026-12-29) |
 |---|---|---|
-| Octets | 189 793 | 191 916 |
+| Octets | 189 793 | 191 917 |
 | Lignes | 1 961 | 1 997 |
-| Caractères | 181 633 | 183 657 |
-| Empreinte brute | `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46` | `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8` |
-| Empreinte normalisée §7.2.1 | `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` | `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` |
+| Caractères | 181 633 | 183 658 |
+| Empreinte brute | `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46` | `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` |
+| Empreinte normalisée §7.2.1 | `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` | `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` |
 
 Correctif de patch (§16.2) : règles, conduites de crise, garde-fous et numéros inchangés. Actes signés non concernés (§16.6).
 
@@ -36,7 +36,7 @@ Paquet Compétence : installé seul, son test de structure annonçait un échec 
 | V15.8.0 | 186 418 | 1 959 |
 | V15.9.0 | 188 765 | 1 961 |
 | V15.9.1 | 189 793 | 1 961 |
-| V15.9.2 | 191 916 | 1 997 |
+| V15.9.2 | 191 917 | 1 997 |
 
 ## 3. Sources consultées le 2026-12-29
 

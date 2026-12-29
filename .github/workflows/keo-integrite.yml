@@ -24,7 +24,7 @@ jobs:
           cd preuve
           sha256sum KEO.zip revision.txt maitre.md > SHA256SUMS
           sha256sum -c SHA256SUMS
-          echo '96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8  maitre.md' | sha256sum -c -
+          echo '65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3  maitre.md' | sha256sum -c -
       - name: Demander un horodatage public du manifeste
         run: |
           set -eu

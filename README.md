@@ -42,7 +42,7 @@ Un lien ne configure ni n’active automatiquement une IA. L’accès web, la ta
 - **Mémoire** : conserver des préférences courtes, pas une copie fiable du texte intégral.
 - **Plugins MCP / A2A et workflows d’agent** : les archives donnent l’accès aux serveurs KEO déjà hébergés (MCP public en lecture seule, agent A2A pilote sur clé) et des gabarits. Elles ne contiennent aucun serveur. Il faut un hôte compatible et vérifier les permissions.
 
-Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 191 916 octets intégralement en contexte à chaque réponse.
+Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 191 917 octets intégralement en contexte à chaque réponse.
 
 | ZIP interne | Rôle |
 |---|---|
@@ -53,7 +53,7 @@ Le maître complet est disponible séparément ci-dessus ; les adaptations par p
 | `keo-agent-orchestration-workflows-agents.zip` | Agent / workflows / orchestration / sécurité |
 | `keo-memoire-knowledge-connaissances.zip` | 12 connaissances unifiées |
 
-Maître : `keo-udvi-ebp.md`, 191 916 octets, 1 997 lignes ; empreinte normalisée `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` ; brute `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`.
+Maître : `keo-udvi-ebp.md`, 191 917 octets, 1 997 lignes ; empreinte normalisée `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` ; brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.
 
 Règles : un seul maître ; `MONO_IA` par défaut ; attestations externes `[RAPPORTÉ — NON REPRODUIT]` ; hash ≠ chiffrement ≠ signature.
 
@@ -61,7 +61,7 @@ Les dossiers décompressés, les six ZIP et `iZqojhNDhmHpdXZN.zip` ont le même 
 
 ## Plugin Claude Code et serveur MCP public (29 déc. 2026)
 
-`plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip` — 184 259 octets, SHA-256 `a5dfe9e19ef159f78e9223e6a10e8aa6aed12b6db65c9209ae3753958847fedc` (aussi dans le fichier latéral `.sha256`). Contenu : manifestes `.claude-plugin/`, compétence `skills/keo-udvi-ebp/` avec le maître V15.9.2-FINALE dans `source/`, et connexion au serveur MCP public KEO Knowledge Bridge `https://keo-knowledge-bridge.lovable.app/mcp` (lecture seule, sans authentification, 8 outils). Tests structurels de la compétence sur l’archive décompressée : 14/14 PASS. Installation testée dans Claude Code le 29/12/2026 : compétence installée, serveur connecté. Mode d’emploi dans le `README.md` de l’archive.
+`plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip` — 184 234 octets, SHA-256 `d25d4990d0f324201f914d31a58abc595299db5f021b27a225eb136e09268c42` (aussi dans le fichier latéral `.sha256`). Contenu : manifestes `.claude-plugin/`, compétence `skills/keo-udvi-ebp/` avec le maître V15.9.2-FINALE dans `source/`, et connexion au serveur MCP public KEO Knowledge Bridge `https://keo-knowledge-bridge.lovable.app/mcp` (lecture seule, sans authentification, 8 outils). Tests structurels de la compétence sur l’archive décompressée : 14/14 PASS. Installation testée dans Claude Code le 29/12/2026 : compétence installée, serveur connecté. Mode d’emploi dans le `README.md` de l’archive.
 
 Appeler `keo_status` pour connaître la version réellement servie par le serveur distant : elle peut être antérieure à celle du plugin.
 

@@ -5,7 +5,7 @@
 | `keo-udvi-ebp.pdf` | Version PDF complète du maître V15.9.2-FINALE (48 pages), dérivée de `../keo-udvi-ebp.md` le 2026-12-29 |
 | `keo-udvi-ebp-compact-14p.pdf` | Version PDF compacte du maître V15.9.2-FINALE (14 pages, trois colonnes), dérivée de `../keo-udvi-ebp.md` le 2026-12-29 |
 
-Maître retenu : `../keo-udvi-ebp.md` (brut `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8` ; normalisé `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df`).
+Maître retenu : `../keo-udvi-ebp.md` (brut `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisé `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`).
 
 Les PDF sont des dérivés de lecture : le texte normatif est le fichier `.md`. Pour une plateforme qui n'accepte pas l'extension `.md`, renommer le maître en `.txt` sans modifier son contenu : l'empreinte reste identique.
 

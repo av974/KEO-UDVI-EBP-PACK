@@ -66,7 +66,7 @@ def main():
         text = master_path.read_text(encoding="utf-8")
         checks.extend(
             [
-                check(master["bytes"] == 191916, "maître_taille", master["bytes"]),
+                check(master["bytes"] == 191917, "maître_taille", master["bytes"]),
                 check(master["lines"] == 1997, "maître_lignes", master["lines"]),
                 check(master["sha256_raw"] == EXPECTED_RAW, "maître_sha256_brut", master["sha256_raw"]),
                 check(
@@ -126,7 +126,7 @@ def main():
                     for name in master_names:
                         data = nested.read(name)
                         nested_hash = sha256(data)
-                        nested_ok = nested_hash == EXPECTED_RAW and len(data) == 191916
+                        nested_ok = nested_hash == EXPECTED_RAW and len(data) == 191917
                     checks.append(check(nested_ok, "maître_dans_archive", nested_hash))
     except (OSError, KeyError, zipfile.BadZipFile, UnicodeDecodeError) as exc:
         checks.append(check(False, "erreur", str(exc)))

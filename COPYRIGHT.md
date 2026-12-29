@@ -7,7 +7,7 @@ Les références à Balise Psy ne valent ni mandat, ni approbation, ni autorisat
 ## Vérifier une version
 
 Le fichier maître V15.9.2-FINALE de référence a pour empreinte SHA-256 brute
-`96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`.
+`65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.
 La version V15.9.1-FINALE a pour empreinte brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
 La version V15.9.0-FINALE a pour empreinte brute `859b4e1110a772dba8bbac5143b9f026b3bb18c0c3f782a3e56727a97227e162`.
 La référence historique est le commit (V15.9.0) `e7258d6dc5c0e5ffdc10e64fd17459ecd1f02c37`.
