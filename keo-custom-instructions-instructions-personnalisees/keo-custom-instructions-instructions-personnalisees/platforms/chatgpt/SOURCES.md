@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ**.
+Emplacement : Settings → Personalization → Custom instructions (deux champs). Free/Go ≤ 1 500 caractères; offres payantes ≤ 5 000. Fichiers existants free/paid.
+Seuils : 1 500 car. (Free/Go); 5 000 car. (payants)

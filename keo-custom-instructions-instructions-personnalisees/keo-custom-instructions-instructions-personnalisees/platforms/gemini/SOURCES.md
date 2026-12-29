@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ**.
+Emplacement : Settings → Personal context → Your instructions for Gemini → Add +; fichiers existants personal-context.txt et skill-instructions.md.
+Seuils : Champ Personal context (seuil officiel NON_PUBLIÉ)

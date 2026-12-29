@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Création de Bot avec champ Prompt (nom, description, prompt, compétences); Custom Persona dans les paramètres (source secondaire).
+Seuils : Bot prompt; seuil NON_PUBLIÉ

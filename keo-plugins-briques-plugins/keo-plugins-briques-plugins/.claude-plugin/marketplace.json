@@ -1,0 +1,18 @@
+{
+  "name": "keo-udvi-ebp",
+  "owner": {
+    "name": "av974"
+  },
+  "metadata": {
+    "description": "KEO-UDVI-EBP V15.9.2-FINALE",
+    "version": "15.9.2"
+  },
+  "plugins": [
+    {
+      "name": "keo-udvi-ebp",
+      "source": "./",
+      "description": "Méthode KEO-UDVI-EBP V15.9.2 : compétence complète, six rôles d'orchestration et connexion au serveur MCP public KEO, en lecture seule. Ne remplace pas un professionnel.",
+      "version": "15.9.2"
+    }
+  ]
+}

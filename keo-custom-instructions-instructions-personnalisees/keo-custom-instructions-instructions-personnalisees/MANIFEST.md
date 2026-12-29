@@ -1,121 +1,123 @@
-# MANIFEST — KEO_CUSTOM_INSTRUCTIONS
+# MANIFEST — keo-custom-instructions-instructions-personnalisees
 
-- Généré le : 2026-12-29T03:39:24.578946+00:00 (UTC)
-- Fichiers : 113 (dont ce manifeste) — Taille totale hors manifeste : 296,695 425 octets
-- Source maîtresse : `keo-udvi-ebp.md` V15.9.2-FINALE (paquet `KEO-UDVI-EBP_maitre-master`), brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`
-- Empreinte normalisée §7.2.1 (hors ligne `**SHA-256:**`) : `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`.
+- Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
+- Fichiers : 116, dont ce manifeste ; taille hors manifeste : 299 139 octets
+- Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
 |---|---:|---|
-| `CHANGELOG.md` | 4,791 | `802398962ccc7f009abfd1b4da3ae72973a6d49c6fe348aa158d4c5e13884765` |
-| `INSTALL-GUIDE.md` | 5,238 | `3db144e090d421712bdd40050d7c26b1e51e93f510bb1dbfaba49d7988862cf7` |
-| `INSTRUCTIONS_PAR_DEFAUT.txt` | 3,778 | `712f9a13b85e56fb5751c4fa3a9f570e187f8beb4a914c61bf8705d1a6feb840` |
-| `README.md` | 3,725 | `7a8d10384f97b642511c00a32a380195402c10f8f1f12f4a33c76c7f50b337a7` |
-| `compact/KEO_INSTRUCTIONS_COMPACT.md` | 3,663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` |
-| `manifests/character-limits.csv` | 4,453 | `73e7f63228c7e14c01eca1ecc12eb46ff7be061f6dde1ebe3e6e90e2c9c260df` |
-| `manifests/compatibility.csv` | 2,432 | `d9841e439adfe44576bebd4d430c76f31dab2bcc5967bc09b03e072a865da851` |
-| `manifests/coverage-matrix.csv` | 2,578 | `a40583fc23d03131d3158cecc93f33eba0069c428786eecb5d297fce39ebe006` |
-| `manifests/measured-lengths.csv` | 905 | `fe205d05fde579fce12994cf0c2a44a0afee812799eb5d8bf0e4e9d309883b79` |
-| `master/KEO_INSTRUCTIONS_COMPLETE.md` | 8,966 | `10feaf8bb1f2ec07c6ec745768524fa06890ec00191a7263824dee9f8d21f69f` |
-| `minimal/KEO_INSTRUCTIONS_MINIMAL.md` | 2,234 | `521176b6d52fb815bef20649dbfb9015b721d7421c1849582594381dc3e32eb6` |
-| `multi-ia/README.md` | 3,227 | `72dd0f25447840dd574aa7361be466412a7edb265c545d9dab6b4241751d5b8e` |
-| `multi-ia/master-prompt-universel.md` | 5,452 | `b77a56576a0ed15248d031c4f7e1a706b8fdd5648115d6027f226a228798d86d` |
-| `multi-ia/matrice-couverture-ia.csv` | 3,721 | `caefd2fe0e19adc9fad53607b252059ebc201746388d12be63d99e737cca9b78` |
-| `multi-ia/matrice-couverture-ia.md` | 6,928 | `543e6cf46ba8a87efb750ea565a8c665dfb92bd9c9424b3f70cd66793e92e73c` |
-| `multi-ia/orchestration-multi-ia-honnete.md` | 4,236 | `511e2f57775c32a706141f4dfa43a39e93718547800c4c4da0a82e78d5e6c040` |
-| `multi-ia/repli-sans-champ.md` | 3,856 | `7b39dcf22c5da2bb4c415d46ef2b78b2af1c723d8a29459c12d5855d8f9788fe` |
-| `platforms/accio/SOURCES.md` | 1,161 | `1d6e234c66f64689111046184a2b4d473c0b64640ae9f2508150bda885304244` |
-| `platforms/accio/instructions.md` | 3,409 | `94a7b1f7569b8686a7d86c95d95fa95ddc70cdce6fcab1a0ce557289d075719b` |
-| `platforms/agnes/SOURCES.md` | 1,212 | `5336ebfa1ea88a03a5a85e06db074a846dbc78f358530ec07e46d99531106c33` |
-| `platforms/agnes/instructions.md` | 3,398 | `d4bee0b59f4af4953c80c5440ed9d323991694e77fd02375bfa581c9060b10b3` |
-| `platforms/alice-ai/SOURCES.md` | 1,101 | `25fbac8d37c4f803e86ab50a0616c20391f21df0505ab3387ba0962f01ae29c3` |
-| `platforms/alice-ai/instructions.md` | 3,463 | `0e5aff2b60d0b9e80051a028e49c6ce026738a00d893c9b0438d1b76b384e2de` |
-| `platforms/ask-me/SOURCES.md` | 1,009 | `b3f270851533171dd7d84bf78a899f0600bb5ed2e58083ba00ca5a1a55635851` |
-| `platforms/ask-me/instructions.md` | 3,417 | `0f066c184bb4ccaab8ebce1993fd045d5576fb067e3114e439c701577d5b21eb` |
-| `platforms/canva/SOURCES.md` | 1,249 | `47fd5a10525bd5df9efee585e021fbae5fe737b15f0439cde34317f76ce65999` |
-| `platforms/canva/instructions.md` | 3,785 | `d9640636ae9d16e7c00a38d10b22998730265b6094b082e4be7f264941409da9` |
-| `platforms/chatgpt/SOURCES.md` | 1,002 | `b1dd8642c3a43d8d101769966e3f8942c47b62c0499affa88a34dacdef12a3b7` |
-| `platforms/chatgpt/guide.md` | 1,785 | `f63ee0c025384cca4e901a3f6066f98cacf45f157cb90fc4ed74460031593ef7` |
-| `platforms/chatgpt/instructions-free.txt` | 1,423 | `9baba9a153b6896703d9afe6cb8d4a49154f82b09f6f1eb916c45b525d3d1877` |
-| `platforms/chatgpt/instructions-paid.txt` | 3,367 | `4b8f2699fc803c129d664f1c27dd623c7611bb80f427642837af79f5e6ef6a5e` |
-| `platforms/chatgpt/instructions.md` | 3,456 | `4b731eb4bc4baf9c2f3fded02175b2bd06663921eae0c65f16a590d748ac0f86` |
-| `platforms/claude/SOURCES.md` | 997 | `b1fbc4e5bb892d2af666e70b46d54d60a8f7bab04dca1866d54de213d4e72368` |
-| `platforms/claude/instructions-for-claude.txt` | 3,109 | `04c4d78a99680a69a5f619b476b6c244a018321d15f166249ddcb022ad44e8dc` |
-| `platforms/claude/instructions.md` | 3,468 | `aad82c0dfe67fa0895236c17f209d5dad40b5909d0b1befeccb55f16d48dec94` |
-| `platforms/claude/note.md` | 1,415 | `5cb32dcd643feaed42b1b143f1f7e70c2826326fd13f5465853f8029ceebe463` |
-| `platforms/claude/system-prompt.txt` | 3,247 | `26cc269992fefaa929ef4a047e98f2893458df92b5cc04c5fb13f95a0d4fc41c` |
-| `platforms/clever-ai/SOURCES.md` | 881 | `c30ca0465c23bce4939b59e8fe52741a2f1256b9b78f91e86d2f1247c5771262` |
-| `platforms/clever-ai/instructions.md` | 3,513 | `710499eb58ed67b09c46556f3a62f14a930dbd39a2bdf5d934dd4711cf71949f` |
-| `platforms/copilot/SOURCES.md` | 1,430 | `1c32763facf1301e34b37d92e8e11279eadd0707db650f7f391bfb47bf459d1c` |
-| `platforms/copilot/instructions.md` | 3,521 | `61ef20231c9e7ee009c915b2aec464ecbb381f2471a516557f95f9477e9da903` |
-| `platforms/deepai/SOURCES.md` | 1,080 | `69d4039e7e90b983053b2b1c8e71f0567f21b1b091817c3a983c51812bcff69f` |
-| `platforms/deepai/instructions.md` | 3,418 | `75b80889ed5d8a9cd669727db2e4c1397448b59b47ecea3f86e9fbd683a093cb` |
-| `platforms/deepseek/SOURCES.md` | 955 | `65b6e43e5b7c0e412faba988c320924154306423bb2260f54b4efa733b571f8c` |
-| `platforms/deepseek/instructions.md` | 3,398 | `ea01910c0fe4c8efbb3a656f005853575a28129b80feade2512cdac749f31964` |
-| `platforms/deepseek/personalization.txt` | 1,333 | `6c56976d06c9e4d1b9e1acd4423f095d7156d5bf5bec47a3956101cce7f846d7` |
-| `platforms/deepseek/system-message.md` | 1,958 | `77c57e989ae53761160e5e3150456c2df54beca467b6ac4ce3aceb7f8b86ea1f` |
-| `platforms/dola/SOURCES.md` | 952 | `6b8a18113d89787ef881d2776af41df2d30b15c6b0edc82ae3cadc05beea1838` |
-| `platforms/dola/instructions.md` | 3,468 | `91e42eb5f2260339ba44357a8a24377067f397e4a81cd9e296a3a59e8b49128f` |
-| `platforms/dola/skill-readiness.md` | 1,452 | `adeafe8c330e6f6e92cd041fda7f9263e7d8234cbf21e471564fcbc7a6c654e9` |
-| `platforms/duck-ai/SOURCES.md` | 1,375 | `baee67fd946d96fc01f36b2fbdfed2c18b091359a4f40c45c1ad3544da1066b0` |
-| `platforms/duck-ai/instructions.md` | 3,447 | `974c5aa1771e58046c1e5cbf66c6a1c1918b341ed5ccbcb01fa6d2a9684b4769` |
-| `platforms/gemini/SOURCES.md` | 928 | `24d14984da8e1714bb6fd08391a278a72c07e6d27e0786d126a01b0acc2fa77b` |
-| `platforms/gemini/instructions.md` | 3,448 | `328eb3289b5dbe807e057a2e128c6f84e65f0ee0403cf1e7f9c3cf74cdf7130f` |
-| `platforms/gemini/note.md` | 1,592 | `1ff5e54f63acfb41064d774770a84a2ce741ea45ea6d1b9cdd34ce1e8f9ec33d` |
-| `platforms/gemini/personal-context.txt` | 2,216 | `f396dcfe93e2720ac78a411230af182bc7b374ba7b248bc9cc0d0619d8dcac0a` |
-| `platforms/gemini/skill-instructions.md` | 2,427 | `c2f82d15af4c915da31f4c0e20e3019a47aa0e700f702037b6c3aa526463d859` |
-| `platforms/grok/SOURCES.md` | 930 | `d2360ba50cc352bd8844453b660f17b02c231c2f3d6d04828783b02b7b309594` |
-| `platforms/grok/custom-instructions.txt` | 2,429 | `eaf365766ece1977196127f2e4131fc257323f5cf090c075544d896decd71ad5` |
-| `platforms/grok/instructions.md` | 3,400 | `dbdc7afa656de3fa7591774926c1e731d826f780ee8af5547cab493af918c9f0` |
-| `platforms/grok/system-prompt.md` | 1,964 | `9f82e571c07be7837204d2c9b13e45ef8d0c107ec1e39f96c3d1ad943b5872b9` |
-| `platforms/kagi-assistant/SOURCES.md` | 1,426 | `12e38982028b95cfc6b9f0e1aa77a5f104714accb14664488404222a205580d8` |
-| `platforms/kagi-assistant/instructions.md` | 3,531 | `238c4b476f2f205e93ed69b4a21692f5651bf57ab65182c44cbde00cb769f47c` |
-| `platforms/kimi/SOURCES.md` | 1,147 | `3342940f3d881e43e7c2a653ff3821f2bae52414901e7f31424d8cf4e7cd7a9c` |
-| `platforms/kimi/instructions.md` | 3,408 | `ce8ac61ada0dcd34bfeb1978636fd315cce3625775281c9751637a65eb0081fd` |
-| `platforms/lovable/SOURCES.md` | 1,177 | `05300b18f9032fb5ee173da1d3c5bd7ed8a9854a5e9239db0d1b453870951267` |
-| `platforms/lovable/instructions.md` | 3,424 | `c451f6898e461971b7801252f864ba3c94cb849b31ed286659aa8ba47c7be154` |
-| `platforms/lumo/SOURCES.md` | 1,177 | `120a7bd3aac838817ff910c38a73f858a2bc5f5ce68b7663254680a1e9a99898` |
-| `platforms/lumo/instructions.md` | 3,507 | `bf3ea48e67fd9cd7534c7425ef07243b7c34b10bc9ccb3a5cc1a82ba3602b1c6` |
-| `platforms/luzia/SOURCES.md` | 1,185 | `ca2a75516b29e10cbe7001089fad8c8bb0747e7d3eee20f66576dbb897a1cf6f` |
-| `platforms/luzia/instructions.md` | 3,466 | `cb715b32c6d434837bfd845517dd691f28a4bb9afa6c1ea0e07924fab254f9c8` |
-| `platforms/manus/SOURCES.md` | 1,318 | `67fcace20b0ac0d39699afbe5dd24f3a6ab3c8f92140ebde1462be43f6bb00f0` |
-| `platforms/manus/instructions.md` | 3,491 | `41fb15427da189ab420f6a3f5c9eb632c81ca1787c6587715b5fa637a9d2a3a1` |
-| `platforms/matrice-36-ia.csv` | 8,863 | `ab536be2cf60608309d531f811c3f3b0a5be439470b674942850fb09fb75769e` |
-| `platforms/matrice-36-ia.md` | 1,936 | `f93fa6176c0967e900025b4b5aa0f28149dd9ea9fcc495af9b1eaed0220133d5` |
-| `platforms/merlin/SOURCES.md` | 1,292 | `42893a1dfa413a76197f32d1e0314b537443a438f3a1183bf27d92bf28103e20` |
-| `platforms/merlin/instructions.md` | 3,425 | `ef0ba40d4c3b9197f31a9ebe6d1299c4d241a2aa8fd8f3679648bdb3618dbf2a` |
-| `platforms/meta-ai/SOURCES.md` | 1,428 | `50a274bf4b9c38097f9d04a098f78ad4c2fca5bb9123e03c7a20d26a83a2d1c3` |
-| `platforms/meta-ai/instructions.md` | 3,542 | `99a78a0fd26d0e4874b58d10d7c170f0fa5df7d617c468e8e37a310826bba9a9` |
-| `platforms/minimax-code/SOURCES.md` | 1,477 | `507171acf4bc937ae78c28ce702c882c0f9e6b99f78c640d5f8200e9000e9850` |
-| `platforms/minimax-code/instructions.md` | 3,402 | `901dfd0f059d8f0302c1f184266580bf1a54e7728ee181ae4a4d72fceb1a4c5e` |
-| `platforms/mistral/SOURCES.md` | 902 | `1a30b43c0139f8f899b2d88bd039dd06281a18b2a078d7c52dd13ad5c87d7f0d` |
-| `platforms/mistral/instructions-courtes.md` | 1,639 | `8c4976d1ed4066a25cad961b60de0ca5574a0ab289f263492929fea9bc111761` |
-| `platforms/mistral/instructions.md` | 3,420 | `002905b1f725628b4debb3ccec6f895e1f199fb6f9d73f354d7de957aed8fd24` |
-| `platforms/monica/SOURCES.md` | 1,257 | `3aee5bb8c10d437a5cec5877ed0ed6a6b4c44633db8dc39e1ed442106bfa1b72` |
-| `platforms/monica/instructions.md` | 3,418 | `47f0def42cb854c8334ddd77c110b82d44b2b981716e57673d2bc2e5d2e12c26` |
-| `platforms/notebooklm/SOURCES.md` | 1,499 | `3777e49f51add5599bfb128d3fa4897e75cdd64c7960022b225827cadaf39436` |
-| `platforms/notebooklm/instructions.md` | 3,565 | `511dc8319a8fc8df6e08b00dded1ab24e02e20ed252834b52850973f7d1ba9af` |
-| `platforms/notion/SOURCES.md` | 1,223 | `380063a2b4e85b18f8630cd93c1953faa2fa723f5dad5728000f0451bd829da6` |
-| `platforms/notion/instructions.md` | 3,423 | `43913e1826302b3700d6d1d4c318e7c5cf5dc7ba06a4731f9690472e3c952e55` |
-| `platforms/perplexity/SOURCES.md` | 1,410 | `3eead66a99280f86e564035b74bc1e1373ed8d07ab4052ffd426d8a11b87febf` |
-| `platforms/perplexity/instructions.md` | 3,521 | `d1681c4ab92f757e17343762b53118ab96b76cc84fd3ff990d43f25c59a7ee80` |
-| `platforms/poe/SOURCES.md` | 1,298 | `09f9ce3322ad44748db58a5ccb85f2e3582caed31b1857806658c755db22b7d6` |
-| `platforms/poe/instructions.md` | 3,419 | `483551aafbf29b64f917998dda58959368dc1ac9ffb4ea334e33c7bb1a110cf9` |
-| `platforms/qwen/SOURCES.md` | 927 | `f391d733242c32243e6af67713bd714b99047c7e8f4d40ad56540805020042a4` |
-| `platforms/qwen/custom-instruction.txt` | 2,251 | `df3149e8174a55b282047dd879b13a0b255c30129b2b2cebfeae505ee00ed905` |
-| `platforms/qwen/instructions.md` | 3,455 | `cebe522ff2f0f03de89b1da9776d55cb68e4117ca3f51b9a97ed19c5d706a28e` |
-| `platforms/qwen/system-message.md` | 2,109 | `b7e4046e4061aab7fe45b1a00ac4f59f6229c7c3c4ec4d13b39ba2afea6e530d` |
-| `platforms/saanora/SOURCES.md` | 983 | `4ebab77f2ed6b1c5fe706fe5dadabb02a93de8e0d518a3fc33ed2978b4b3361d` |
-| `platforms/saanora/instructions.md` | 3,400 | `e27f28f72d249f75252f8170bd61e36ed7d247e1d10b40e92cddd85348112237` |
-| `platforms/skywork/SOURCES.md` | 1,244 | `b5ae8b315bf06fb70c4ec3418c3cd83271bd59082ff016b26aee71a67e5a2d15` |
-| `platforms/skywork/instructions.md` | 3,497 | `a939900627bf5bcae078d5141ff4824a6482a97f23436792f3d4ea11e5473b3e` |
-| `platforms/teti/SOURCES.md` | 978 | `edd9ab828be869476da21f0f56bcc1a4dbd71a37fe12b5c43f00c1e97247ead0` |
-| `platforms/teti/instructions.md` | 3,414 | `46c90e9571eaa24846b2b8f1018d6ad38390eabb13426e7551b6415295517e6f` |
-| `platforms/venice-ai/SOURCES.md` | 1,402 | `f44998b0b41ab02675cf1586403cbdac52a3f0372dfa500be3f868e6ca0cc5bf` |
-| `platforms/venice-ai/instructions.md` | 3,467 | `c0bb5447e80f87664b02daf4174fbdae09edd77e0972a5afdf564709bc04c84b` |
-| `platforms/zapia/SOURCES.md` | 981 | `9552162eb0c2c5f0eacc3eaed80bce595906b97f51bafaf511f03b8385e201e0` |
-| `platforms/zapia/instructions.md` | 3,420 | `800ea8e6a86ac726567c1c896865e6c4b959b68f36309ef356ffb38dbc01f63f` |
+| `1-COMPTE.txt` | 1 300 | `5768e7d5a06a29552b57c2845fbc1cddb5a9987bc05babc921c8f6c932f39f8c` |
+| `2-PROJET-OU-BOT.txt` | 2 720 | `6269afdb508078c84ec9e765bb43525aafc0b540a1f98c0ada2dcd334812fd77` |
+| `CHANGELOG.md` | 5 330 | `ef2e9db95fbb35f1a3eaa2e433152aa0076a0583c2fe02be32eb0c075105056b` |
+| `INSTALL-GUIDE.md` | 5 392 | `6252e5e6ccfb66fa3b890266e2d04f6117a5fbe7881c194b6278097ec3bdf807` |
+| `INSTRUCTIONS_PAR_DEFAUT.txt` | 3 778 | `712f9a13b85e56fb5751c4fa3a9f570e187f8beb4a914c61bf8705d1a6feb840` |
+| `README.md` | 4 142 | `961ce93f6d413b519b46250049c668a7ff4d41fe59916c027fcea2b9cf68724f` |
+| `compact/KEO_INSTRUCTIONS_COMPACT.md` | 3 663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` |
+| `manifests/character-limits.csv` | 4 452 | `08824e7e32529cb24c62495e0a43c6b41f8615dc1e357de9f915745cc286a821` |
+| `manifests/compatibility.csv` | 2 422 | `cbafd6f7e0d1269b30dbf62332bc6bcd180fd6413e854a9cf88d270b910a9d31` |
+| `manifests/coverage-matrix.csv` | 2 582 | `7d825efc0b2aede51a616472c1f80b1f592d014076b57bf26b2ad1de5599f554` |
+| `manifests/measured-lengths.csv` | 893 | `d28e7625f5117679248395eba14228f4546154fbe4f189c206a03c44e3957ec8` |
+| `master/KEO_INSTRUCTIONS_COMPLETE.md` | 8 966 | `10feaf8bb1f2ec07c6ec745768524fa06890ec00191a7263824dee9f8d21f69f` |
+| `minimal/KEO_INSTRUCTIONS_MINIMAL.md` | 2 234 | `521176b6d52fb815bef20649dbfb9015b721d7421c1849582594381dc3e32eb6` |
+| `multi-ia/README.md` | 2 879 | `41deb57f29f84c4def9d6c65febb4778ea07b53460c956955ca474b99815408c` |
+| `multi-ia/master-prompt-universel.md` | 5 452 | `b77a56576a0ed15248d031c4f7e1a706b8fdd5648115d6027f226a228798d86d` |
+| `multi-ia/matrice-couverture-ia.csv` | 3 721 | `caefd2fe0e19adc9fad53607b252059ebc201746388d12be63d99e737cca9b78` |
+| `multi-ia/matrice-couverture-ia.md` | 6 928 | `543e6cf46ba8a87efb750ea565a8c665dfb92bd9c9424b3f70cd66793e92e73c` |
+| `multi-ia/orchestration-multi-ia-honnete.md` | 4 243 | `1fb512e5194a60394c46c66406fd742d5dfa75d2b620c9f1f03411622a83498e` |
+| `multi-ia/repli-sans-champ.md` | 3 856 | `7b39dcf22c5da2bb4c415d46ef2b78b2af1c723d8a29459c12d5855d8f9788fe` |
+| `platforms/accio/SOURCES.md` | 1 395 | `076a45674746ae737a19e2a463aa0158f1f5e7f8d0c63dfd1bf2fb35512276d7` |
+| `platforms/accio/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/agnes/SOURCES.md` | 1 438 | `686806f1150f70f0f6688a2f06326893ac8c4c7263a5b586d08921a3703ffca0` |
+| `platforms/agnes/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/alice-ai/SOURCES.md` | 1 390 | `19f93290b39e332d11b064f7992db54c86ff55c1d3d4e3ed77b2c3698dcb500b` |
+| `platforms/alice-ai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/ask-me/SOURCES.md` | 1 257 | `701c03fe9903464083ffb345e2b99c6a51582a7c0217fd1c8168c2d782564f52` |
+| `platforms/ask-me/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/canva/SOURCES.md` | 1 850 | `3a25aca341dc04912304f9dea24482cc38fbf81d411231598f444e8c267daaa6` |
+| `platforms/canva/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/chatgpt/SOURCES.md` | 1 277 | `55a701c280b9d1759a541d322f168cf869ed90d6bb682edb87f5ac867583b5a5` |
+| `platforms/chatgpt/guide.md` | 1 785 | `f63ee0c025384cca4e901a3f6066f98cacf45f157cb90fc4ed74460031593ef7` |
+| `platforms/chatgpt/instructions-free.txt` | 1 423 | `9baba9a153b6896703d9afe6cb8d4a49154f82b09f6f1eb916c45b525d3d1877` |
+| `platforms/chatgpt/instructions-paid.txt` | 3 367 | `4b8f2699fc803c129d664f1c27dd623c7611bb80f427642837af79f5e6ef6a5e` |
+| `platforms/chatgpt/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/claude/SOURCES.md` | 1 282 | `eeef75ccd4c83a53514f8981f985ac39e7b7d2267c47440a6f61b6a55b25c8ab` |
+| `platforms/claude/instructions-for-claude.txt` | 3 109 | `04c4d78a99680a69a5f619b476b6c244a018321d15f166249ddcb022ad44e8dc` |
+| `platforms/claude/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/claude/note.md` | 1 415 | `5cb32dcd643feaed42b1b143f1f7e70c2826326fd13f5465853f8029ceebe463` |
+| `platforms/claude/system-prompt.txt` | 3 385 | `57988470d8af0a102af0165186f658c92709f4cc865a81c51a55961b54053f66` |
+| `platforms/clever-ai/SOURCES.md` | 1 220 | `b05c8d3996d12caf316172dc544d37477659f533892596df43251a1d7a14a0a9` |
+| `platforms/clever-ai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/copilot/SOURCES.md` | 1 769 | `e48464fb913c1b0da0d31743f64be8d0b26dd8f7893ac9f778c74e87358cc94d` |
+| `platforms/copilot/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/deepai/SOURCES.md` | 1 329 | `a3f98db609884a2d7d0a1484ad2e51cd5b5c0d6c927e91f70f048a4f88ec9303` |
+| `platforms/deepai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/deepseek/SOURCES.md` | 1 810 | `003fb793837fdb44114a793e9a53c74519c183e7cee2f495435f51252c2c24cc` |
+| `platforms/deepseek/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/deepseek/personalization.txt` | 658 | `c3bebe843531f46ec2ec30214adf9cb7ccdf7a3ddc737ddcc30a2a6bd92755f0` |
+| `platforms/deepseek/role-court.txt` | 241 | `37198d3d9b238bd1b9f9b2792481616bc2b6b87167080860b468a67ef240245d` |
+| `platforms/deepseek/system-message.md` | 1 958 | `77c57e989ae53761160e5e3150456c2df54beca467b6ac4ce3aceb7f8b86ea1f` |
+| `platforms/dola/SOURCES.md` | 1 246 | `a4f2dad53d9695a656fca77251239a56c5a945b12607aa4032e793a9ef5ea42d` |
+| `platforms/dola/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/dola/skill-readiness.md` | 1 452 | `adeafe8c330e6f6e92cd041fda7f9263e7d8234cbf21e471564fcbc7a6c654e9` |
+| `platforms/duck-ai/SOURCES.md` | 1 652 | `fbc899f197b57d2360664608bdb6740897e23fbace6ba4c6a0f37dbfdb3bd2d2` |
+| `platforms/duck-ai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/gemini/SOURCES.md` | 1 196 | `c58748357cb152fdcf9d720375bfebbe264a36bd85e894d7b0ce68e790d95a2d` |
+| `platforms/gemini/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/gemini/note.md` | 1 592 | `1ff5e54f63acfb41064d774770a84a2ce741ea45ea6d1b9cdd34ce1e8f9ec33d` |
+| `platforms/gemini/personal-context.txt` | 2 216 | `f396dcfe93e2720ac78a411230af182bc7b374ba7b248bc9cc0d0619d8dcac0a` |
+| `platforms/gemini/skill-instructions.md` | 2 427 | `c2f82d15af4c915da31f4c0e20e3019a47aa0e700f702037b6c3aa526463d859` |
+| `platforms/grok/SOURCES.md` | 1 156 | `ed3f5471aa586395475f4dc795e1e4a916d5a5a8e99b7814d26adba9f5c9f453` |
+| `platforms/grok/custom-instructions.txt` | 2 429 | `eaf365766ece1977196127f2e4131fc257323f5cf090c075544d896decd71ad5` |
+| `platforms/grok/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/grok/system-prompt.md` | 2 030 | `7a9193d934514c855057128b11b53de6cbd75942bcf66db0389248fc30bcb793` |
+| `platforms/kagi-assistant/SOURCES.md` | 1 778 | `428f1e4286792f1b4250a9f3a01d2bf875ed8396a1e7fcd8dd81e4bd6042be13` |
+| `platforms/kagi-assistant/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/kimi/SOURCES.md` | 1 373 | `d0016d5542f77768cc0c1c106aebbf86a2e44eae2c023b698ea93519f77c1594` |
+| `platforms/kimi/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/lovable/SOURCES.md` | 1 429 | `009c2092eff1c6606e9b3c01f1614dc09a80548f631ac237d3f9c622471aee38` |
+| `platforms/lovable/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/lumo/SOURCES.md` | 1 515 | `661f0f3b9beff1c6900fc6012fa58e94ed4612674661931b8b073d336d56cae3` |
+| `platforms/lumo/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/luzia/SOURCES.md` | 1 481 | `83896de122316d1c2b8038dc72768547e55cfbfcebcd1fce6e4c0aa8e14d2d61` |
+| `platforms/luzia/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/manus/SOURCES.md` | 1 641 | `6f2dedf58087c309370810d65f4dccd19ae4399c6a55c2585a579e96129b8cb4` |
+| `platforms/manus/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/matrice-36-ia.csv` | 8 826 | `d52653500b5045676405e72d0138ca74165eda00996fa164b2758fbc1f6be966` |
+| `platforms/matrice-36-ia.md` | 1 936 | `f93fa6176c0967e900025b4b5aa0f28149dd9ea9fcc495af9b1eaed0220133d5` |
+| `platforms/merlin/SOURCES.md` | 1 546 | `ae48cbf39798f2ec25b10914591ed8a46091314a49f4cbbaae228b9c3b716e4d` |
+| `platforms/merlin/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/meta-ai/SOURCES.md` | 1 798 | `e0f9211c33874e7d68b70172191ff6a64449e980158c13a421d194b92ef1172e` |
+| `platforms/meta-ai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/minimax-code/SOURCES.md` | 1 703 | `b145bd0116e4c21b3f2a74641eb93d91058125bd77bfa6c4d5572c6c557303fb` |
+| `platforms/minimax-code/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/mistral/SOURCES.md` | 1 143 | `189c9066a093ae7dd6637df42a4be7877902437dc636137e7f9d535b7b36fa40` |
+| `platforms/mistral/instructions-courtes.md` | 1 639 | `8c4976d1ed4066a25cad961b60de0ca5574a0ab289f263492929fea9bc111761` |
+| `platforms/mistral/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/monica/SOURCES.md` | 1 504 | `359184188302241047edaa7d38e55e77b69bd842800a14ea53aefc29c9143000` |
+| `platforms/monica/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/notebooklm/SOURCES.md` | 1 871 | `ec4b616226dbf289996d392722f7f36ad74d7562a80c4a334ef279951c7b3d22` |
+| `platforms/notebooklm/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/notion/SOURCES.md` | 1 472 | `63d25d33d0ec2d5987c5e80d46540e3ddab6d2c92ce5d4644c14d68eba3c5d11` |
+| `platforms/notion/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/perplexity/SOURCES.md` | 1 756 | `a5b6f6c251ed17e218278865321e4d59329547fbaf396d95e13b8b020ec4e58f` |
+| `platforms/perplexity/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/poe/SOURCES.md` | 1 541 | `4622b33811d3a5efdaa31a1ab0cf13f7f929e99dbf16c74932203fd071b53d29` |
+| `platforms/poe/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/qwen/SOURCES.md` | 1 203 | `a31180c299e8e7a6893ac7bb6afaa146703caa89956d9625387ffcc91b9e027d` |
+| `platforms/qwen/custom-instruction.txt` | 2 251 | `df3149e8174a55b282047dd879b13a0b255c30129b2b2cebfeae505ee00ed905` |
+| `platforms/qwen/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/qwen/system-message.md` | 2 109 | `b7e4046e4061aab7fe45b1a00ac4f59f6229c7c3c4ec4d13b39ba2afea6e530d` |
+| `platforms/saanora/SOURCES.md` | 1 213 | `624c9ca950bd1950557ad80701c92e26824ae4a9c61a3bdc583bfb0d25f31aea` |
+| `platforms/saanora/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/skywork/SOURCES.md` | 1 571 | `f001960f1e8be90607a587d832506144d0d0c7a6cd6dc2cba9538675c2db6f4b` |
+| `platforms/skywork/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/teti/SOURCES.md` | 1 225 | `138468f9dfc87b728e90e177958cf6a757e09be9baa7936970a2807cdbd4c8b2` |
+| `platforms/teti/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/venice-ai/SOURCES.md` | 1 695 | `2f8eb8e64310419ebab6019d9b1b7252ecc115bfc7cde8c55cc3099dd19b7666` |
+| `platforms/venice-ai/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
+| `platforms/zapia/SOURCES.md` | 1 233 | `c63ac0b95aafd10e4b8121decf252b7276d9d025c70da9142099540fafa4cf55` |
+| `platforms/zapia/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
 | `source/README.md` | 380 | `7eb32c7c3af06b8af3e52d0edb2c0890fe9305ebb71dc5c0f278cf76d338b349` |
-| `tests/length-check.py` | 7,948 | `78fc394adbd09537bfa9b422d1a3f78764c538469b12d81b9e61c2906cbf317d` |
-| `tests/rapport-tests.md` | 1,735 | `cc8e8ada4a7694b1cf7eede4784c343fb7cbcd01f6ae8ecf6e1b668afcbcacc6` |
-| `tests/resultats.json` | 3,317 | `3fb37e0e126723f63cfb421c04ceb5263cc62ab0f80a129d0b2627e7d3594cf1` |
+| `tests/length-check.py` | 7 948 | `78fc394adbd09537bfa9b422d1a3f78764c538469b12d81b9e61c2906cbf317d` |
+| `tests/rapport-tests.md` | 1 735 | `cc8e8ada4a7694b1cf7eede4784c343fb7cbcd01f6ae8ecf6e1b668afcbcacc6` |
+| `tests/resultats.json` | 3 317 | `3fb37e0e126723f63cfb421c04ceb5263cc62ab0f80a129d0b2627e7d3594cf1` |

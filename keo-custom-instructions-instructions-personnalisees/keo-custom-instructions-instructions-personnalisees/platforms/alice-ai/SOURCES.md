@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Assistants : élément central = system instruction (rôle, règles de communication, connaissances sur l'utilisateur); académie officielle du produit.
+Seuils : System instruction de l'assistant; seuil NON_PUBLIÉ

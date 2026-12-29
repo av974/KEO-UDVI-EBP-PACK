@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "keo-knowledge-bridge": {
+      "type": "http",
+      "url": "https://keo-knowledge-bridge.lovable.app/mcp"
+    },
+    "keo-a2a": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/connexions/keo_a2a_mcp.py"
+      ],
+      "env": {
+        "KEO_A2A_CLE": "${KEO_A2A_CLE:-}"
+      }
+    }
+  }
+}

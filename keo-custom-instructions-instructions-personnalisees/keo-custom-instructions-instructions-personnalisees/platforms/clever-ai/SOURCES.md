@@ -14,3 +14,8 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **NON_VÉRIFIÉ** — Aucune documentation officielle d'un champ d'instructions persistants pour « Clever AI » trouvée ; seuls des guides génériques de tiers. Repli par brief à chaque conversation.
+> Repli : coller le bloc KEO en tête de conversation ; aucune persistance serveur revendiquée.

@@ -22,7 +22,7 @@ tant que des modèles distincts ne sont pas observables.
 3. **Convergence honnête** : un accord de plusieurs IA ne crée pas une preuve. Il est
    noté `[CONVERGENCE RAPPORTÉE]` ; la vérification factuelle exige une source primaire
    (URL exacte, date de consultation).
-4. **Pas de connecteur inventé** : le dossier `04-plugins-gabarits/` fournit des
+4. **Pas de connecteur inventé** : le dossier `keo-plugins-briques-plugins` fournit des
    gabarits vierges (schémas, README, modèles MCP/A2A). Aucun branchement réel, aucune
    clé, aucun service n'est activé dans ce ZIP.
 5. **Confidentialité** : ne pas envoyer de secret, clé, identifiant ni donnée

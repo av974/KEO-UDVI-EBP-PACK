@@ -11,7 +11,7 @@ PKG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Aucun chemin de session d'une ancienne exécution n'est codé en dur.
 MASTER = os.environ.get("KEO_MASTER", "")
 if not MASTER or not os.path.exists(MASTER):
-    for _cand in (os.path.join(PKG, "source", "keo-udvi-ebp.md"),
+    for _cand in (os.path.join(PKG, "skills", "keo-udvi-ebp", "source", "keo-udvi-ebp.md"),
                   os.path.abspath(os.path.join(PKG, "..", "KEO-UDVI-EBP_maitre-master", "keo-udvi-ebp.md"))):
         if os.path.exists(_cand):
             MASTER = _cand
@@ -37,7 +37,7 @@ def read(p):
     with open(p, encoding="utf-8") as f: return f.read()
 
 # P01 identité source [CORRECTION 2026-12-11]
-copy = os.path.join(PKG, "source", "keo-udvi-ebp.md")
+copy = os.path.join(PKG, "skills", "keo-udvi-ebp", "source", "keo-udvi-ebp.md")
 if not os.path.exists(copy) and MASTER and os.path.exists(MASTER):
     copy = MASTER
 if os.path.exists(copy):

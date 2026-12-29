@@ -1,12 +1,24 @@
-# KEO_CUSTOM_INSTRUCTIONS — textes prêts à coller dans « Instructions personnalisées » (Paramètres de l'IA)
+# Instructions personnalisées KEO-UDVI-EBP V15.9.2-FINALE
 
-## Objet
+## Quel texte coller ? Deux choix, un seul à utiliser
 
-Ce package fournit des **textes courts et prêts à coller** dans le champ réel d'instructions personnalisées des Paramètres de l'IA, plus des variantes longues pour fichiers joints ou API. Il ne prétend pas qu'un ZIP s'importe dans un champ : on copie le texte indiqué par plateforme (`INSTALL-GUIDE.md`).
+| Où collez-vous le texte ? | Fichier | Longueur |
+|---|---|---:|
+| Réglages du compte (« instructions personnalisées », « personnalisation ») | `1-COMPTE.txt` | 1 264 caractères |
+| Instructions d'un projet, d'un bot, d'un agent ou d'un assistant | `2-PROJET-OU-BOT.txt`, plus le fichier `keo-udvi-ebp.md` joint | 2 651 caractères |
 
-## Fichier principal
+- Copier le texte, pas le ZIP.
+- Ne pas coller les deux dans le même champ.
+- Compte + bot ensemble : cela marche, mais c'est inutile.
+- Le fichier `keo-udvi-ebp.md` est dans `KEO-UDVI-EBP_maitre-master.zip`.
 
-- **`INSTRUCTIONS_PAR_DEFAUT.txt`** (3 778 caractères mesurés) : texte générique à coller en premier dans un champ « Instructions personnalisées ». Vérifier la limite du champ de la plateforme avant collage.
+Vérifier dans une nouvelle conversation : `KEO:STATUT`.
+
+**Le reste du paquet est facultatif** : textes adaptés à 36 plateformes, variantes longues et messages système pour les API.
+
+## Texte générique long
+
+- **`INSTRUCTIONS_PAR_DEFAUT.txt`** (3 649 caractères mesurés) : texte générique plus détaillé, pour un champ « Instructions personnalisées ». Vérifier la limite du champ de la plateforme avant collage.
 
 ## Variantes par plateforme (champ réel)
 
@@ -14,12 +26,12 @@ Ce package fournit des **textes courts et prêts à coller** dans le champ réel
 |---|---|---|---|---|
 | ChatGPT Free/Go | Settings → Personalization → Custom instructions (mobile : Settings → Customize ChatGPT) | `platforms/chatgpt/instructions-free.txt` (1 374) | 1 500 car. | VÉRIFIÉ (OpenAI) |
 | ChatGPT payants | même champ | `platforms/chatgpt/instructions-paid.txt` (3 267) | 5 000 car. | VÉRIFIÉ (OpenAI) |
-| Claude | Settings → Your Claude → Instructions | `platforms/claude/instructions-for-claude.txt` (2 689) | non publié | VÉRIFIÉ (Claude Academy) |
-| Gemini | Settings → Personal context → Your instructions for Gemini → Add + | `platforms/gemini/personal-context.txt` (2 038, une entrée par règle) | non publié | VÉRIFIÉ (Google Support) |
-| Mistral | Context → Instructions | `platforms/mistral/instructions-courtes.md` (1 292) | non publié ; concis ; secrets interdits | VÉRIFIÉ (Mistral) |
-| Grok | Settings → Customize Grok → Custom instructions | `platforms/grok/custom-instructions.txt` (2 046) | ~4 000 car. (source tierce) | NON OFFICIEL (UI) |
-| Qwen | Settings → Personalization → Customize Qwen → Custom instruction | `platforms/qwen/custom-instruction.txt` (1 879) | non publié ; UI NON VÉRIFIÉE | NON OFFICIEL (UI) |
-| DeepSeek | Settings → Personalization / Behavior Customization | `platforms/deepseek/personalization.txt` (1 283) | rôle ~240 car. (source tierce) | PARTIEL (UI) |
+| Claude | Settings → Your Claude → Instructions | `platforms/claude/instructions-for-claude.txt` (2 984) | non publié | VÉRIFIÉ (Claude Academy) |
+| Gemini | Settings → Personal context → Your instructions for Gemini → Add + | `platforms/gemini/personal-context.txt` (2 140, une entrée par règle) | non publié | VÉRIFIÉ (Google Support) |
+| Mistral | Context → Instructions | `platforms/mistral/instructions-courtes.md` (1 587) | non publié ; concis ; secrets interdits | VÉRIFIÉ (Mistral) |
+| Grok | Settings → Customize Grok → Custom instructions | `platforms/grok/custom-instructions.txt` (2 341) | ~4 000 car. (source tierce) | NON OFFICIEL (UI) |
+| Qwen | Settings → Personalization → Customize Qwen → Custom instruction | `platforms/qwen/custom-instruction.txt` (2 174) | non publié ; UI NON VÉRIFIÉE | NON OFFICIEL (UI) |
+| DeepSeek | Settings → Personalization / Behavior Customization | `platforms/deepseek/personalization.txt` (642) | rôle ~240 car. (source tierce) | PARTIEL (UI) |
 
 ## Variantes longues et API
 

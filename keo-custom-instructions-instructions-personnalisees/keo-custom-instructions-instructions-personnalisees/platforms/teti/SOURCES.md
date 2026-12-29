@@ -15,3 +15,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ** — Teti publie un document unique et ouvert : The Teti System Prompt (identité, charte, confidentialité, garde-fous), base commune à tous les modèles ; évolution par modification publique.

@@ -1,6 +1,6 @@
 section,titre,fichier_principal,type_couverture,note
-§S,Sommaire,source/keo-udvi-ebp.md,COPIE_INTACTE,Source intacte dans le package
-§S.1,Démarrage rapide,source/keo-udvi-ebp.md,COPIE_INTACTE,Renvoi dans master/section 3
+§S,Sommaire,keo-udvi-ebp.md,PAQUET_MAITRE,Fichier du paquet KEO-UDVI-EBP_maitre-master.zip
+§S.1,Démarrage rapide,keo-udvi-ebp.md,PAQUET_MAITRE,Renvoi dans master/section 3
 §0,Déclaration portée,master/KEO_INSTRUCTIONS_COMPLETE.md §1,RESTRUCTURATION_FIDELE,Hiérarchie reprise
 §1,Noyau portable,knowledge/noyau-portable.md + master §2,COPIE_EXACTE + SYNTHESE,§1 reproduit textuellement
 §2,Registre statuts,master §3 + compact §2,RESTRUCTURATION_FIDELE,Registres techniques et TRI-7 conservés

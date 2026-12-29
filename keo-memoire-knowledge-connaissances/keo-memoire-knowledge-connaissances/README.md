@@ -1,12 +1,18 @@
-# keo-memoire/knowledge — KEO V15.9.2-FINALE
+# Mémoire et connaissances KEO-UDVI-EBP V15.9.2-FINALE
 
-12 fichiers de connaissance unifiés (extraits du maître `KEO-UDVI-EBP/keo-udvi-ebp.md`).
-En cas de divergence, le maître intact fait foi (§21.3). Dossier portable, aucune persistance serveur.
+**Un seul fichier suffit.** Il n'est plus nécessaire de déposer les 12 fichiers.
 
-| Groupe | Fichiers | Rôle |
-|---|---|---|
-| Instructions personnalisées | `noyau-portable.md`, `commandes.md`, `gardefous-securite.md`, `ps-ms-limites.md`, `territorialite.md`, `verification-source.md` | Noyau, commandes, sécurité, limites PSY/MS, territorialité, vérification |
-| Agent | `coherence-versioning.md`, `factual-verification.md`, `format-tone.md`, `language-contract.md`, `ps-ms-catalog.md`, `routing-index.md` | Cohérence, preuves, format, langues, catalogue PSY/MS, routage |
+| Votre outil | Fichier à ajouter |
+|---|---|
+| Projet, bot ou espace de connaissances | `source/keo-udvi-ebp.md` : le maître complet, 1 fichier, 192 Ko. **À choisir en premier.** |
+| Le maître est trop long pour l'outil | `KEO-CONNAISSANCES.md` : les 12 connaissances et les numéros du §22, 1 fichier |
+| Champ de texte limité à 10 000 caractères (Lovable, mémoire) | `KEO-ESSENTIEL.md` : crise, noyau, commandes et liste des 90 fiches |
+| Menu Skills ou Compétences | Le ZIP entier, ou le dossier décompressé : `SKILL.md` sert de départ |
 
-Le dossier `knowledge/` conservé dans chaque paquet reste la copie utilisée par ses tests ;
-ce dossier `keo-memoire/` est la référence centralisée demandée.
+Ne pas ajouter à la fois le maître et `KEO-CONNAISSANCES.md` : ils contiennent les mêmes fiches.
+
+Le dossier `knowledge/` garde les 12 fichiers séparés pour les outils qui préfèrent de petits fichiers.
+
+## Vérifier
+
+Nouvelle conversation, puis : `KEO:STATUT. Cite mot pour mot la fiche MS060.` Avec `KEO-ESSENTIEL.md` seul, l'IA doit dire qu'elle n'a pas le texte de la fiche.

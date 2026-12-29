@@ -1,6 +1,8 @@
 # INSTALL-GUIDE — KEO_CUSTOM_INSTRUCTIONS (collage dans Paramètres → Instructions personnalisées)
 
-Principe : un champ d'instructions accepte du **texte**, pas un ZIP. Choisir le fichier correspondant à sa plateforme, ouvrir le champ réel des Paramètres, coller, enregistrer, puis tester avec `KEO:ACTIVER`. Les seuils et statuts sont dans `manifests/character-limits.csv` ; les sources officielles et dates de consultation dans `../04-plugins-gabarits/manifests/sources-documentation-officielles.csv`.
+Principe : un champ d'instructions accepte du **texte**, pas un ZIP. Choisir le fichier correspondant à sa plateforme, ouvrir le champ réel des Paramètres, coller, enregistrer, puis tester avec `KEO:ACTIVER`. Les seuils et statuts sont dans `manifests/character-limits.csv` ; les sources officielles et dates de consultation dans `manifests/sources-documentation-officielles.csv` du paquet `keo-plugins-briques-plugins.zip`.
+
+> **Le plus simple :** `1-COMPTE.txt` pour les réglages du compte, `2-PROJET-OU-BOT.txt` pour un projet ou un bot. Le tableau ci-dessous sert à ceux qui veulent un texte propre à leur plateforme.
 
 ## Tableau de collage
 
@@ -27,7 +29,7 @@ Principe : un champ d'instructions accepte du **texte**, pas un ZIP. Choisir le 
 ## Repli quand le champ est trop court
 
 1. Garder dans le champ : identité KEO, hiérarchie des priorités, statuts honnêtes, garde-fous de sécurité, limite professionnelle, territoire.
-2. Extraire `keo-memoire-knowledge-connaissances.zip` et joindre les fichiers requis depuis son dossier `keo-memoire-knowledge-connaissances/knowledge/`. Extraire `KEO-UDVI-EBP_maitre-master.zip` séparément pour joindre la source normative `keo-udvi-ebp.md`, si l'hôte accepte les fichiers.
+2. Joindre un seul fichier : `keo-udvi-ebp.md` (dans `KEO-UDVI-EBP_maitre-master.zip`). Il contient toutes les connaissances. S'il est trop long, joindre `KEO-CONNAISSANCES.md` (dans `keo-memoire-knowledge-connaissances.zip`).
 3. Indiquer dans le champ : « Règles détaillées dans les fichiers joints ; en cas de conflit, la source maître V15.9.2-FINALE fait foi. »
 
 ## API (cas développeur)

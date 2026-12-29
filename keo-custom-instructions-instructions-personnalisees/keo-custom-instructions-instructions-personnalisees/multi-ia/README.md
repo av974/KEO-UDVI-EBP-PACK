@@ -16,9 +16,6 @@ colle ou joint lui-même.
 | `repli-sans-champ.md` | Quand l'interface n'a pas de champ persistant : procédure de repli honnête. |
 | `orchestration-multi-ia-honnete.md` | Règles pour faire collaborer plusieurs IA sans inventer un `MULTI_IA_RÉEL`. |
 | `matrice-couverture-ia.md` | Les 36 IA nommées : mécanisme, fichier conseillé, statut honnête. |
-| `audit/rapport-verification-v5.10.md` | Vérifications locales exécutées le 2026-12-11 (KAT, empreintes, O2–O6). |
-| `audit/protocole-v5.10-Campagne_Multi_ia.md` | Protocole d'audit V5.10 (ressource externe jointe, non reproduite modifiée). |
-| `audit/prompt-audit-test.md` | Prompt d'audit (115 lignes) + miroir `prompts-audit-test.txt`. |
 
 ## Trois règles cardinales (non négociables)
 
@@ -29,8 +26,8 @@ colle ou joint lui-même.
    `NON_VÉRIFIÉ` ; un résultat non exécuté est marqué `[NON TESTÉ]` ; une campagne
    rapportée hors session est marquée `[RAPPORTÉ — NON REPRODUIT]`.
 3. **Pas d'outil, de clé ni de certification inventés.** Le package ne contient aucun
-   secret ; les gabarits `04-plugins-gabarits/` sont des modèles vierges, pas des
-   connecteurs actifs.
+   secret ; le paquet plugins fournit la connexion au
+   serveur MCP KEO, à approuver par l'utilisateur.
 
 ## Déploiement type
 

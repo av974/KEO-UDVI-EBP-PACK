@@ -16,3 +16,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Upload d'une Skill (dossier SKILL.md) — fonction bêta; pas de champ d'instructions libre classique. Fichier `skill-readiness.md` existant.
+Seuils : Mécanisme Skill Upload; seuil NON_PUBLIÉ (bêta; accès restreint)

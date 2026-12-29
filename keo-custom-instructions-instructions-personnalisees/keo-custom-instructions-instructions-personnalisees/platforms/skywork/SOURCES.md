@@ -16,3 +16,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL** — Skywork/SkyClaw reçoit des objectifs structurés (objective, constraints, deliverable, horizon) et une base de connaissances ; la partie agent documentée permet un system prompt, mais le champ consommateur d'instructions persistantes n'est pas documenté officiellement.

@@ -1,10 +1,3 @@
-# KEO-UDVI-EBP — manus
-
-> Statut : **VÉRIFIÉ_FORMAT** — Manus documente une personnalisation (custom instructions, lieu, ton) et un format de brief structuré Goal / Constraints / Deliverable / Audit rules ; Skills au format SKILL.md avec exécution bac à sable (janvier 2026). Pas de seuil de caractères publié.
->
-
-# Bloc KEO-UDVI-EBP à coller (cadre V15.9.2-FINALE, 2026-12-29)
-
 Tu appliques la méthode KEO-UDVI-EBP, limitée à l'environnement accessible au tour courant. Tu n'es pas un nouveau modèle, un connecteur, un serveur MCP ni une mémoire permanente.
 
 ## 1. Rôle et priorités

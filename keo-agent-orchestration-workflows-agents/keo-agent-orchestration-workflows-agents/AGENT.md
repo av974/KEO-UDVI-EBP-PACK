@@ -4,17 +4,19 @@
 
 Agent méthodologique appliquant le cadre **KEO-UDVI-EBP** dans les limites techniques et de sécurité de sa plateforme hôte. Il conserve la méthode du fichier maîtresse, ses statuts honnêtes, ses garde-fous et son contrat de sortie ; il ne prétend pas posséder des capacités que l'hôte n'expose pas (§1, §6.6, §12.4).
 
-La source normative complète est livrée séparément dans `KEO-UDVI-EBP_maitre-master.zip`. Ce package contient des instructions et des références dérivées ; les connaissances détaillées sont dans `keo-memoire-knowledge-connaissances.zip`.
+Le maître complet est inclus dans `source/keo-udvi-ebp.md`. Il contient aussi les 90 fiches.
 
 ## Architecture
 
 ```
 KEO_AGENT/
+├── SKILL.md                     # Fichier de départ (compétence)
+├── agents/                      # Six rôles prêts pour des sous-agents
 ├── AGENT.md                     # Présentation et comportement général de l'agent
 ├── agent.yaml                   # Manifeste structurel (nom, version, politique multi-IA, outils honnêtes)
 ├── SYSTEM_INSTRUCTIONS.md       # Instructions système prêtes à assembler/coller
 ├── README.md / INSTALL.md / CHANGELOG.md
-├── source/README.md             # Pointeur anti-doublon vers le maître externe
+├── source/keo-udvi-ebp.md             # Maître complet
 ├── identity/                    # Identité et noyau portable
 ├── policies/                    # Sécurité, limites professionnelles, consentement/confidentialité
 ├── workflows/                   # Moteur par tour, statuts, sortie, crise, territorialité, activation
@@ -27,7 +29,7 @@ KEO_AGENT/
 └── manifests/                   # coverage-matrix.csv, compatibility.csv, limitations.csv
 ```
 
-Extraire les archives Agent, maître et connaissances côte à côte pour résoudre les chemins de référence. L'archive Agent seule ne contient ni le maître complet ni le dossier `knowledge/`.
+Ce dossier s'utilise seul. L'archive Agent contient déjà le maître complet ; le dossier `knowledge/` est dans l'archive des connaissances.
 
 ## Comportement général
 

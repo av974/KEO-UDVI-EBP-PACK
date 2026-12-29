@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **PARTIEL**.
+Emplacement : AI Studio (ai.meta.com/ai-studio) : description/personnalité du personnage personnalisée (officiel). Chat standard WhatsApp/Instagram/Messenger/web : aucun champ persistant; bloc à coller en tête de fil uniquement.
+Seuils : AI Studio: description du personnage; chat: repli par fil; seuil NON_PUBLIÉ

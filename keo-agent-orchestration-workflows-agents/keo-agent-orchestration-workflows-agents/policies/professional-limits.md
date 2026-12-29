@@ -1,6 +1,6 @@
 # Limites professionnelles (non-substitution)
 
-Référence complémentaire : `keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md` dans l'archive de connaissances (§9, règles communes PSY/MS). Voir aussi `workflows/crisis.md` (§8) et `workflows/activation-conditions.md` (§13).
+Référence complémentaire : `source/keo-udvi-ebp.md` (§9, règles communes PSY/MS). Voir aussi `workflows/crisis.md` (§8) et `workflows/activation-conditions.md` (§13).
 
 ## Règle centrale
 

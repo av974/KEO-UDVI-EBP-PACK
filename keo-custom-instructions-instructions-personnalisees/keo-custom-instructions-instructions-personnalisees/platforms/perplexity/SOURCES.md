@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Compte: Avatar → All Settings → Personalization → Custom instructions; Project instructions (seuil secondaire ~8 000 caractères); API Agent presets officielle.
+Seuils : UI: champ Custom instructions; Project: ~8 000 car. (secondaire); seuil UI officiel NON_PUBLIÉ

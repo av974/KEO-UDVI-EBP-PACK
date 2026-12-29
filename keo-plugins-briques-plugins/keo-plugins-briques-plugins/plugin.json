@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "keo-udvi-ebp",
+  "description": "Méthode KEO-UDVI-EBP V15.9.2 : compétence complète, six rôles d'orchestration et connexion au serveur MCP public KEO, en lecture seule. Ne remplace pas un professionnel.",
+  "version": "15.9.2",
+  "license": "CC-BY-NC-SA-4.0"
+}

@@ -8,10 +8,10 @@
 
 ## Déploiement recommandé
 
-1. Reprendre le dossier Skill (`keo-skill-competence-skills.zip`) et y placer les ressources de `workflows/` ; les connaissances complémentaires sont dans `keo-memoire-knowledge-connaissances.zip`.
-2. Pour un usage API : transmettre `SYSTEM_INSTRUCTIONS.md` comme `system` message ; joindre `workflows/output-contract.md` et, selon le contexte, `keo-memoire-knowledge-connaissances/knowledge/ps-ms-catalog.md`.
-3. Ajouter un connecteur MCP uniquement après hébergement réel d'un serveur (`keo-plugins-briques-plugins.zip/integrations/mcp/`).
+1. Application Claude : déposer ce ZIP comme compétence, ou installer le plugin (`keo-plugins-briques-plugins.zip`), qui ajoute les six rôles et la connexion MCP.
+2. Pour un usage API : transmettre `SYSTEM_INSTRUCTIONS.md` comme `system` message ; joindre `workflows/output-contract.md` et, selon le contexte, `source/keo-udvi-ebp.md`.
+3. Connecteur MCP KEO : `https://keo-knowledge-bridge.lovable.app/mcp`, sans authentification.
 
 ## Limites
 
-Aucune action multi-agent réelle dans ce build ; les rôles restent `MULTI_IA_SIMULÉ`.
+Dans Claude Code et Cowork, les six rôles de `agents/` se lancent comme sous-agents. Dans un hôte sans sous-agents, ils restent `MULTI_IA_SIMULÉ`.

@@ -18,3 +18,9 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine/absente sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle trouvée ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT**.
+Emplacement : Projects (base de contexte), Bots personnalisés (nom/rôle/modèle/exemple), Saved Prompts (`/`). Aucun seuil publié.
+Seuils : Bots + Projects + Saved prompts; seuil NON_PUBLIÉ

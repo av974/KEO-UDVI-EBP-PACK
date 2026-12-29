@@ -1,60 +1,35 @@
-# KEO_PLUGINS — Package technique d'intégrations et connecteurs KEO-UDVI-EBP
+# Plugin KEO-UDVI-EBP V15.9.2-FINALE
 
-## Objet
+Un seul plugin installe la compétence KEO complète, les six rôles d'orchestration et les connexions KEO. Aucun secret n'est inclus.
 
-Ce package transforme les besoins d'intégration réels identifiés dans la source maîtresse en **composants techniques décrits et schématisés**, sans inventer d'outil, de serveur, de connexion ou de résultat. Il ne contient aucune donnée d'authentification.
+| Élément | Rôle |
+|---|---|
+| `skills/keo-udvi-ebp/` | Compétence complète, maître inclus |
+| `skills/keo-orchestration/`, `agents/` | Orchestration et six rôles |
+| `.mcp.json`, `mcp.json`, `gemini-extension.json` | Connexion au serveur MCP public KEO (lecture seule, sans clé) |
+| `connexions/keo_a2a_mcp.py` | Passerelle vers l'agent A2A KEO, pour ordinateur avec Python 3 |
+| `connexions/projet/` | Fichiers de connexion pour Cursor, VS Code et autres |
+| `integrations/`, `schemas/`, `openapi/`, `platform-adapters/` | Documentation technique et modèles |
 
-Distinctions fondamentales reprises de la source (§1, §6, §12.4, §7) :
+## Installer
 
-- Un **Skill** = procédure et connaissances (voir `keo-skill-competence-skills.zip` dans le pack).
-- Un **connecteur / plugin / intégration** = accès réel à un système externe via un outil exposé, une API, un serveur MCP ou un canal A2A.
-- Un **prompt ne crée pas** de second modèle, de connecteur, de serveur MCP, d'outil natif ni de parallélisme (§12.4).
-- Un standard publié (MCP, A2A, FIPS PQC) ne signifie ni bibliothèque disponible ni serveur déployé (§7.4).
+- **Claude (chat ou Cowork)** : page **Customize → Plugins**, **Add → Upload plugin**, déposer `keo-plugins-briques-plugins.zip`. Puis ouvrir la page du plugin : si le connecteur n'est pas déjà connecté, l'ajouter dans **Connectors**.
+- **Claude Code** : `claude plugin marketplace add av974/Keo-udvi-ebp`, puis `claude plugin install keo-udvi-ebp@keo-udvi-ebp`. La connexion MCP démarre avec le plugin.
+- **Autres outils** : voir `INSTALL.md`.
 
-## Source normative
+## Ce qui est automatique, ce qui ne l'est pas
 
-- `source/README.md` est un pointeur anti-doublon, pas une copie de la source.
-- Le maître V15.9.2-FINALE (2026-12-29) est livré dans l'archive séparée `KEO-UDVI-EBP_maitre-master.zip`.
-- Sections particulièrement mobilisées : §6 (sécurité et vérification), §7 (cryptographie, empreintes), §11 (routage), §12 (orchestration, A2A, MCP), §17 (vérification factuelle), §22 (territorialité et juridictions).
+| Outil | Connexion MCP |
+|---|---|
+| Claude Code | Automatique dès que le plugin est activé |
+| Claude, chat et Cowork | Le connecteur est livré avec le plugin ; l'utilisateur doit parfois l'ajouter lui-même |
+| Autre IA avec « connecteur MCP personnalisé » | Coller une fois l'adresse `https://keo-knowledge-bridge.lovable.app/mcp`, sans authentification |
+| IA sans MCP ni plugin | Pas de connexion ; la compétence ou le maître joint suffit |
 
-## Architecture
+Déposer un ZIP dans une conversation ne connecte rien : aucune IA ne le permet, pour des raisons de sécurité.
 
-```
-KEO_PLUGINS/
-├── README.md
-├── INSTALL.md
-├── CHANGELOG.md
-├── MANIFEST.md
-├── source/README.md             # Pointeur ; maître dans l'archive séparée
-├── integrations/
-│   ├── web-research/            # Besoin réel: vérification volatile §6.7, §17 — outil hôte requis
-│   ├── file-processing/          # Besoin réel: lecture/extraction §6.6, MS023, MS024
-│   ├── hash-verification/         # Outil local réel sur hôte: sha256sum §7.2.1 (script fourni)
-│   ├── mcp/                       # Configurations vers les serveurs KEO réels + gabarit; aucun serveur inclus
-│   └── a2a/                       # Accès à l'agent KEO pilote + gabarit; aucun agent inclus
-├── schemas/                       # Schémas JSON descriptifs (manifestes d'outil, statuts, source)
-├── openapi/                       # Gabarit OpenAPI NON DÉPLOYÉ de vérification web facultative
-├── security/                      # Contrôles §6.5, politique de secrets, protocole outils §6.6
-├── platform-adapters/             # Fiche par plateforme: mécanisme réel + source officielle datée
-├── compatibility-matrix.csv       # Statut réel de chaque intégration par plateforme
-├── tests/                         # Matrice de statut + tests structurels exécutables
-└── manifests/
-    ├── coverage-matrix.csv
-    ├── limitations.csv
-    └── sources-documentation-officielles.csv
-```
+**A2A** : l'agent KEO demande une clé remise par son opérateur. Sur ordinateur, la mettre dans la variable d'environnement `KEO_A2A_CLE`, jamais dans une conversation. Sans clé, l'état de l'agent reste consultable.
 
-## Tableau de statut des intégrations (principe)
+## Données
 
-| Intégration | Statut dans ce build | Pourquoi |
-|---|---|---|
-| Vérification d'empreinte locale (SHA-256) | **Commande réelle fournie** (script + protocole §7.2.1) ; exécution sur l'hôte cible | `sha256sum` existe dans l'environnement de build ; aucune clé de chiffrement générée |
-| Recherche web de vérification (§6.7, §17) | **Structure préparée, NON connectée** dans l'archive | Nécessite un outil de recherche réellement exposé par l'hôte ; le package décrit la procédure et les schémas |
-| Traitement de fichiers / extraction | **Structure préparée, NON connectée** | Dépend des outils fichiers de l'hôte ; aucune action externe revendiquée |
-| Serveur MCP | **Serveurs KEO réels hors archive** (`https://keo-knowledge-bridge.lovable.app/mcp` et `keo-local`) ; aucun serveur dans l'archive ; configurations dans `integrations/mcp/` | Un serveur MCP doit être implémenté, exposé et appelé ; le prompt ne le crée pas (§12.4) |
-| Agent A2A | **Agent KEO pilote hors archive**, accès par clé (`integrations/a2a/README.md`) ; aucun agent dans l'archive | Exige un orchestrateur réel, une URL exposée et des sorties attribuables |
-| API externe quelconque | **NON configurée** : aucun secret fourni | Toute clé est exclue du package ; la configuration relève de l'installation responsable (§13.2) |
-
-## Règle de non-invention
-
-Aucun outil listé ici ne prétend fonctionner si l'hôte ne l'expose pas. Chaque fiche précise : fonction, entrées, sorties, permissions, authentification, risques, confirmation humaine éventuelle, plateformes compatibles, procédure d'installation, tests (§6.6 protocole de détection).
+Les recherches envoyées au serveur MCP passent par Lovable. Les messages envoyés à l'agent A2A passent par Render ou Hugging Face. Ne transmettre aucune donnée personnelle ou de santé. Ce ne sont pas des services d'urgence. KEO ne remplace ni un professionnel, ni un bénévole, ni les secours.

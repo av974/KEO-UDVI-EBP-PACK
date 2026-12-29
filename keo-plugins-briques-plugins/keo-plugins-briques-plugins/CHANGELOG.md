@@ -1,5 +1,13 @@
 # CHANGELOG — KEO_PLUGINS
 
+## Paquets, révision 2 — 2026-12-29
+
+Le maître V15.9.2-FINALE est inchangé. Seul le conditionnement est corrigé.
+
+- Le paquet est un plugin installable : compétence, six rôles, connexion au serveur MCP KEO.
+- Passerelle vers l'agent A2A ajoutée (`connexions/keo_a2a_mcp.py`).
+- Formats Claude, Agent Plugins 1.0 et Gemini CLI fournis.
+
 ## V15.9.2-FINALE — 2026-12-29
 
 Source : `keo-udvi-ebp.md` V15.9.2-FINALE (2026-12-29), signature `KEO-UDVI-EBP-V15.9.2-FINALE-2026-12-29`, 191 917 octets, 1 997 lignes ; empreinte normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90` ; brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3`.

@@ -17,3 +17,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT** — Duck.ai (DuckDuckGo) propose une personnalisation du prompt système dans la barre du prompt : ton, longueur, rôle ; réglages stockés localement, non transmis aux fournisseurs de modèles. Pas de seuil publié.

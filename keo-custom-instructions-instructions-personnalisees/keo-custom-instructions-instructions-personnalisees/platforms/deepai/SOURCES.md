@@ -16,3 +16,7 @@
 - `PARTIEL` : mécanique officielle sur un volet, incertaine sur l'autre.
 - `NON_VÉRIFIÉ` : aucune source officielle ; repli par conversation.
 - `NON_APPLICABLE` : pas de personnalisation persistante de ce type.
+
+## Emplacement et statut
+
+> Statut : **VÉRIFIÉ_FORMAT** — Le module Chat de DeepAI propose un réglage System Prompt (rôle / ton) côté interface ; l'API expose temperature et max_tokens. Pas de seuil de caractères publié pour le champ UI.
