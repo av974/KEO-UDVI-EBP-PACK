@@ -1,7 +1,7 @@
 # MANIFEST — keo-custom-instructions-instructions-personnalisees
 
 - Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
-- Fichiers : 116, dont ce manifeste ; taille hors manifeste : 299 198 octets
+- Fichiers : 116, dont ce manifeste ; taille hors manifeste : 299 139 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
@@ -14,9 +14,9 @@
 | `README.md` | 4 142 | `961ce93f6d413b519b46250049c668a7ff4d41fe59916c027fcea2b9cf68724f` |
 | `compact/KEO_INSTRUCTIONS_COMPACT.md` | 3 663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` |
 | `manifests/character-limits.csv` | 4 452 | `08824e7e32529cb24c62495e0a43c6b41f8615dc1e357de9f915745cc286a821` |
-| `manifests/compatibility.csv` | 2 432 | `d9841e439adfe44576bebd4d430c76f31dab2bcc5967bc09b03e072a865da851` |
+| `manifests/compatibility.csv` | 2 422 | `cbafd6f7e0d1269b30dbf62332bc6bcd180fd6413e854a9cf88d270b910a9d31` |
 | `manifests/coverage-matrix.csv` | 2 582 | `7d825efc0b2aede51a616472c1f80b1f592d014076b57bf26b2ad1de5599f554` |
-| `manifests/measured-lengths.csv` | 905 | `a1d8fd0057f0869836154079c38cc58997f6561950e8656b18cfc4883f953a84` |
+| `manifests/measured-lengths.csv` | 893 | `d28e7625f5117679248395eba14228f4546154fbe4f189c206a03c44e3957ec8` |
 | `master/KEO_INSTRUCTIONS_COMPLETE.md` | 8 966 | `10feaf8bb1f2ec07c6ec745768524fa06890ec00191a7263824dee9f8d21f69f` |
 | `minimal/KEO_INSTRUCTIONS_MINIMAL.md` | 2 234 | `521176b6d52fb815bef20649dbfb9015b721d7421c1849582594381dc3e32eb6` |
 | `multi-ia/README.md` | 2 879 | `41deb57f29f84c4def9d6c65febb4778ea07b53460c956955ca474b99815408c` |
@@ -82,7 +82,7 @@
 | `platforms/luzia/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
 | `platforms/manus/SOURCES.md` | 1 641 | `6f2dedf58087c309370810d65f4dccd19ae4399c6a55c2585a579e96129b8cb4` |
 | `platforms/manus/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |
-| `platforms/matrice-36-ia.csv` | 8 863 | `ab536be2cf60608309d531f811c3f3b0a5be439470b674942850fb09fb75769e` |
+| `platforms/matrice-36-ia.csv` | 8 826 | `d52653500b5045676405e72d0138ca74165eda00996fa164b2758fbc1f6be966` |
 | `platforms/matrice-36-ia.md` | 1 936 | `f93fa6176c0967e900025b4b5aa0f28149dd9ea9fcc495af9b1eaed0220133d5` |
 | `platforms/merlin/SOURCES.md` | 1 546 | `ae48cbf39798f2ec25b10914591ed8a46091314a49f4cbbaae228b9c3b716e4d` |
 | `platforms/merlin/instructions.md` | 3 100 | `aee5a8ab18a2b426fb3566a774000072a1753d3c3bd27ca65d3622bf22d45d3a` |

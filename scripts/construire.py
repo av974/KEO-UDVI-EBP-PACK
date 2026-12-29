@@ -151,6 +151,14 @@ def manifeste_paquet(d, nom, v):
            + "".join(f"| `{f.relative_to(d).as_posix()}` | {esp(f.stat().st_size)} | `{sha(f.read_bytes())}` |\n" for f in fs))
 
 
+def fins_de_ligne(d):
+    """Fins de ligne LF partout : Git les convertit, les empreintes doivent rester valables."""
+    for f in fichiers(d):
+        b = f.read_bytes()
+        if f.suffix in (".md", ".txt", ".csv", ".json", ".py", ".yaml", ".yml", ".sh") and b"\r\n" in b:
+            f.write_bytes(b.replace(b"\r\n", b"\n"))
+
+
 def construire(r):
     v = json.loads((r / "VERSION.json").read_text(encoding="utf-8"))
     m, date = v["maitre"], tuple(map(int, v["date_paquets"].split("-"))) + (12, 0, 0)
@@ -160,6 +168,10 @@ def construire(r):
     vu = (sha(b), norm(b), len(b), b.count(b"\n"))
     if vu != (m["sha256_brut"], m["sha256_normalise"], m["octets"], m["lignes"]):
         raise SystemExit(f"Le maître ne correspond pas à VERSION.json : {vu}")
+
+    for z in PAQUETS:
+        if z != MAITRE:
+            fins_de_ligne(dossier[z])
 
     # 1. Copies : une seule source pour chaque contenu
     for z in (SKILL, AGENT, MEMOIRE):

@@ -1,7 +1,7 @@
 # MANIFEST — keo-plugins-briques-plugins
 
 - Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
-- Fichiers : 90, dont ce manifeste ; taille hors manifeste : 666 007 octets
+- Fichiers : 90, dont ce manifeste ; taille hors manifeste : 665 981 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
@@ -59,11 +59,11 @@
 | `skills/keo-udvi-ebp/A-UTILISER-SI-LE-DOSSIER-EST-REFUSE.md` | 6 843 | `9f8ae1c85382f13510af85c25e6bf2d68bcf8ccf7fd83deb1b4cb0b5bf15670a` |
 | `skills/keo-udvi-ebp/CHANGELOG.md` | 6 323 | `95122f325a7a1e7c1f7ad98cf99a6bf00fcb40044418d7f6f34974b71ec85db0` |
 | `skills/keo-udvi-ebp/INSTALL.md` | 7 459 | `ae00050861e358b712f3d6a44a39cba1794ed79ec067535aac1627caf76d8d32` |
-| `skills/keo-udvi-ebp/MANIFEST.md` | 4 251 | `7ba3f7fb58524c82d2e3b026bfec6c67769ba43531e8680d3894a4b72b392f6f` |
+| `skills/keo-udvi-ebp/MANIFEST.md` | 4 251 | `52e770ad4f9e613f908dcb23cc2be20a4a1349527d4599e84f67785758671b03` |
 | `skills/keo-udvi-ebp/README.md` | 1 169 | `ba19b210f84bfe518014e4d94d94e88b8bb218174d743f895a71b41898a9dd5f` |
 | `skills/keo-udvi-ebp/SKILL.md` | 7 548 | `d8f2e8d94f6b9f919f135362a594f88bc269e258818446bf4b0a529780ff24d1` |
 | `skills/keo-udvi-ebp/manifests/correspondence-matrix.csv` | 3 588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |
-| `skills/keo-udvi-ebp/manifests/coverage-matrix.csv` | 3 239 | `99349091f82a2b85e006675aebf2028d37882b8baf642b01a27b185d28eef587` |
+| `skills/keo-udvi-ebp/manifests/coverage-matrix.csv` | 3 213 | `da71a503dd1a8b7d43381b274d73271155798b464d4c603f363e257e2caa170d` |
 | `skills/keo-udvi-ebp/manifests/limitations.csv` | 4 638 | `7766e38a9e543f712e8bb0f800d62303e99bd4051ff5b83fae4dc7a370d24d74` |
 | `skills/keo-udvi-ebp/references/00-noyau-portable.md` | 15 364 | `38d96b5c184b81f15064f25cd380baa73c6de83e228cbe3cfaeb784101541c66` |
 | `skills/keo-udvi-ebp/references/01-registre-statuts.md` | 3 645 | `314b7db32dace47e844604a207d7d82d31060a0a5bcdb65db4ecc2c5371f0645` |

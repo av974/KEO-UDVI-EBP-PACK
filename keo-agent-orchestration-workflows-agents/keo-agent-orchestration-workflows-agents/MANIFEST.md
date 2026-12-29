@@ -1,7 +1,7 @@
 # MANIFEST — keo-agent-orchestration-workflows-agents
 
 - Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
-- Fichiers : 46, dont ce manifeste ; taille hors manifeste : 352 863 octets
+- Fichiers : 46, dont ce manifeste ; taille hors manifeste : 352 837 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
@@ -23,7 +23,7 @@
 | `frameworks/frameworks-index.md` | 20 075 | `86e1b18a4c4088dff286dc2242164e8e54d1c3b07d4ad09f48fdfe11cf94e756` |
 | `identity/identity.md` | 6 484 | `aa5b4bea23c5dd3855880a19e651343e3526ed67403c09278d81cb653153ddc8` |
 | `manifests/compatibility.csv` | 2 066 | `5af168e6b85a813a0a6debe0ab757e895357417a8c81205f5fbaf25ff1aad252` |
-| `manifests/coverage-matrix.csv` | 2 172 | `5ff455e8fd806595f5c3520797384f5c812619f7e6542ba3a0de213f447bc5dc` |
+| `manifests/coverage-matrix.csv` | 2 146 | `5e6cc3a35cdeb2beabbcf9b007c70e4327000a7c732b46da6d585f27b09be266` |
 | `manifests/limitations.csv` | 2 417 | `65adbb432079aee5721488a47d25acd716ae9313b51f2213d63c8478d7445d32` |
 | `orchestration/coordinator-template.md` | 3 840 | `9cc9851a38a5723a38b4d516b3ec241eef7bcea853e41868269383897f1d375d` |
 | `orchestration/multi-ia-orchestration.md` | 3 831 | `4b0f03ba8f43d522bc6583deec1454f09293fe5cbd618c1a9e161fc992337e93` |
