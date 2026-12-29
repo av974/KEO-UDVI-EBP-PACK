@@ -12,6 +12,8 @@ PUBLIC_DOMAINS = {"balise-psy.re"}
 PUBLIC_NUMBERS = {"15", "112", "114", "118", "119", "3114", "3133", "3919", "3018"}
 EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 PHONE = re.compile(r"(?<!\d)(?:\+33|0)[1-9](?:[ .-]?\d{2}){4}(?!\d)")
+# Une empreinte SHA-256 peut contenir une suite de chiffres qui ressemble à un téléphone.
+HASH = re.compile(r"\b[0-9a-f]{64}\b")
 ADDRESS = re.compile(
     r"\b\d{1,5}[ \t]+(?:[A-Za-zÀ-ÿ'’-]+[ \t]+)?"
     r"(?:rue|avenue|av\.|boulevard|bd\.?|place|impasse|chemin|route)\b",
@@ -29,7 +31,7 @@ def line_findings(line):
         domain = match.group(0).rsplit("@", 1)[-1].lower()
         if domain not in PUBLIC_DOMAINS:
             counts["email"] += 1
-    for match in PHONE.finditer(line):
+    for match in PHONE.finditer(HASH.sub("", line)):
         number = re.sub(r"\D", "", match.group(0))
         if number not in PUBLIC_NUMBERS:
             counts["telephone"] += 1

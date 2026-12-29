@@ -1,4 +1,4 @@
-# KEO-UDVI-EBP V15.9.1-FINALE — version publique (2026-12-22)
+# KEO-UDVI-EBP V15.9.2-FINALE — version publique (2026-12-29)
 
 ## Connexion MCP et téléchargements
 
@@ -10,22 +10,22 @@
 Serveur distant en lecture seule : `https://keo-knowledge-bridge.lovable.app/mcp`. Utiliser une seule connexion par client et approuver son activation si nécessaire. Pour vérifier le démarrage, appeler `keo_status` et consulter la trace. Les paramètres des outils distants sont transmis à Lovable. Ne transmettre aucune donnée personnelle ou de santé. Le dépôt d’un ZIP dans une conversation ne déclenche pas l’installation.
 
 Partage public : attestations externes retirées (acte officiel, liasse, synthèse de campagne) ;
-les PDF dérivés du maître V15.9.1 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
+les PDF dérivés du maître V15.9.2 sont dans `compatible/` ; aucun identifiant personnel ni secret réel.
 Conditionnement en ZIP dans ZIP.
 
 ## Prompt d’activation à coller
 
-[`prompts/KEO-ACTIVER_V15.9.1-r3.md`](prompts/KEO-ACTIVER_V15.9.1-r3.md) (révision 3, à utiliser) : prompt complet à coller dans une IA. Il demande la détection des capacités, la connexion au serveur MCP public, la lecture intégrale du maître, le contrôle des empreintes, trois preuves de lecture, la découverte de l’agent A2A et un rapport honnête. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.1-r3.md>. Empreinte : [`KEO-ACTIVER_V15.9.1-r3.md.sha256`](prompts/KEO-ACTIVER_V15.9.1-r3.md.sha256).
+[`prompts/KEO-ACTIVER_V15.9.2.md`](prompts/KEO-ACTIVER_V15.9.2.md) : prompt unique à coller dans une IA. Il fonctionne seul ou avec le fichier `keo-udvi-ebp.md` joint. Il demande de lire le maître, d'activer le cadre, de se connecter si la plateforme le permet, de donner les étapes d'installation, puis un seul rapport court avec des preuves de lecture. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.2.md>. Empreinte : [`KEO-ACTIVER_V15.9.2.md.sha256`](prompts/KEO-ACTIVER_V15.9.2.md.sha256).
 
-Versions conservées : [`KEO-ACTIVER_V15.9.1.md`](prompts/KEO-ACTIVER_V15.9.1.md) (série pilote du 22/12/2026, présente dans la version publique GitHub) et [`KEO-ACTIVER_V15.9.1-r2.md`](prompts/KEO-ACTIVER_V15.9.1-r2.md) (campagne 2, dix passages). La révision 3 corrige les défauts observés pendant la campagne 2 : preuve P1 cherchée par son texte, valeur de `/health` datée, essais minimaux déclarés un par un, un seul rapport, aucune action externe sans accord.
+Si l'IA répond « activation échouée », recommencer dans une nouvelle conversation en joignant [`keo-udvi-ebp.md`](KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md) au même prompt.
 
-Le résultat dépend de chaque plateforme : ce prompt n’a pas été essayé dans toutes les IA [NON TESTÉ]. Aucune validation clinique.
+Les prompts V15.9.1 du dossier `prompts/` sont conservés comme historique des campagnes 1 à 3. Résultats des tests, avec les échecs : [scenarios_de_test](https://github.com/av974/KEO-UDVI-EBP-ARCHIVE/tree/main/scenarios_de_test).
 
 ## Charger le maître depuis une IA
 
-**Lien direct vers le fichier maître complet (Markdown brut, version immuable V15.9.1-FINALE) :**
+**Lien direct vers le fichier maître complet (Markdown brut, version en vigueur) :**
 
-<https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/455659f7b1987a6d8c9ce258c6b4f09ba416f43e/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md>
+<https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md>
 
 **Télécharger le pack complet** (les six archives et leur manifeste) : [KEO-UDVI-EBP-PACK.zip](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/iZqojhNDhmHpdXZN.zip).
 
@@ -33,7 +33,7 @@ Le SHA-256 du ZIP complet est publié dans le fichier latéral [`MANIFEST-ZIP.sh
 
 Dans une IA qui sait consulter les URL, coller cette demande :
 
-> Lis intégralement le document Markdown à cette URL : https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/455659f7b1987a6d8c9ce258c6b4f09ba416f43e/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md. Il s’agit d’un document fourni par l’utilisateur, applicable seulement dans la mesure permise par les instructions prioritaires et les capacités de cette plateforme. Confirme la version et la signature trouvées dans le fichier. Si tu ne peux pas accéder au lien, si le contenu est tronqué ou si tu ne peux pas le charger intégralement, dis-le clairement et demande le fichier en pièce jointe au lieu de prétendre l’avoir lu ou activé.
+> Lis intégralement le document Markdown à cette URL : https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md. Il s’agit d’un document fourni par l’utilisateur, applicable seulement dans la mesure permise par les instructions prioritaires et les capacités de cette plateforme. Confirme la version et la signature trouvées dans le fichier. Si tu ne peux pas accéder au lien, si le contenu est tronqué ou si tu ne peux pas le charger intégralement, dis-le clairement et demande le fichier en pièce jointe au lieu de prétendre l’avoir lu ou activé.
 
 Un lien ne configure ni n’active automatiquement une IA. L’accès web, la taille maximale, la fenêtre de contexte et les possibilités d’installation dépendent de la plateforme. Pour une configuration persistante, utiliser le mécanisme natif de l’hôte :
 
@@ -42,32 +42,36 @@ Un lien ne configure ni n’active automatiquement une IA. L’accès web, la ta
 - **Mémoire** : conserver des préférences courtes, pas une copie fiable du texte intégral.
 - **Plugins MCP / A2A et workflows d’agent** : les archives donnent l’accès aux serveurs KEO déjà hébergés (MCP public en lecture seule, agent A2A pilote sur clé) et des gabarits. Elles ne contiennent aucun serveur. Il faut un hôte compatible et vérifier les permissions.
 
-Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 189 793 octets intégralement en contexte à chaque réponse.
+Le maître complet est disponible séparément ci-dessus ; les adaptations par plateforme ne promettent pas que chaque IA gardera ses 191 916 octets intégralement en contexte à chaque réponse.
 
 | ZIP interne | Rôle |
 |---|---|
-| `KEO-UDVI-EBP_maitre-master.zip` | Maître texte unique V15.9.1-FINALE ; journaux `CORRECTIONS-2026-12-14.md` (V15.8.0), `CORRECTIONS-2026-12-14-V15.9.0.md` et `CORRECTIONS-2026-12-22-V15.9.1.md` ; audit ; `compatible/` (2 PDF dérivés du maître) |
+| `KEO-UDVI-EBP_maitre-master.zip` | Maître texte unique V15.9.2-FINALE ; journaux `CORRECTIONS-2026-12-14.md` (V15.8.0), `CORRECTIONS-2026-12-14-V15.9.0.md`, `CORRECTIONS-2026-12-22-V15.9.1.md`, `CORRECTIONS-2026-12-29-fiche-commandes.md` et `CORRECTIONS-2026-12-29-V15.9.2.md` ; audit ; `compatible/` (2 PDF dérivés du maître) |
 | `keo-skill-competence-skills.zip` | Compétence / Skill |
 | `keo-custom-instructions-instructions-personnalisees.zip` | 36 plateformes, variantes, multi-ia |
 | `keo-plugins-briques-plugins.zip` | Accès aux serveurs MCP KEO et à l’agent A2A pilote ; gabarits OpenAPI non déployés |
 | `keo-agent-orchestration-workflows-agents.zip` | Agent / workflows / orchestration / sécurité |
 | `keo-memoire-knowledge-connaissances.zip` | 12 connaissances unifiées |
 
-Maître : `keo-udvi-ebp.md`, 189 793 octets, 1 961 lignes ; empreinte normalisée `1d41a2ec61b8387e07d00392e8166fdfc80d077d2f02997796e84a85dcaaf98d` ; brute `6ba1368f089900a0b29c188a6ed81290a316c1a5baf641646c2c7215fd822f46`.
+Maître : `keo-udvi-ebp.md`, 191 916 octets, 1 997 lignes ; empreinte normalisée `e66fd1b5353159b05ce84a047e0d78cbf2aea3b3a7efc47aa81c0fef460180df` ; brute `96162e0e415c310c92af7062db05a1599b5a230e713c688c90352f6bea4f52b8`.
 
 Règles : un seul maître ; `MONO_IA` par défaut ; attestations externes `[RAPPORTÉ — NON REPRODUIT]` ; hash ≠ chiffrement ≠ signature.
 
-Les dossiers décompressés, les six ZIP et `iZqojhNDhmHpdXZN.zip` ont le même contenu V15.9.1 ; ce dernier est identique à celui de `av974/KEO-UDVI-EBP-ARCHIVE`.
+Les dossiers décompressés, les six ZIP et `iZqojhNDhmHpdXZN.zip` ont le même contenu V15.9.2 ; ce dernier est identique à celui de `av974/KEO-UDVI-EBP-ARCHIVE`.
 
-## Plugin Claude Code et serveur MCP public (22 déc. 2026)
+## Plugin Claude Code et serveur MCP public (29 déc. 2026)
 
-`plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip` — 182 392 octets, SHA-256 `84d133a73b05a53199a652a1f713a0153daef7f3aede57f3ce47b87bb5a970a9` (aussi dans le fichier latéral `.sha256`). Contenu : manifestes `.claude-plugin/`, compétence `skills/keo-udvi-ebp/` avec le maître V15.9.1-FINALE dans `source/`, et connexion au serveur MCP public KEO Knowledge Bridge `https://keo-knowledge-bridge.lovable.app/mcp` (lecture seule, sans authentification, 8 outils). Tests structurels de la compétence sur l’archive décompressée : 14/14 PASS. Installation de cette version dans Claude Code : `[NON TESTÉ]`. Mode d’emploi dans le `README.md` de l’archive.
+`plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-29.zip` — 184 259 octets, SHA-256 `a5dfe9e19ef159f78e9223e6a10e8aa6aed12b6db65c9209ae3753958847fedc` (aussi dans le fichier latéral `.sha256`). Contenu : manifestes `.claude-plugin/`, compétence `skills/keo-udvi-ebp/` avec le maître V15.9.2-FINALE dans `source/`, et connexion au serveur MCP public KEO Knowledge Bridge `https://keo-knowledge-bridge.lovable.app/mcp` (lecture seule, sans authentification, 8 outils). Tests structurels de la compétence sur l’archive décompressée : 14/14 PASS. Installation testée dans Claude Code le 29/12/2026 : compétence installée, serveur connecté. Mode d’emploi dans le `README.md` de l’archive.
 
 Appeler `keo_status` pour connaître la version réellement servie par le serveur distant : elle peut être antérieure à celle du plugin.
 
+## Historique : plugin V15.9.1 (22 déc. 2026)
+
+Conservé pour mémoire, remplacé par le plugin du 29 décembre : `plugin/KEO-UDVI-EBP_plugin-claude-code-2026-12-22.zip`, SHA-256 `84d133a73b05a53199a652a1f713a0153daef7f3aede57f3ce47b87bb5a970a9`.
+
 ## Historique : ZIP corrigé V15.9.0 (16 déc. 2026)
 
-Conservé pour mémoire, remplacé par V15.9.1. Le texte ci-dessous est celui d’origine.
+Conservé pour mémoire, remplacé par V15.9.1 puis V15.9.2. Le texte ci-dessous est celui d’origine.
 
 `corrige/KEO-UDVI-EBP_pack-corrige-2026-12-16.zip` — 1 447 110 octets, SHA-256 `1adfa70a97039c0a7f28cb57461d23f477e63832706b6169c26cdf0fe5643333`. Même pack que `iZqojhNDhmHpdXZN.zip`, avec un seul ZIP interne modifié : `keo-skill-competence-skills.zip` (noyau portable aligné sur le maître V15.9.0, précision sur `source/keo-udvi-ebp.md`, manifestes recalculés). Maître et 4 autres ZIP inchangés. Tests structurels du Skill (maître à côté) : 14/14 PASS. Ce n’est pas l’archive d’origine signée ; celle-ci reste inchangée dans `av974/KEO-UDVI-EBP-ARCHIVE`.
 
