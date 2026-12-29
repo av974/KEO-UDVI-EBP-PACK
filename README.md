@@ -15,7 +15,7 @@ Conditionnement en ZIP dans ZIP.
 
 ## Prompt d’activation à coller
 
-[`prompts/KEO-ACTIVER_V15.9.2.md`](prompts/KEO-ACTIVER_V15.9.2.md) : prompt unique à coller dans une IA. Il fonctionne seul ou avec le fichier `keo-udvi-ebp.md` joint. Il demande de lire le maître, d'activer le cadre, de se connecter si la plateforme le permet, de donner les étapes d'installation, puis un seul rapport court avec des preuves de lecture. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.2.md>. Empreinte : [`KEO-ACTIVER_V15.9.2.md.sha256`](prompts/KEO-ACTIVER_V15.9.2.md.sha256).
+[`prompts/KEO-ACTIVER_V15.9.2.md`](prompts/KEO-ACTIVER_V15.9.2.md) : prompt unique à coller dans une IA. Il se colle seul si l'IA peut lire l'adresse du maître ; sinon, joindre le fichier `keo-udvi-ebp.md`. Il demande de lire le maître, d'activer le cadre, de se connecter si la plateforme le permet, de donner les étapes d'installation, puis un seul rapport court avec des preuves de lecture. Version brute : <https://raw.githubusercontent.com/av974/KEO-UDVI-EBP-PACK/main/prompts/KEO-ACTIVER_V15.9.2.md>. Empreinte : [`KEO-ACTIVER_V15.9.2.md.sha256`](prompts/KEO-ACTIVER_V15.9.2.md.sha256).
 
 Si l'IA répond « activation échouée », recommencer dans une nouvelle conversation en joignant [`keo-udvi-ebp.md`](KEO-UDVI-EBP_maitre-master/KEO-UDVI-EBP_maitre-master/keo-udvi-ebp.md) au même prompt.
 
