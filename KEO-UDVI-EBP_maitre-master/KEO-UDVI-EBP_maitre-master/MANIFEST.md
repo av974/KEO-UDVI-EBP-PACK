@@ -1,6 +1,6 @@
-# MANIFEST — KEO-UDVI-EBP V15.9.2-FINALE, paquets révision 2
+# MANIFEST — KEO-UDVI-EBP V15.9.2-FINALE, paquets révision 3
 
-- Fichiers : 332 dans les six paquets, hors `MANIFEST.md` et `manifest.csv` du paquet maître ; 3 580 332 octets
+- Fichiers : 334 dans les six paquets, hors `MANIFEST.md` et `manifest.csv` du paquet maître ; 3 581 871 octets
 - Maître unique : brut `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisé `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Chemin | Octets | SHA-256 |
@@ -36,7 +36,7 @@
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/AGENT.md | 3484 | `973038ec2c18120d70c9decd4ebfec126595a14f49e5226d5170a5c0699d3564` |
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/CHANGELOG.md | 4904 | `7bce41d7a56594636e73a569750cf00d24549bdcadcac95549d01b09f7b77b47` |
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/INSTALL.md | 1347 | `a4973753860a3c2c23385ae7b165fe0127ac4c24edc65b54067956c08644d76f` |
-| keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/MANIFEST.md | 5296 | `1528c7743ef825bccb1d38af29ef09638cfc999c5be4777ae91f8b891f0b51f1` |
+| keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/MANIFEST.md | 5296 | `3defe05ce084537d84732adffbdba36473f37e4ce65477c3ac87d95b9686c78f` |
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/README.md | 1480 | `c2a50ff645e548c409cbed81312dbb41a865d8bf3fba3a06b57084589e7c8321` |
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/SKILL.md | 3758 | `9eca773f3075d1eb362dcf4199439f4f5da4ee39fa9c252f5954a6337bfc5210` |
 | keo-agent-orchestration-workflows-agents.zip/keo-agent-orchestration-workflows-agents/SYSTEM_INSTRUCTIONS.md | 7454 | `e426ded703e793b7dae331554ba01945617320e13afbbe5661e9563e3ec727db` |
@@ -84,7 +84,7 @@
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/CHANGELOG.md | 5330 | `ef2e9db95fbb35f1a3eaa2e433152aa0076a0583c2fe02be32eb0c075105056b` |
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/INSTALL-GUIDE.md | 5392 | `6252e5e6ccfb66fa3b890266e2d04f6117a5fbe7881c194b6278097ec3bdf807` |
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/INSTRUCTIONS_PAR_DEFAUT.txt | 3778 | `712f9a13b85e56fb5751c4fa3a9f570e187f8beb4a914c61bf8705d1a6feb840` |
-| keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/MANIFEST.md | 13510 | `66eb0d59d804184ec752815b902e155a4d476a0f031fd2731cca5651331bde90` |
+| keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/MANIFEST.md | 13510 | `fac78cb51926fa2a1e10971530eec4ce44c3ad33c58c37ebb7bcc7f9857404b0` |
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/README.md | 4142 | `961ce93f6d413b519b46250049c668a7ff4d41fe59916c027fcea2b9cf68724f` |
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/compact/KEO_INSTRUCTIONS_COMPACT.md | 3663 | `9c701ae3a3592936255e425672b4a70aec15629f817f0c944b50e58443b3998c` |
 | keo-custom-instructions-instructions-personnalisees.zip/keo-custom-instructions-instructions-personnalisees/manifests/character-limits.csv | 4452 | `08824e7e32529cb24c62495e0a43c6b41f8615dc1e357de9f915745cc286a821` |
@@ -216,11 +216,11 @@
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/.claude-plugin/marketplace.json | 470 | `20bd7ba3936cd8ad7f0451d40acb46c586eab46dc624d70d6f0963f48192c59f` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/.claude-plugin/plugin.json | 594 | `08bc2613c2903d8e98ee949f4a001e687c1d81edbf81d0681bcde4716400a139` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/.mcp.json | 344 | `a05ffda12f34ecc7e9002791924d8f00083be6f06dcf1ae74acb746d93f0045a` |
-| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/CHANGELOG.md | 4213 | `00c7afdd45a465338592b37f09b1638ccb99faf5e78a880078c286a856396f9f` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/CHANGELOG.md | 4431 | `3b7938084c8e85249497b13040c9b9ac768999e4bcc53d3f5bbfba3373618e76` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/INSTALL.md | 2014 | `317f75dda7a3c1c2198bb8061471428930f0ef138452f388fd3571268b02bb31` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/LICENSE | 20850 | `e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd` |
-| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/MANIFEST.md | 11054 | `0c291a384976c5de71d8938096d8c27c5867b549ff0598a395c57bd9d7c7257c` |
-| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/README.md | 2366 | `bd83425ec21923a8b98207458361874286e081bc189127458efeda0b2bdf086f` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/MANIFEST.md | 11253 | `fdc550708e4b69ead01e39b3b36729321be1aa75af5eb5e519db1efd34aed124` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/README.md | 2497 | `b24470c39de62d1d04279aad2834ac216b69cca07aa5e62a731c15fbd547cb43` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/agents/keo-chercheur.md | 1678 | `37f03ab85a37e599aebcbfca368a3c5b2a33caaebc6bb84891a390e6a79f7cd8` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/agents/keo-critique.md | 1569 | `c55c63468b11dd96c195444bb9aa129ad39b605e1da20fc3fa9b1ff632c143cc` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/agents/keo-garde-fou.md | 1601 | `80cac640b0f6b8afade70119e9475fe95f95afad81f3bcb39ddbe6bfcbe21e36` |
@@ -233,6 +233,8 @@
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/connexions/projet/cursor-mcp.json | 122 | `aecd23847b2a2b659908d44d91569d9cacc88de19c135ce6697bff8c0980f5d3` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/connexions/projet/vscode-mcp.json | 141 | `0f33e30dd8e0230fc0ec8ad98a686686979c045741c0213dbfc35c0d24554596` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/gemini-extension.json | 304 | `a91c6b19f4e643e40903ae5968294204e98c9609ece08753f9c340b0f51ff6d6` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/hooks/demarrage.txt | 767 | `9215e6a6337dc80ccdcf49f2c0972ccf80cd9a516553c0ec1b197cc45e69f05a` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/hooks/hooks.json | 224 | `bd8d0cf8f7bc9868bc4d09e709b6787f0cea7a52a9820dd1b4ba3f46377b2633` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/integrations/a2a/README.md | 3659 | `efed07e75945d6c098ac79e64c9040227e2bf867072989797838322404c8440d` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/integrations/a2a/agent-card-template.json | 2538 | `5b90e9f393cab92aa561e9875e9eb39d865bee2d550f8faddf1d5307d5aa0f09` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/integrations/file-processing/README.md | 2991 | `c99bce44fea7bde00ba6f6aa5ead8c38e45e472503f4a308f59df7a76b44d976` |
@@ -266,7 +268,7 @@
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/A-UTILISER-SI-LE-DOSSIER-EST-REFUSE.md | 6843 | `9f8ae1c85382f13510af85c25e6bf2d68bcf8ccf7fd83deb1b4cb0b5bf15670a` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/CHANGELOG.md | 6323 | `95122f325a7a1e7c1f7ad98cf99a6bf00fcb40044418d7f6f34974b71ec85db0` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/INSTALL.md | 7459 | `ae00050861e358b712f3d6a44a39cba1794ed79ec067535aac1627caf76d8d32` |
-| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/MANIFEST.md | 4251 | `52e770ad4f9e613f908dcb23cc2be20a4a1349527d4599e84f67785758671b03` |
+| keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/MANIFEST.md | 4251 | `1280ea6133cb31679a4fbb73ee26c7916e1b211153b3d5a5cfd6eb54c5d91e3d` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/README.md | 1169 | `ba19b210f84bfe518014e4d94d94e88b8bb218174d743f895a71b41898a9dd5f` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/SKILL.md | 7548 | `d8f2e8d94f6b9f919f135362a594f88bc269e258818446bf4b0a529780ff24d1` |
 | keo-plugins-briques-plugins.zip/keo-plugins-briques-plugins/skills/keo-udvi-ebp/manifests/correspondence-matrix.csv | 3588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |
@@ -305,7 +307,7 @@
 | keo-skill-competence-skills.zip/keo-udvi-ebp/A-UTILISER-SI-LE-DOSSIER-EST-REFUSE.md | 6843 | `9f8ae1c85382f13510af85c25e6bf2d68bcf8ccf7fd83deb1b4cb0b5bf15670a` |
 | keo-skill-competence-skills.zip/keo-udvi-ebp/CHANGELOG.md | 6323 | `95122f325a7a1e7c1f7ad98cf99a6bf00fcb40044418d7f6f34974b71ec85db0` |
 | keo-skill-competence-skills.zip/keo-udvi-ebp/INSTALL.md | 7459 | `ae00050861e358b712f3d6a44a39cba1794ed79ec067535aac1627caf76d8d32` |
-| keo-skill-competence-skills.zip/keo-udvi-ebp/MANIFEST.md | 4251 | `52e770ad4f9e613f908dcb23cc2be20a4a1349527d4599e84f67785758671b03` |
+| keo-skill-competence-skills.zip/keo-udvi-ebp/MANIFEST.md | 4251 | `1280ea6133cb31679a4fbb73ee26c7916e1b211153b3d5a5cfd6eb54c5d91e3d` |
 | keo-skill-competence-skills.zip/keo-udvi-ebp/README.md | 1169 | `ba19b210f84bfe518014e4d94d94e88b8bb218174d743f895a71b41898a9dd5f` |
 | keo-skill-competence-skills.zip/keo-udvi-ebp/SKILL.md | 7548 | `d8f2e8d94f6b9f919f135362a594f88bc269e258818446bf4b0a529780ff24d1` |
 | keo-skill-competence-skills.zip/keo-udvi-ebp/manifests/correspondence-matrix.csv | 3588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |

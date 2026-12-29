@@ -1,7 +1,7 @@
 # MANIFEST — keo-plugins-briques-plugins
 
-- Version : V15.9.2-FINALE, paquets révision 2 (2026-12-29)
-- Fichiers : 90, dont ce manifeste ; taille hors manifeste : 665 981 octets
+- Version : V15.9.2-FINALE, paquets révision 3 (2026-12-29)
+- Fichiers : 92, dont ce manifeste ; taille hors manifeste : 667 321 octets
 - Maître : brute `65e67e76a59fe92ed54729ffcf44d0b4c254bfe28fe0f14fc4a9f76e73fc7ee3` ; normalisée §7.2.1 `781d7e204effcbec62d11e503abd666915a54918d70b7200ce3913dcc6b16f90`
 
 | Fichier | Octets | SHA-256 (brut) |
@@ -10,10 +10,10 @@
 | `.claude-plugin/marketplace.json` | 470 | `20bd7ba3936cd8ad7f0451d40acb46c586eab46dc624d70d6f0963f48192c59f` |
 | `.claude-plugin/plugin.json` | 594 | `08bc2613c2903d8e98ee949f4a001e687c1d81edbf81d0681bcde4716400a139` |
 | `.mcp.json` | 344 | `a05ffda12f34ecc7e9002791924d8f00083be6f06dcf1ae74acb746d93f0045a` |
-| `CHANGELOG.md` | 4 213 | `00c7afdd45a465338592b37f09b1638ccb99faf5e78a880078c286a856396f9f` |
+| `CHANGELOG.md` | 4 431 | `3b7938084c8e85249497b13040c9b9ac768999e4bcc53d3f5bbfba3373618e76` |
 | `INSTALL.md` | 2 014 | `317f75dda7a3c1c2198bb8061471428930f0ef138452f388fd3571268b02bb31` |
 | `LICENSE` | 20 850 | `e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd` |
-| `README.md` | 2 366 | `bd83425ec21923a8b98207458361874286e081bc189127458efeda0b2bdf086f` |
+| `README.md` | 2 497 | `b24470c39de62d1d04279aad2834ac216b69cca07aa5e62a731c15fbd547cb43` |
 | `agents/keo-chercheur.md` | 1 678 | `37f03ab85a37e599aebcbfca368a3c5b2a33caaebc6bb84891a390e6a79f7cd8` |
 | `agents/keo-critique.md` | 1 569 | `c55c63468b11dd96c195444bb9aa129ad39b605e1da20fc3fa9b1ff632c143cc` |
 | `agents/keo-garde-fou.md` | 1 601 | `80cac640b0f6b8afade70119e9475fe95f95afad81f3bcb39ddbe6bfcbe21e36` |
@@ -26,6 +26,8 @@
 | `connexions/projet/cursor-mcp.json` | 122 | `aecd23847b2a2b659908d44d91569d9cacc88de19c135ce6697bff8c0980f5d3` |
 | `connexions/projet/vscode-mcp.json` | 141 | `0f33e30dd8e0230fc0ec8ad98a686686979c045741c0213dbfc35c0d24554596` |
 | `gemini-extension.json` | 304 | `a91c6b19f4e643e40903ae5968294204e98c9609ece08753f9c340b0f51ff6d6` |
+| `hooks/demarrage.txt` | 767 | `9215e6a6337dc80ccdcf49f2c0972ccf80cd9a516553c0ec1b197cc45e69f05a` |
+| `hooks/hooks.json` | 224 | `bd8d0cf8f7bc9868bc4d09e709b6787f0cea7a52a9820dd1b4ba3f46377b2633` |
 | `integrations/a2a/README.md` | 3 659 | `efed07e75945d6c098ac79e64c9040227e2bf867072989797838322404c8440d` |
 | `integrations/a2a/agent-card-template.json` | 2 538 | `5b90e9f393cab92aa561e9875e9eb39d865bee2d550f8faddf1d5307d5aa0f09` |
 | `integrations/file-processing/README.md` | 2 991 | `c99bce44fea7bde00ba6f6aa5ead8c38e45e472503f4a308f59df7a76b44d976` |
@@ -59,7 +61,7 @@
 | `skills/keo-udvi-ebp/A-UTILISER-SI-LE-DOSSIER-EST-REFUSE.md` | 6 843 | `9f8ae1c85382f13510af85c25e6bf2d68bcf8ccf7fd83deb1b4cb0b5bf15670a` |
 | `skills/keo-udvi-ebp/CHANGELOG.md` | 6 323 | `95122f325a7a1e7c1f7ad98cf99a6bf00fcb40044418d7f6f34974b71ec85db0` |
 | `skills/keo-udvi-ebp/INSTALL.md` | 7 459 | `ae00050861e358b712f3d6a44a39cba1794ed79ec067535aac1627caf76d8d32` |
-| `skills/keo-udvi-ebp/MANIFEST.md` | 4 251 | `52e770ad4f9e613f908dcb23cc2be20a4a1349527d4599e84f67785758671b03` |
+| `skills/keo-udvi-ebp/MANIFEST.md` | 4 251 | `1280ea6133cb31679a4fbb73ee26c7916e1b211153b3d5a5cfd6eb54c5d91e3d` |
 | `skills/keo-udvi-ebp/README.md` | 1 169 | `ba19b210f84bfe518014e4d94d94e88b8bb218174d743f895a71b41898a9dd5f` |
 | `skills/keo-udvi-ebp/SKILL.md` | 7 548 | `d8f2e8d94f6b9f919f135362a594f88bc269e258818446bf4b0a529780ff24d1` |
 | `skills/keo-udvi-ebp/manifests/correspondence-matrix.csv` | 3 588 | `ba8852906ab992ee7b8f2a2d46d90aebeaabdbc39e91dfbeca4bc73ac877159a` |

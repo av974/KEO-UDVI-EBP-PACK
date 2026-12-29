@@ -1,5 +1,9 @@
 # CHANGELOG — KEO_PLUGINS
 
+## Paquets, révision 3 — 2026-12-29
+
+- Règle de crise donnée à l'IA dès le début de la conversation (`hooks/`) : la compétence ne s'ouvrait pas toujours seule. Pays inconnu : aucun numéro, demander le pays.
+
 ## Paquets, révision 2 — 2026-12-29
 
 Le maître V15.9.2-FINALE est inchangé. Seul le conditionnement est corrigé.
