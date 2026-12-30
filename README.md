@@ -1,5 +1,7 @@
 # KEO-UDVI-EBP V15.9.2-FINALE — version publique (2026-12-29)
 
+**Site officiel :** [av974.github.io/Keo-udvi-ebp-site](https://av974.github.io/Keo-udvi-ebp-site/) — présentation, installation et application.
+
 ## Commencer : un seul choix
 
 [Télécharger tout le pack](https://github.com/av974/KEO-UDVI-EBP-PACK/raw/refs/heads/main/iZqojhNDhmHpdXZN.zip), ou seulement le fichier utile. Prendre le premier choix possible dans votre outil.
